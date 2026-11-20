@@ -20,6 +20,7 @@ namespace WaterMonster.Phase2
         {
             if (Instance != null && Instance != this) { Destroy(gameObject); return; }
             Instance = this;
+            if (puddlePrefab == null) puddlePrefab = Resources.Load<GameObject>("WaterPuddle");
             if (puddlePrefab == null) { Debug.LogError("PuddlePool requires a puddle prefab.", this); return; }
             for (int i = 0; i < initialSize; i++) _available.Push(CreateNew());
         }

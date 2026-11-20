@@ -2,7 +2,7 @@ using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
-[RequireComponent(typeof(PlayerInteraction))]
+[RequireComponent(typeof(PlayerInteraction), typeof(Inventory))]
 public class PlayerController : MonoBehaviour
 {
     [Header("Components")]
@@ -67,6 +67,7 @@ public class PlayerController : MonoBehaviour
     void Awake()
     {
         if (GetComponent<PlayerInteraction>() == null) gameObject.AddComponent<PlayerInteraction>();
+        if (GetComponent<Inventory>() == null) gameObject.AddComponent<Inventory>();
         rigid = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
         capsuleCollider = GetComponent<CapsuleCollider2D>();

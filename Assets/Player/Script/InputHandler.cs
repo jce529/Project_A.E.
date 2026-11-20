@@ -25,6 +25,7 @@ public class InputHandler : MonoBehaviour
     public event Action OnHealEvent;
     public event Action OnInteractEvent;
     public event Action OnSkillQEvent;
+    public event Action OnInventoryEvent;
 
     private InputAction moveAction;
     private InputAction jumpAction;
@@ -37,6 +38,7 @@ public class InputHandler : MonoBehaviour
     private InputAction healAction;
     private InputAction interactAction;
     private InputAction skillQAction;
+    private InputAction inventoryAction;
 
     public bool IsRunning => GameStateManager.CanProcessGameplayInput && runAction != null && runAction.IsPressed();
 
@@ -92,6 +94,8 @@ public class InputHandler : MonoBehaviour
         interactAction = playerMap.FindAction("Interact", false) ?? playerMap.FindAction("Action", false);
         skillQAction = playerMap.FindAction("Skill_Q", false) ?? playerMap.FindAction("Action", false);
         if (skillQAction == interactAction) skillQAction = null;
+
+        inventoryAction = playerMap.FindAction("Inventory", false);
 
         LoadBindingOverrides();
         initialized = true;
@@ -159,6 +163,7 @@ public class InputHandler : MonoBehaviour
         if (healAction != null) healAction.performed += HandleHealPerformed;
         if (interactAction != null) interactAction.performed += HandleInteractPerformed;
         if (skillQAction != null) skillQAction.performed += HandleSkillQPerformed;
+        if (inventoryAction != null) inventoryAction.performed += HandleInventoryPerformed;
 
         callbacksBound = true;
     }
@@ -189,6 +194,7 @@ public class InputHandler : MonoBehaviour
         if (healAction != null) healAction.performed -= HandleHealPerformed;
         if (interactAction != null) interactAction.performed -= HandleInteractPerformed;
         if (skillQAction != null) skillQAction.performed -= HandleSkillQPerformed;
+        if (inventoryAction != null) inventoryAction.performed -= HandleInventoryPerformed;
 
         callbacksBound = false;
     }
@@ -210,6 +216,8 @@ public class InputHandler : MonoBehaviour
     private void HandleHealPerformed(InputAction.CallbackContext context) { if (GameStateManager.CanProcessGameplayInput) OnHealEvent?.Invoke(); }
     private void HandleInteractPerformed(InputAction.CallbackContext context) { if (GameStateManager.CanProcessGameplayInput) OnInteractEvent?.Invoke(); }
     private void HandleSkillQPerformed(InputAction.CallbackContext context) { if (GameStateManager.CanProcessGameplayInput) OnSkillQEvent?.Invoke(); }
+
+    private void HandleInventoryPerformed(InputAction.CallbackContext context) => OnInventoryEvent?.Invoke();
 
     public void SaveBindingOverrides()
     {

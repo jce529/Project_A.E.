@@ -55,3 +55,7 @@ Thumbs.db
 # Integration working copies (original project history retained separately)
 /Integration/SourceSnapshots/
 /Integration/VerificationTemp/
+
+# Unity IDE solution generated for this worktree
+*.slnx
+/Integration/Round2/VerificationTemp/

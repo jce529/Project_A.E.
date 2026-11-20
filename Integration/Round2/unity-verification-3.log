@@ -1,0 +1,1339 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 27436)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 4008)
+VBCSCompiler prewarm took 32.45 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-jgj10" at "2026-11-20T22:47:20.1298168Z"
+Built from '6000.6/staging' branch; Version is '6000.6.9f1 (8c45277fb9c5) revision 9192743'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) Core' Language: 'ko' Physical Memory: 15690 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-20T22:47:20Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 16824, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.1.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              74c8750c46ca4dfc81b1bdcb42cab53f
+  Correlation Id:          89ba517d1123bde3d534f6c59a9d2df7
+  External correlation Id: 252233058771188401
+  Machine Id:              hccgRewrxReoenJq3e6bRa3J27o=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-jgj10" (connect: 0.00s, validation: 0.00s, handshake: 0.13s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-jgj10-notifications" at "2026-11-20T22:47:20.2591763Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 14568583496722-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.14s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Unity.exe
+-batchmode
+-acceptSoftwareTermsForThisRunOnly
+-skipUpgradeDialogs
+-projectPath
+D:/Projeect_A.E_Merged_20261121
+-executeMethod
+Round2Verification.Run
+-logFile
+D:/Projeect_A.E_Merged_20261121/Integration/Round2/unity-verification-3.log
+Successfully changed project path to: D:/Projeect_A.E_Merged_20261121
+D:/Projeect_A.E_Merged_20261121
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [23936]  Target information:
+
+Player connection [23936]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 1917143074 [EditorId] 1917143074 [Version] 1048832 [Id] WindowsEditor(7,Geumjae) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23936]  * "[IP] 192.168.7.1 [Port] 55504 [Flags] 2 [Guid] 1917143074 [EditorId] 1917143074 [Version] 1048832 [Id] WindowsEditor(7,Geumjae) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23936]  * "[IP] 192.168.28.1 [Port] 55504 [Flags] 2 [Guid] 1917143074 [EditorId] 1917143074 [Version] 1048832 [Id] WindowsEditor(7,Geumjae) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23936]  * "[IP] 192.168.219.43 [Port] 55504 [Flags] 2 [Guid] 1917143074 [EditorId] 1917143074 [Version] 1048832 [Id] WindowsEditor(7,Geumjae) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [23936] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [23936] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-20240" after 0.5 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: a4318ee3cb1c95ea26d51d89d1ad1d2e
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = D:/Projeect_A.E_Merged_20261121Unity Data Store running and initialised
+Refreshing native plugins compatible for Editor in 1192.56 ms, found 5 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.9f1 (8c45277fb9c5)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Projeect_A.E_Merged_20261121/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon(TM) Graphics (ID=0x1681)
+    Vendor:   ATI
+    VRAM:     7845 MB
+    Driver:   32.0.21036.4001
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56240
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.008107 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.763 seconds
+Domain Reload Profiling: 3075ms
+	BeginReloadAssembly (325ms)
+		CreateAndSetChildDomain (25ms)
+	RebuildCommonClasses (11ms)
+	RebuildNativeTypeToScriptingClass (29ms)
+	initialDomainReloadingComplete (155ms)
+	LoadAllAssembliesAndSetupDomain (789ms)
+		LoadAssemblies (291ms)
+		TypeCache.Refresh (529ms)
+			TypeCache.ScanAssembly (499ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1765ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			BeforeProcessingInitializeOnLoad (239ms)
+			ProcessInitializeOnLoadAttributes (294ms)
+			ProcessInitializeOnLoadMethodAttributes (730ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 72 packages:
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.hierarchycore)
+  Embedded packages:
+    com.unity.collab-proxy@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.collab-proxy (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.collab-proxy)
+    com.unity.feature.2d@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.feature.2d (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.feature.2d)
+    com.unity.ide.rider@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ide.rider (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ide.rider)
+    com.unity.ide.visualstudio@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ide.visualstudio (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ide.visualstudio)
+    com.unity.inputsystem@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.inputsystem (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.inputsystem)
+    com.unity.multiplayer.center@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.multiplayer.center (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.multiplayer.center)
+    com.unity.render-pipelines.universal@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.render-pipelines.universal (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.render-pipelines.universal)
+    com.unity.test-framework@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.test-framework (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.test-framework)
+    com.unity.timeline@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.timeline (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.timeline)
+    com.unity.ugui@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ugui (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ugui)
+    com.unity.visualscripting@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.visualscripting (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.visualscripting)
+    com.unity.nuget.newtonsoft-json@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.nuget.newtonsoft-json (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.nuget.newtonsoft-json)
+    com.unity.2d.animation@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.animation (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.animation)
+    com.unity.2d.aseprite@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.aseprite (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.aseprite)
+    com.unity.2d.common@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.common (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.common)
+    com.unity.2d.pixel-perfect@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.pixel-perfect (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.pixel-perfect)
+    com.unity.2d.psdimporter@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.psdimporter (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.psdimporter)
+    com.unity.2d.sprite@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.sprite (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.sprite)
+    com.unity.2d.spriteshape@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.spriteshape (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.spriteshape)
+    com.unity.2d.tilemap@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.tilemap (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.tilemap)
+    com.unity.2d.tilemap.extras@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.tilemap.extras (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.tilemap.extras)
+    com.unity.2d.tooling@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.tooling (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.tooling)
+    com.unity.burst@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.burst (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.burst)
+    com.unity.collections@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.collections (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.collections)
+    com.unity.ext.nunit@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ext.nunit (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ext.nunit)
+    com.unity.graph-authoring@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.graph-authoring (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.graph-authoring)
+    com.unity.mathematics@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.mathematics (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.mathematics)
+    com.unity.nuget.mono-cecil@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.nuget.mono-cecil (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.nuget.mono-cecil)
+    com.unity.profiling.core@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.profiling.core (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.profiling.core)
+    com.unity.render-pipelines.core@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.render-pipelines.core (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.render-pipelines.core)
+    com.unity.render-pipelines.universal-config@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.render-pipelines.universal-config (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.render-pipelines.universal-config)
+    com.unity.searcher@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.searcher (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.searcher)
+    com.unity.shadergraph@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.shadergraph (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.shadergraph)
+    com.unity.test-framework.performance@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.test-framework.performance (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.test-framework.performance)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.06 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/Projeect_A.E_Merged_20261121
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 23s
+[1187/1577  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[BUSY       6s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[1569/1577  8s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Enemy\WaterMonster\Script\WaterMonsterStats.cs(17,18): warning CS0108: 'WaterMonsterStats.CurrentHealth' hides inherited member 'BossStatsSystem.CurrentHealth'. Use the new keyword if hiding was intended.
+
+Assets\Enemy\Tutorial\WoodBoss\BossController\WoodBossController.cs(34,18): warning CS0114: 'WoodBossController.Start()' hides inherited member 'BossController.Start()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+
+Assets\Enemy\Tutorial\TutorialBoss\TutorialBossController.cs(160,22): warning CS0114: 'TutorialBossController.Start()' hides inherited member 'BossController.Start()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+
+Assets\Enemy\Tutorial\TutorialBoss\TutorialBossController.cs(325,22): warning CS0114: 'TutorialBossController.OnDestroy()' hides inherited member 'BossController.OnDestroy()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+
+Assets\Camera\Script\CameraBoundsTrigger.cs(60,24): warning CS0618: 'Object.FindObjectsOfType<T>()' is obsolete: 'Object.FindObjectsOfType has been deprecated. Use Object.FindObjectsByType instead which lets you decide whether you need the results sorted or not.  FindObjectsOfType sorts the results by InstanceID but if you do not need this using FindObjectSortMode.None is considerably faster.'
+
+Assets\DialogueSystem\DialogueView.cs(59,21): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+
+Assets\Enemy\WaterSpirit\Script\SpiritController.cs(199,69): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Enemy\WaterSpirit\Script\SpiritController.cs(199,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\map\script\Checkpoint.cs(23,70): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\map\script\Checkpoint.cs(23,40): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\map\script\PlayerSpawner.cs(18,80): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\map\script\PlayerSpawner.cs(18,39): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Enemy\WaterSpirit\Script\States\Stage2CombatState.cs(17,19): warning CS0414: The field 'Stage2CombatState._heavyComboElapsed' is assigned but its value is never used
+[1573/1577  1s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Editor\BuildPhase2Assets.cs(113,20): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\Editor\BuildPhase2Assets.cs(133,29): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\Editor\MergeVerification.cs(93,88): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\MergeVerification.cs(93,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\MergeVerification.cs(95,102): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\MergeVerification.cs(95,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\MergeVerification.cs(100,101): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\MergeVerification.cs(100,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\MergeVerification.cs(106,105): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\MergeVerification.cs(106,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\Round2Verification.cs(94,88): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\Round2Verification.cs(94,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\Round2Verification.cs(96,102): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\Round2Verification.cs(96,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\Round2Verification.cs(101,101): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\Round2Verification.cs(101,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\Round2Verification.cs(107,105): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\Round2Verification.cs(107,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\MergeVerification.cs(291,52): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\MergeVerification.cs(291,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\MergeVerification.cs(292,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\MergeVerification.cs(292,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\Round2Verification.cs(287,69): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\Round2Verification.cs(287,30): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\Round2Verification.cs(393,52): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\Round2Verification.cs(393,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\Round2Verification.cs(394,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\Round2Verification.cs(394,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+[1574/1577  1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 149 defines and 397 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1575/1577  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+[1576/1577  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+*** Tundra build success (23.09 seconds), 6 items updated, 1577 evaluated
+Assets\Enemy\WaterMonster\Script\WaterMonsterStats.cs(17,18): warning CS0108: 'WaterMonsterStats.CurrentHealth' hides inherited member 'BossStatsSystem.CurrentHealth'. Use the new keyword if hiding was intended.
+Assets\Enemy\Tutorial\WoodBoss\BossController\WoodBossController.cs(34,18): warning CS0114: 'WoodBossController.Start()' hides inherited member 'BossController.Start()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+Assets\Enemy\Tutorial\TutorialBoss\TutorialBossController.cs(160,22): warning CS0114: 'TutorialBossController.Start()' hides inherited member 'BossController.Start()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+Assets\Enemy\Tutorial\TutorialBoss\TutorialBossController.cs(325,22): warning CS0114: 'TutorialBossController.OnDestroy()' hides inherited member 'BossController.OnDestroy()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+Assets\Camera\Script\CameraBoundsTrigger.cs(60,24): warning CS0618: 'Object.FindObjectsOfType<T>()' is obsolete: 'Object.FindObjectsOfType has been deprecated. Use Object.FindObjectsByType instead which lets you decide whether you need the results sorted or not.  FindObjectsOfType sorts the results by InstanceID but if you do not need this using FindObjectSortMode.None is considerably faster.'
+Assets\DialogueSystem\DialogueView.cs(59,21): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+Assets\Enemy\WaterSpirit\Script\SpiritController.cs(199,69): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Enemy\WaterSpirit\Script\SpiritController.cs(199,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\map\script\Checkpoint.cs(23,70): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\map\script\Checkpoint.cs(23,40): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\map\script\PlayerSpawner.cs(18,80): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\map\script\PlayerSpawner.cs(18,39): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Enemy\WaterSpirit\Script\States\Stage2CombatState.cs(17,19): warning CS0414: The field 'Stage2CombatState._heavyComboElapsed' is assigned but its value is never used
+Assets\Editor\BuildPhase2Assets.cs(113,20): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Editor\BuildPhase2Assets.cs(133,29): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Editor\MergeVerification.cs(93,88): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\MergeVerification.cs(93,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\MergeVerification.cs(95,102): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\MergeVerification.cs(95,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\MergeVerification.cs(100,101): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\MergeVerification.cs(100,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\MergeVerification.cs(106,105): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\MergeVerification.cs(106,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\Round2Verification.cs(94,88): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\Round2Verification.cs(94,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\Round2Verification.cs(96,102): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\Round2Verification.cs(96,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\Round2Verification.cs(101,101): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\Round2Verification.cs(101,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\Round2Verification.cs(107,105): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\Round2Verification.cs(107,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\MergeVerification.cs(291,52): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\MergeVerification.cs(291,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\MergeVerification.cs(292,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\MergeVerification.cs(292,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\Round2Verification.cs(287,69): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\Round2Verification.cs(287,30): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\Round2Verification.cs(393,52): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\Round2Verification.cs(393,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\Round2Verification.cs(394,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\Round2Verification.cs(394,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Total cache size 111475532
+Total cache size after purge 111475532, took 00:00:00.3376160
+AssetDatabase: script compilation time: 28.332228s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.97 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in 40.594 seconds
+Domain Reload Profiling: 43169ms
+	BeginReloadAssembly (608ms)
+		DisableScriptedObjects (126ms)
+		CreateAndSetChildDomain (94ms)
+	RebuildCommonClasses (20ms)
+	RebuildNativeTypeToScriptingClass (36ms)
+	initialDomainReloadingComplete (162ms)
+	LoadAllAssembliesAndSetupDomain (1747ms)
+		LoadAssemblies (954ms)
+		TypeCache.Refresh (452ms)
+			TypeCache.ScanAssembly (424ms)
+		AnalyzeDomain (188ms)
+			BuildScriptInfoCaches (166ms)
+			ResolveRequiredComponents (19ms)
+	FinalizeReload (40596ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (249ms)
+			ProcessInitializeOnLoadAttributes (36132ms)
+			ProcessInitializeOnLoadMethodAttributes (2779ms)
+			AfterProcessingInitializeOnLoad (17ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (45ms)
+Starting new worker id: 0 with log in D:/Projeect_A.E_Merged_20261121/Logs/AssetImportWorkerHW0.log
+Importing 'GUID: b1c29b9ed9e52ad4ea1fe0cad07febb3 - Path: Assets/Scenes/Tutorial Map.unity' with importer (DefaultImporter)
+Imported 'GUID: b1c29b9ed9e52ad4ea1fe0cad07febb3' -> (Import Result ID: 'dc74aaa568b3c038f073f63c2b36cf44') in 0.022 seconds [static dependencies only]. Details - ImportResultOutputID=20f3d81083628440c0f853b8a3a84bce DependenciesID=ca00873afba5c201e2067ea2d58c631f StaticDependenciesID=6930be9a42d0224b196cbe8e85f00ee4 
+Importing 'GUID: b8a59c11545f624449af557d5257217c - Path: Assets/Scenes/1 stage.unity' with importer (DefaultImporter)
+Imported 'GUID: b8a59c11545f624449af557d5257217c' -> (Import Result ID: 'abad694e6ddab339294572d402a450ef') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=5a28422a123d1f949785bf61e67718fc DependenciesID=aa321673fab94793b6134a6e5b873389 StaticDependenciesID=c17eff85ad442cf41cd3e8e209bf64ac 
+Importing 'GUID: 85644ae239b40324b9d1336ea19955ef - Path: Assets/Scenes/2 stage/2 stage.unity' with importer (DefaultImporter)
+Imported 'GUID: 85644ae239b40324b9d1336ea19955ef' -> (Import Result ID: 'f91ff5b27f0907faeeafa56212b3f886') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=dcacf20f9ff8f5150de0a882fdbccc23 DependenciesID=975fc9aa62495c12f785ecd0bb57c3d5 StaticDependenciesID=015abb2ff383d81dcf8e8b2e47775662 
+Importing 'GUID: ac7662ddbcf65f2194dcff2cec5fc1f1 - Path: Assets/Scenes/IntegrationVariants/Tutorial Map - Previous Integration.unity' with importer (DefaultImporter)
+Imported 'GUID: ac7662ddbcf65f2194dcff2cec5fc1f1' -> (Import Result ID: '40fcb45aeae10e231387496595770b67') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8a7185d2fe72379ee86c3d77f17ecd41 DependenciesID=60765e7852a5018deaea4237566817bc StaticDependenciesID=fc5d8f248c76a46e76ee660e73d5e6c4 
+Importing 'GUID: 00e2ee115d39af04298ec0153d20609d - Path: Assets/map/_Unused/backgorund/3.png' with importer (TextureImporter)
+Imported 'GUID: 00e2ee115d39af04298ec0153d20609d' -> (Import Result ID: '90c026259b4c9de52ebcb3cbd41a7022') in 0.152 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d42486b028dcbcb31c90ac21a7f4baf DependenciesID=2aacce6279b582055bdc98345cbfc92c StaticDependenciesID=7a9898e615e513e3efd3c20dd935aae9 
+Importing 'GUID: c0f88281b63ad264c8fa4e3fe464e412 - Path: Assets/map/_Unused/Tile/1 stage/Ground/TutoSurface/바닥 1.png' with importer (TextureImporter)
+Imported 'GUID: c0f88281b63ad264c8fa4e3fe464e412' -> (Import Result ID: '31da983ee8545b5bcac3de7ce4866a30') in 0.096 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=29247eafb83c76a0c2e65f2aa357cbaf DependenciesID=b6fb270a275f444b576d4dff2453aef9 StaticDependenciesID=ae0df7cd2bd6216c957bd476eb2f5e71 
+Importing 'GUID: 21d7cab9f59cc5c47976310a8e868178 - Path: Assets/map/_Unused/backgorund/오브젝트 2.png' with importer (TextureImporter)
+Imported 'GUID: 21d7cab9f59cc5c47976310a8e868178' -> (Import Result ID: '73c4130b32e196d0d5b153eb40ce9e81') in 0.095 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=15a924295094516c2de886ff144e4658 DependenciesID=1c6ca3e3eaf916083df09bff2bb8e4ce StaticDependenciesID=f569187f4c8763a753f2d667712228c9 
+Importing 'GUID: c1795801342853d49a6ba0a38774588d - Path: Assets/map/_Unused/Tile/1 stage/Ground/TutoSurface/이속 감소2.png' with importer (TextureImporter)
+Imported 'GUID: c1795801342853d49a6ba0a38774588d' -> (Import Result ID: '94eb956873d7cd2ca76949008507b590') in 0.105 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3bec1f1586dbb498986ca0db433c9f18 DependenciesID=ee32ec914cdac04da9527d3350bf7db1 StaticDependenciesID=50d0ea08f7b7cfd8ba2bf665cb90dce6 
+Importing 'GUID: 2296c2ed47375a84e8cd5433c12ec3d7 - Path: Assets/map/_Unused/Tile/object/오브젝트 2.png' with importer (TextureImporter)
+Imported 'GUID: 2296c2ed47375a84e8cd5433c12ec3d7' -> (Import Result ID: '39b3b6f6fe911c58c4a8f9bfb73bbf10') in 0.148 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=43dc5303e30bb0516080cbc4d414e177 DependenciesID=213219116a1b5f59ebfce58bdfaca496 StaticDependenciesID=2f53deb118832c18b76e444037a0f041 
+Importing 'GUID: 327cf3a107b3e5448ad56425f2da13d4 - Path: Assets/map/_Unused/Tile/1 stage/Ground/TutoSurface/이속 증가1.png' with importer (TextureImporter)
+Imported 'GUID: 327cf3a107b3e5448ad56425f2da13d4' -> (Import Result ID: '17d0b8ad13e939f41285b9ab4a180089') in 0.172 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=69bb68156ca04486cf81462430540dc8 DependenciesID=f0fcd71c3fddc63e4723578f1637e5f9 StaticDependenciesID=91f5a7e3932dafafebd52f617959c79e 
+Importing 'GUID: 9250d256bd885714f92f09c738fd968b - Path: Assets/map/_Unused/Tile/background/1.png' with importer (TextureImporter)
+Imported 'GUID: 9250d256bd885714f92f09c738fd968b' -> (Import Result ID: 'f6ed6aefba979c21f17a54f081f6ae6b') in 0.209 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ed616ee9780fcd35311b6abec909f542 DependenciesID=e0a595d32c7742a397259f861b87eb1a StaticDependenciesID=a4f0815627b804f96a6ec39c23469609 
+Importing 'GUID: 242256020d4904c479831e9634bbd274 - Path: Assets/map/_Unused/Tile/background/맨 뒤꺼2.png' with importer (TextureImporter)
+Imported 'GUID: 242256020d4904c479831e9634bbd274' -> (Import Result ID: '0aecd4a850588ee0a6b375b555d5caaa') in 0.238 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dc806548af403f07c5b90dfea65cbabb DependenciesID=be5a4094e3c5224d29fdfa53a7665a6f StaticDependenciesID=976e9e9eb4e33844ed297c550f15ce3d 
+Importing 'GUID: 5478ccd2a4bc66c49b3a16b3e1f91e66 - Path: Assets/map/_Unused/backgorund/제목 없음-1.png' with importer (TextureImporter)
+Imported 'GUID: 5478ccd2a4bc66c49b3a16b3e1f91e66' -> (Import Result ID: 'a80a8149ef791b48c6265cb027c762a9') in 22.951 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=87a6eb801ce532c723489306dda973fc DependenciesID=a6e77b27426cad78079577086e4b38ac StaticDependenciesID=d35b1b1da7613b2aea3743a113ddbcef 
+Importing 'GUID: 547eb966c3ec90644b76c7dc8aa6ae64 - Path: Assets/map/_Unused/Tile/1 stage/Ladder/KakaoTalk_20260501_224318529_02.png' with importer (TextureImporter)
+Imported 'GUID: 547eb966c3ec90644b76c7dc8aa6ae64' -> (Import Result ID: 'e26d2d79a55d1f90c9691a6ffbaf1a12') in 0.317 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f82350f28b2d1d535c33f78895dc9f44 DependenciesID=b865344820e6614c6b5024987a2b7172 StaticDependenciesID=9a6f95d4d0cf01e392cb52c7d5a33680 
+Importing 'GUID: a46172ef63f3a9d41bdcb51e87dc8bb3 - Path: Assets/map/_Unused/Tile/background/맨 뒤꺼.png' with importer (TextureImporter)
+Imported 'GUID: a46172ef63f3a9d41bdcb51e87dc8bb3' -> (Import Result ID: '9ecf62c95b496f4249b91fef21ebf129') in 0.219 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1544e7d6dee1d53b7ad856d42da12358 DependenciesID=6ecf6381288b9c2eb6623e0a04bf135a StaticDependenciesID=b515b6adefa6cc82d1efdf28fb5760e4 
+Importing 'GUID: 25470b4cdc78a8241b053f20bf895a53 - Path: Assets/map/_Unused/backgorund/1.png' with importer (TextureImporter)
+Imported 'GUID: 25470b4cdc78a8241b053f20bf895a53' -> (Import Result ID: 'aec4db931f402635e35f5b0afc339344') in 0.281 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7094c13007056ddbcdbb10e52c9aef6e DependenciesID=0c3c866e9ff4706fd6d6a4f11cafdb91 StaticDependenciesID=20ec42b6129a60c082684265e30846eb 
+Importing 'GUID: a5a327c939ecd8e47809ac4200a6bee6 - Path: Assets/map/_Unused/Tile/object/오브젝트 1.png' with importer (TextureImporter)
+Imported 'GUID: a5a327c939ecd8e47809ac4200a6bee6' -> (Import Result ID: '9feebf20886ad950c61d0802b2ec3b17') in 0.257 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b36ad5f87533a64b734dbb9a23b97343 DependenciesID=396feee926d0d3f16f91d404943ceab2 StaticDependenciesID=7c62a57727c7ec14566f30db6973928b 
+Importing 'GUID: c6ac00796de1193428f3580b9e5d7379 - Path: Assets/map/_Unused/backgorund/KakaoTalk_20260212_200435374_02.png' with importer (TextureImporter)
+Imported 'GUID: c6ac00796de1193428f3580b9e5d7379' -> (Import Result ID: 'a1c43f5c22d4e8d25bbdb71be1613935') in 0.106 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3b378ba186b32747da9f6b999cdfb093 DependenciesID=782a878db64c9bd095f830eebd811e5b StaticDependenciesID=dd98cf15081b6786c158fc77ce2ed17c 
+Importing 'GUID: f67673f9f09f7f64e97b658a6b344351 - Path: Assets/map/_Unused/Tile/object/오브젝트 3.png' with importer (TextureImporter)
+Imported 'GUID: f67673f9f09f7f64e97b658a6b344351' -> (Import Result ID: '949b5ffb1e6ce789c8a06a20faf3476b') in 0.241 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2e7d79da26ad8d742a43ecd9aa88c0fb DependenciesID=502d1f156a7c8ea28ef4f5f61a7b123d StaticDependenciesID=124d745680c1a8f148589f91706a1b22 
+Importing 'GUID: f62b60200a6383745acdb44ade5044e1 - Path: Assets/map/_Unused/backgorund/KakaoTalk_20260329_222838290.png' with importer (TextureImporter)
+Imported 'GUID: f62b60200a6383745acdb44ade5044e1' -> (Import Result ID: 'a08e44fd90a96cca2fa793b6c19c7693') in 3.185 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f4247835b1cb37abfb9c1142aaf87b8e DependenciesID=9230c3ae56dfa69083501f1c49a035bd StaticDependenciesID=4768128c991062cc2c4ab569e3c82999 
+Importing 'GUID: 78b22deb2c2f6204dad9225a899ba2f7 - Path: Assets/map/_Unused/backgorund/KakaoTalk_20260212_200435374_01.png' with importer (TextureImporter)
+Imported 'GUID: 78b22deb2c2f6204dad9225a899ba2f7' -> (Import Result ID: '325f5f8e139d379d6dc664a207e9ddb3') in 0.091 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1d60a8019c716c2375f8cedd546a41a1 DependenciesID=dc322fb37cdfa534da28ad5c52e361f5 StaticDependenciesID=6b92c4623fde1e5b31edcb5c08edae28 
+Importing 'GUID: 9857f00335504844cadd577c51463ad1 - Path: Assets/map/_Unused/Tile/1 stage/Ground/TutoSurface/바닥 2.png' with importer (TextureImporter)
+Imported 'GUID: 9857f00335504844cadd577c51463ad1' -> (Import Result ID: '6a5c47631c9b378606d26855cf48ba51') in 0.255 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c0d58b4e4202af2024f740880ef0a06c DependenciesID=81c550703ef47584b5c05cd6a7431f7c StaticDependenciesID=238bf2aeca90bf7478efd1886fca9279 
+Importing 'GUID: c8748ee3f6ccafa44adb9229e0a5cd85 - Path: Assets/map/_Unused/Tile/1 stage/Ground/TutoSurface/이속 증가2.png' with importer (TextureImporter)
+Imported 'GUID: c8748ee3f6ccafa44adb9229e0a5cd85' -> (Import Result ID: '85d32d2f839dc6a647e82e2c12ff0001') in 0.188 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0ea609df8b6e72f269cd262598958a0d DependenciesID=141be960a7830197bad253edb7298a31 StaticDependenciesID=9420ca8ee786a8e94ea9c3f93f97c4ce 
+Importing 'GUID: d8e860397b1ddca4cb74da12cfe6c476 - Path: Assets/map/_Unused/Tile/1 stage/Ground/TutoSurface/KakaoTalk_20260501_224318529.png' with importer (TextureImporter)
+Imported 'GUID: d8e860397b1ddca4cb74da12cfe6c476' -> (Import Result ID: '02edafa35550c930f1713da6949eec9d') in 0.200 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=216fa7521397e69a4b16d59c4b69fb4d DependenciesID=a2614a9f33141e846282fd5860236188 StaticDependenciesID=3e69deb23cc5e9bb34ce4c36d1f727d1 
+Importing 'GUID: 49f11dc610d6f0f429bffd3ed81c9166 - Path: Assets/map/_Unused/backgorund/2.png' with importer (TextureImporter)
+Imported 'GUID: 49f11dc610d6f0f429bffd3ed81c9166' -> (Import Result ID: '6c1f8799b46eb20d31efa7dcf04695fb') in 0.270 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cef1fc46691ed1a3af57b5eaaddc4bc0 DependenciesID=28106ea06eb6886e746c34cd6eed83bf StaticDependenciesID=157ebbc1124019897ba5f3f18e5b1558 
+Importing 'GUID: b93faa5971b09084eb6ca09c739f5aa0 - Path: Assets/map/_Unused/Tile/1 stage/Ground/TutoSurface/이속 증가(웅덩이.png' with importer (TextureImporter)
+Imported 'GUID: b93faa5971b09084eb6ca09c739f5aa0' -> (Import Result ID: '2c666df34c647b6804957073f6db4dbd') in 0.276 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=de715636099f33251cfdcf22fc57c464 DependenciesID=afc57ffe3da747a0497c6587759a21fc StaticDependenciesID=5a200fa682c70f510fbec97db1a68778 
+Importing 'GUID: f96a9be09057a0747b6c65dee79627f1 - Path: Assets/map/_Unused/Tile/1 stage/Ground/TutoSurface/이속 감소1.png' with importer (TextureImporter)
+Imported 'GUID: f96a9be09057a0747b6c65dee79627f1' -> (Import Result ID: 'fe0109cdbb0be4336c0be7c943178cbf') in 0.170 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b990ea4a011e685851f301491aa5be61 DependenciesID=c555359e3a024b1e08875e7160c323d3 StaticDependenciesID=32d345774ff8184b60808430ac2c4e31 
+Importing 'GUID: 3aa0051bdf25fa94b90ebd8c466e0939 - Path: Assets/map/_Unused/backgorund/KakaoTalk_20260212_200435374.png' with importer (TextureImporter)
+Imported 'GUID: 3aa0051bdf25fa94b90ebd8c466e0939' -> (Import Result ID: '16a91a04a7340c7c4d334d47676c1f4c') in 0.219 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5293f6a2da0153bcd989955932ca81c9 DependenciesID=7d1b16b7816536a2d8d09fbd7aa2f94a StaticDependenciesID=13b817e1f938545a0d9090265bcab76b 
+Importing 'GUID: 1b1727a244fb7194399d74fe350facbc - Path: Assets/map/_Unused/Tile/Ground/TutoSurface/이속 증가(웅덩이.png' with importer (TextureImporter)
+Imported 'GUID: 1b1727a244fb7194399d74fe350facbc' -> (Import Result ID: '3ccd9e1ac86cd833d3c66922f4a72489') in 0.296 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=88731964847cba8839116f3b532e04f1 DependenciesID=296b85f9c1f8d3daac60a2a8077851bf StaticDependenciesID=80d816606a3682484365ba1c9b9880b4 
+Importing 'GUID: 9bf4142c322685e408a9ad3eb74f61c2 - Path: Assets/map/_Unused/Tile/object/오브젝트 4.png' with importer (TextureImporter)
+Imported 'GUID: 9bf4142c322685e408a9ad3eb74f61c2' -> (Import Result ID: '2a2f3c9f948371aef3778b1ceafe5933') in 0.198 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6acf812a499895d31b4bccc907d6c64b DependenciesID=377b466db35c07d4c1cc689e25a367b2 StaticDependenciesID=9f4c0527423b820623a4facf94e32a44 
+Importing 'GUID: 9b7e3029007f1084f98ab6ddb6d14f7c - Path: Assets/map/_Unused/backgorund/오브젝트 1.png' with importer (TextureImporter)
+Imported 'GUID: 9b7e3029007f1084f98ab6ddb6d14f7c' -> (Import Result ID: '5179fb0b573107e8deaaeb38b17e1953') in 0.135 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ff2365a2903e3b5353feeab984cd9e3f DependenciesID=5d68f58a18afe04101b0ae56687a49f4 StaticDependenciesID=a30b5810ae00e5748064f3928406a02f 
+Importing 'GUID: dbe587872db38df4d86da80fbd5c905d - Path: Assets/map/_Unused/Tile/1 stage/Ground/TutoSurface/KakaoTalk_20260501_224318529_01.png' with importer (TextureImporter)
+Imported 'GUID: dbe587872db38df4d86da80fbd5c905d' -> (Import Result ID: 'ff04628c88f778b87f5b3b16a5b88101') in 0.253 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b051c1b42524061b76983d9c0ec3327f DependenciesID=14e308c4ffb3b3d23427db02d59c1a05 StaticDependenciesID=4a23cfaf1bfc2613a8ea45292fe599a9 
+Importing 'GUID: 2c663c640bd70eb4eb6975224fc3c1aa - Path: Assets/map/_Unused/backgorund/4.png' with importer (TextureImporter)
+Imported 'GUID: 2c663c640bd70eb4eb6975224fc3c1aa' -> (Import Result ID: 'a6ca828c5bdc11528a0f703d3d5a0601') in 0.139 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4d6b811ab0d642ae5f6b81e990ab852c DependenciesID=f7b9b8825676bbcd5f14f156ce80dc1b StaticDependenciesID=8587b8f13fe955d5610d4c6b70d9ea34 
+Importing 'GUID: 8d67bfb4d225f2b4190929233d17eb7a - Path: Assets/map/_Unused/Tile/background/3.png' with importer (TextureImporter)
+Imported 'GUID: 8d67bfb4d225f2b4190929233d17eb7a' -> (Import Result ID: '3fad20abe47ca4aac67549a8fef2c28c') in 0.140 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7657d58e1577c9cfbea37f97edb23fe1 DependenciesID=775f3d743a8742ba7078b33c04dd848b StaticDependenciesID=f66a423cd345b612ee26f8e7dff00e53 
+Importing 'GUID: 7ece268634be3eb4c8c86b8535582958 - Path: Assets/map/_Unused/Tile/Ground/Surface/3.png' with importer (TextureImporter)
+Imported 'GUID: 7ece268634be3eb4c8c86b8535582958' -> (Import Result ID: 'a68d1d1faf6d008a37ffdcf2e103c7af') in 0.163 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ee0b98eb9a189801954f45083e7868d2 DependenciesID=a7bfa2a5dca67c062023638f080e55b9 StaticDependenciesID=0cb07392ed5162b8c00d45be0a310419 
+Importing 'GUID: 8e795764534d71048b3cd09fe77f689c - Path: Assets/map/_Unused/backgorund/KakaoTalk_20260212_200435374_03.png' with importer (TextureImporter)
+Imported 'GUID: 8e795764534d71048b3cd09fe77f689c' -> (Import Result ID: '5dd2450298486f9145726513e4904ad6') in 0.119 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=02ab49bb8506b96332b2202cc852527c DependenciesID=250634b7706f72ebcbd1db8167800164 StaticDependenciesID=2569105777dd107973dd025bfa539879 
+Importing 'GUID: ae12b45204ce8f748b58d7f72570771e - Path: Assets/map/_Unused/backgorund/b90c60abd8298af3.png' with importer (TextureImporter)
+Imported 'GUID: ae12b45204ce8f748b58d7f72570771e' -> (Import Result ID: 'cb046a93fecc3dc43e712abdec237a9f') in 0.077 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ce4bf014b3368a67a3fc4d51869f2634 DependenciesID=bb91a0fa45ec5d1cc0263b62d9de2ad0 StaticDependenciesID=3bfe1a88013a07afa60833dfef615c4a 
+Importing 'GUID: fe5b98bf86ad8e94998ff80904da1635 - Path: Assets/map/_Unused/Tile/background/4.png' with importer (TextureImporter)
+Imported 'GUID: fe5b98bf86ad8e94998ff80904da1635' -> (Import Result ID: '5cd0e00bc662aa657bb7ef56fe105bd1') in 0.144 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6f8a388ee5f8990adc6059aaae910a2e DependenciesID=e19ffae50b776aa95d07a4fdd617aaeb StaticDependenciesID=01ff09269750c6cc089504580d60b470 
+Importing 'GUID: 2f04392d52961dc49a8e573918767a85 - Path: Assets/map/_Unused/Tile/background/2.png' with importer (TextureImporter)
+Imported 'GUID: 2f04392d52961dc49a8e573918767a85' -> (Import Result ID: 'f59b261af325a6f948739e5e7bac400c') in 0.208 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bf773980158665f51ac261eb3b3bedd0 DependenciesID=646a11d251ab8fc05a71ffbf203ecd9f StaticDependenciesID=1076d74a7c2eb5c98a7aa86dc6594655 
+Importing 'GUID: 2f2db2f25df1c5a4babdc4017e59a5ab - Path: Assets/map/_Unused/backgorund/오브젝트 3.png' with importer (TextureImporter)
+Imported 'GUID: 2f2db2f25df1c5a4babdc4017e59a5ab' -> (Import Result ID: 'a1298d4b301331eafba9cf2655e402ba') in 0.171 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6a90ce903e3e42b6c7e89b8c41bec33f DependenciesID=dc7464550e7e2c3f8d0b6fea10718d7d StaticDependenciesID=e803cc16bf5299ddf26b2291751343eb 
+Importing 'GUID: 7f5895b84f5587a4b89d617a4848898a - Path: Assets/map/_Unused/Tile/1 stage/Ground/TutoSurface/공중 타일 1.png' with importer (TextureImporter)
+Imported 'GUID: 7f5895b84f5587a4b89d617a4848898a' -> (Import Result ID: '2c3e8f9d4646443c84dc42568f4d6a41') in 0.183 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5a91c63ef9548cb3704a59cedad03076 DependenciesID=5f443b52150b785ea9eaaed126797188 StaticDependenciesID=e09e918375eb22af32e8b98237f5a338 
+Importing 'GUID: d19f4f8a13b6edb48b986a47ec96402e - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapShadowMaskIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.04 seconds
+
+Compiling Ray Tracing Shader "LightmapShadowMaskIntegration.urtshader", keywords = <no keywords>
+    finished in 0.14 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: d19f4f8a13b6edb48b986a47ec96402e' -> (Import Result ID: 'b0279fbb70c2c4f59d1d82b6ec5ddb8d') in 2.704 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8cc6da8bb9f8ffeea35414b676ea9b74 DependenciesID=136c9636871edbb0a4c2f7bf99e08f4b StaticDependenciesID=9fd4e9b2e1ad89e7cbffc601eff4d03f 
+Importing 'GUID: 737a1597422c12547a8714d76a9406ec - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapGBufferDebug.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapGBufferDebug.urtshader", keywords = <no keywords>
+    finished in 0.07 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 737a1597422c12547a8714d76a9406ec' -> (Import Result ID: '493d86ff9b00cb4d591cf1ae6cfaad90') in 0.144 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2053b24bb029c43a4b15d3f8752ad95d DependenciesID=8e8a4b8ab74e6f52068f4922084011c5 StaticDependenciesID=b513b01e29d0aa4d28825e4d4fb57fb4 
+Serialized file "Packages/com.unity.render-pipelines.core/Runtime/Lighting/SurfaceCache/PunctualLightSampling.urtshader.meta" contains a <unknown> object at version 1, below the supported minimum (2). Open and re-save the file to upgrade.
+Importing 'GUID: f32463968f29423cad25aee15a14b9f1 - Path: Packages/com.unity.render-pipelines.core/Runtime/Lighting/SurfaceCache/PunctualLightSampling.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "PunctualLightSampling.urtshader", keywords = <no keywords>
+    finished in 0.04 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: f32463968f29423cad25aee15a14b9f1' -> (Import Result ID: '705f4caa67d4ca13c5f41d6f2c4ae94c') in 0.611 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=385caba073877253b017648182a33b72 DependenciesID=3f77e0e0aa9ff2380ab9643ce03fe28a StaticDependenciesID=b63d74c4e924df89cb98a36e44fc1845 
+Importing 'GUID: 1451d029813b192429211be28181beab - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapNormalIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapNormalIntegration.urtshader", keywords = <no keywords>
+    finished in 0.03 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 1451d029813b192429211be28181beab' -> (Import Result ID: '861cd5642083cf9ba6009315dcc14bae') in 0.146 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0216c545f492835945a95b6739566e07 DependenciesID=65312d4694396a63662b9321a6fb16af StaticDependenciesID=5afd8eadeec03e368f74c3a5603c453d 
+Importing 'GUID: 94a070d33e408384bafc1dea4a565df9 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/RenderingLayerMask/TraceRenderingLayerMask.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "TraceRenderingLayerMask.urtshader", keywords = <no keywords>
+    finished in 0.03 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 94a070d33e408384bafc1dea4a565df9' -> (Import Result ID: '7e503062f6f4421f54b1ee4f008f2af3') in 0.357 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9c055be70ba457a1bae4979aea21f635 DependenciesID=d9590ad5d9dfd78aa223ea4269b4e03f StaticDependenciesID=25a592d065c9c4788553066128367c57 
+Importing 'GUID: 94a39d12848d8d64ca962a72b74e7c50 - Path: Packages/com.unity.render-pipelines.core/Runtime/Lighting/SurfaceCache/Estimation.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "Estimation.urtshader", keywords = <no keywords>
+    finished in 0.03 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 94a39d12848d8d64ca962a72b74e7c50' -> (Import Result ID: '65f841579aef0ad15374b2014a37ec03') in 0.352 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=58924966001ca6f85605f594e1a5129c DependenciesID=e735b3fcbc36443a8c6e166a9f978561 StaticDependenciesID=ffb0a11028fb7b99287455d15347e1d8 
+Importing 'GUID: f5ba4d424d4566249b3d94cf81a3e916 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapDirectDirectionalAndEnvironmentIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapDirectDirectionalAndEnvironmentIntegration.urtshader", keywords = <no keywords>
+    finished in 0.03 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: f5ba4d424d4566249b3d94cf81a3e916' -> (Import Result ID: 'd44060ca16cbc8f49efcea4af2d4a6a9') in 0.177 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b8203e5a8fc040e45ee3046f14761471 DependenciesID=02e244d393b0ed2187e571cd358c5af0 StaticDependenciesID=d4bdfd2147f181839dcd88d16b4cc45b 
+Importing 'GUID: 7624adbeb148b5c48ab5ab660cc2602a - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapIndirectIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapIndirectIntegration.urtshader", keywords = <no keywords>
+    finished in 0.05 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 7624adbeb148b5c48ab5ab660cc2602a' -> (Import Result ID: '982cf5bef3c0056231decea47fc475a4') in 0.208 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b671ec89872d9add81b21abb00e0dbe5 DependenciesID=bc96de56999c01bb4a39037e11cd49ef StaticDependenciesID=637eaa30376abb268136eb146f59c034 
+Importing 'GUID: 5951703b3d165764c95c653e98350884 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapDirectBRDFIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapDirectBRDFIntegration.urtshader", keywords = <no keywords>
+    finished in 0.03 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 5951703b3d165764c95c653e98350884' -> (Import Result ID: 'c268fad167e1105bc003220485f5431d') in 0.152 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=81093f9eaf95fc2f8fb854c5ec23d640 DependenciesID=c9543c567769a84926d500c51f1c761c StaticDependenciesID=059ad849da4bff5dcc29e3cff7813344 
+Importing 'GUID: 99ac6221b6ecd7b479be13e8b9866300 - Path: Packages/com.unity.render-pipelines.core/Tests/Editor/PathTracing/Shaders/TerrainRayMarchingTest.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "TerrainRayMarchingTest.urtshader", keywords = <no keywords>
+    finished in 0.05 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 99ac6221b6ecd7b479be13e8b9866300' -> (Import Result ID: 'dfa56d642569427ee49ea3de222e267e') in 0.145 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f9468ad1e2b3eb562016d2ea639b8a37 DependenciesID=1c6cac9bd8bb93e560c9b89945e9eb71 StaticDependenciesID=9bd449fe018a48415143d373811214ef 
+Importing 'GUID: e9f4de6d1e07fb94f9a60d35b618f724 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapGBufferIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapGBufferIntegration.urtshader", keywords = <no keywords>
+    finished in 0.03 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: e9f4de6d1e07fb94f9a60d35b618f724' -> (Import Result ID: '6c6a9ccc4f7ba169584a81a06c3c1342') in 0.185 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=485737e01b87252421de5e81ccff2a0a DependenciesID=64cebee6fda27e3939d62454f60a23a2 StaticDependenciesID=3c625e26646b7228663e0de2b2c1d69b 
+Importing 'GUID: 5a2a534753fbdb44e96c3c78b5a6999d - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/DynamicGI/DynamicGISkyOcclusion.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "DynamicGISkyOcclusion.urtshader", keywords = <no keywords>
+    finished in 0.05 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 5a2a534753fbdb44e96c3c78b5a6999d' -> (Import Result ID: '951ac7cf80ebc0631932a71e0a4c6ba2') in 0.333 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6d2afbad9e4875c9bc46ee637ecadcfb DependenciesID=7fb660265135b193b2f9ef34b3fabcf6 StaticDependenciesID=72ee5fda06862b709c15f6cbb7db6f05 
+Importing 'GUID: 5bbebdef5916845478fcef13fa10d89f - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapDirectStochasticLightIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapDirectStochasticLightIntegration.urtshader", keywords = <no keywords>
+    finished in 0.04 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 5bbebdef5916845478fcef13fa10d89f' -> (Import Result ID: 'ce1736bdea0ef9889de10ad9e5f12463') in 0.120 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e7da01d543747d21879e6363c17333ac DependenciesID=87421ca79e19db03c52d391144652d7e StaticDependenciesID=471ca71b6b19c4611a46691a7356c8a6 
+Importing 'GUID: 1c410815c01ce1d4d82c645c0cd45747 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapAOIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapAOIntegration.urtshader", keywords = <no keywords>
+    finished in 0.04 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 1c410815c01ce1d4d82c645c0cd45747' -> (Import Result ID: '28e29f638f4fd15e7c8e1e4e27780ea9') in 0.135 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c93d2758e48ec4190a542d585ead9fa4 DependenciesID=c88e885d209610b6459f44b964185672 StaticDependenciesID=219d1b7269d01f2442d424f53e04d073 
+Importing 'GUID: 2c32233d92a2d0745930664c087c5c9a - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationValidity.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationValidity.urtshader", keywords = <no keywords>
+    finished in 0.06 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 2c32233d92a2d0745930664c087c5c9a' -> (Import Result ID: '2521290d1c1ad3acc50e003f89b22f41') in 0.140 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f416450ede96cf30611a6c45102ab4c3 DependenciesID=89be31d2a545645f3e51f74bbc9b5dca StaticDependenciesID=89ce6b5e76d568c473e42bb2e82d857d 
+Importing 'GUID: ace95ac84e213794891b4bd7c9b3c158 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/LightmapValidityIntegration.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "LightmapValidityIntegration.urtshader", keywords = <no keywords>
+    finished in 0.13 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: ace95ac84e213794891b4bd7c9b3c158' -> (Import Result ID: '89606bb8aa89d76a6b7c6078789e5223') in 0.212 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=95069ae859f8ca187e929c02b56765e7 DependenciesID=05d716b1227c4fe9d9ce5870064c3e05 StaticDependenciesID=af3a8789fbe725883be9c99ebb7cf5e2 
+Importing 'GUID: 5ecdabd800f05984696f22ba95284516 - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationIndirect.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationIndirect.urtshader", keywords = <no keywords>
+    finished in 0.04 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 5ecdabd800f05984696f22ba95284516' -> (Import Result ID: 'd112a2e2409cbe2c7f4bc51d99245aa8') in 0.222 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89f4207435bf0a3e18e944a3fd979b5b DependenciesID=648896b8f6ebf875e66a28d76f020e98 StaticDependenciesID=1ad901001e2e557153e1de5753d25220 
+Importing 'GUID: 6e0b547bab30a804c8123974120d583f - Path: Packages/com.unity.render-pipelines.core/Tests/Runtime/PathTracing/PathIteratorTest.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "PathIteratorTest.urtshader", keywords = <no keywords>
+    finished in 0.09 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 6e0b547bab30a804c8123974120d583f' -> (Import Result ID: '7512888ef7a4169b5c98b742b62bfc02') in 0.230 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4431bf2da06c0f880fa9b5daa02ff41c DependenciesID=f01e0447463e16da8eea305472f001ee StaticDependenciesID=e24ea404bb4dabe55ffbcaa7b840b299 
+Importing 'GUID: de3013e16d99f2746ab1735ec06a660b - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationOcclusion.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationOcclusion.urtshader", keywords = <no keywords>
+    finished in 0.05 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: de3013e16d99f2746ab1735ec06a660b' -> (Import Result ID: '3fbd91a6304601b08e8f1ac2e4f5ceaf') in 0.213 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2699c2931e096b6fbaffcfdfe179dfd8 DependenciesID=d379b18ff6e554081ba3a3b967a0e4da StaticDependenciesID=d23a0c4a2896e547ad436f2fd232bb27 
+Importing 'GUID: fe7f1a959d1d3f544a208b7e8805e6cd - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationDirectDirectionalAndEnvironment.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationDirectDirectionalAndEnvironment.urtshader", keywords = <no keywords>
+    finished in 0.07 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: fe7f1a959d1d3f544a208b7e8805e6cd' -> (Import Result ID: 'ad015d9ba47566072f297e92ad8b94c2') in 0.145 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2bfe40cd81e4217567578c472e759084 DependenciesID=4193b6af03a9ee6165ae64fd9b22a3f5 StaticDependenciesID=b8525778ccd6bf87644fae631483c773 
+Importing 'GUID: 1f9bfe60b4ad75943a5281839c1a4e5c - Path: Packages/com.unity.render-pipelines.core/Runtime/PathTracing/Shaders/ProbeIntegrationDirectStochasticLight.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "ProbeIntegrationDirectStochasticLight.urtshader", keywords = <no keywords>
+    finished in 0.05 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: 1f9bfe60b4ad75943a5281839c1a4e5c' -> (Import Result ID: 'fc95f4b01bdd4b9f5b02e15908edb668') in 0.277 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0165c97a264c0b39b32cb7383a0aa85f DependenciesID=4526da857f945392368ae777a8273bb7 StaticDependenciesID=bb23e9aed0fe8778db1283cad6c57003 
+Importing 'GUID: ff2cbab5da58bf04d82c5f34037ed123 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/ProbeVolume/VirtualOffset/TraceVirtualOffset.urtshader' with importer (ScriptedImporter : Unity.Rendering.LightTransport.Editor:UnityEditor.Rendering.UnifiedRayTracing:UnifiedRTShaderImporter)
+
+Compiling Ray Tracing Shader "TraceVirtualOffset.urtshader", keywords = <no keywords>
+    finished in 0.06 seconds. Local cache hits 1, remote cache hits 0, compiled 0 platform variants
+Imported 'GUID: ff2cbab5da58bf04d82c5f34037ed123' -> (Import Result ID: '014876f68e32e22b2e31787f80f8d246') in 0.127 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1bec9de2bad8ac09e708b6237633a072 DependenciesID=a1e354e5e2da1a03cbfc8727621f3f13 StaticDependenciesID=577fb2ca56f9c9cef1dba593cc7f61b6 
+Importing 'GUID: ae14109d864ad904cb8f45a57e5fa1bd - Path: Assets/Player.prefab' with importer (PrefabImporter)
+Imported 'GUID: ae14109d864ad904cb8f45a57e5fa1bd' -> (Import Result ID: '492ebcf42a5d975c7dfd5621aea7c8f0') in 0.463 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=595cc53e033e09e2362d24cd737e45d9 DependenciesID=cdadee1848ac873b1c703e6136b11a84 StaticDependenciesID=ad3f66e50abbf5afc5010a58b29a7c9c 
+Worker ready: AssetImportWorkerHW0 0
+Refreshing native plugins compatible for Editor in 673.70 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=fb636d5a6ee9c5a4faa7556d13321bab): Total: 144.731 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=64 (actual=64, local cache=0, cache server=0)
+		Asset DB Process Time: managed=135 ms, native=87239 ms
+		Asset DB Callback time: managed=5600 ms, native=20472 ms
+		Scripting: domain reloads=1, domain reload time=2738 ms, compile time=28336 ms, other=207 ms
+		Project Asset Count: scripts=1859, non-scripts=4141
+		Asset File Changes: new=0, changed=43, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 310.140ms
+	ApplyChangesToAssetFolders: 7.024ms
+	Scan: 1686.225ms
+	Collect global state as custom dependencies: 58.877ms
+	OnSourceAssetsModified: 1.444ms
+	CategorizeScriptCompilationAssets: 340.912ms
+	ProcessAssetsWithTransientArtifactChanges: 219.878ms
+	CategorizeAssets: 139.160ms
+	CompileScripts: 28336.336ms
+	ImportOutOfDateAssets: 83074.407ms (40619.443ms without children)
+		ImportManagerImport: 42428.497ms (8.495ms without children)
+			UpdateCategorizedAssets: 4.677ms
+		ReloadNativeAssets: 0.058ms
+		UnloadImportedAssets: 4.802ms
+		ReloadImportedAssets: 35.480ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.713ms
+		ImportSchedulerStart: 19.878ms
+	PostProcessAllAssets: 25105.294ms
+		ComputeShaderImportPostprocess 11222.856ms
+		RaytracingShaderImportPostprocess 8164.049ms
+		XRBuildSystem.XRAssetImported 14.069ms
+		VCAutoAddAssetPostprocess 5.601ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 0.758ms
+		PostProcessCallbackCreateDeferredMaterials 0.593ms
+		BlockShaderImporter.PostprocessAllAssets 0.380ms
+		ShaderAssetModifiedCallback 0.313ms
+		WindowTitlePostprocess 0.219ms
+		SpeedTreeImporter.PostprocessAllAssets 0.161ms
+		AssemblyValidation.PostprocessAllAssets 0.121ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 0.115ms
+		MonoPostProcessAllAssets: 5594.413ms
+			AssetPostprocessor.OnPostprocessAllAssets 3905.974ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 1240.042ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 176.009ms
+			SyncVS.PostprocessSyncProject 117.339ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 33.643ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 12.512ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 9.163ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 7.425ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 7.390ms
+			AssetChangedListener.OnPostprocessAllAssets 4.720ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 4.501ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 4.010ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 2.974ms
+			MaterialPostprocessor.OnPostprocessAllAssets 2.966ms
+			PostProcessor.OnPostprocessAllAssets 2.396ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.793ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.772ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 1.650ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 1.463ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 1.409ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 1.347ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.087ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.037ms
+			AssetEvents.OnPostprocessAllAssets 1.027ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 1.005ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.946ms
+			AssetProcessor.OnPostprocessAllAssets 0.906ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.883ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.790ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.719ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.658ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.637ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.431ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.401ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.388ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.361ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.358ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.325ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.317ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.226ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.194ms
+	PostAssetChangesProfiler: 693.174ms
+	UnloadStreamsBegin: 2.170ms
+	PersistCurrentRevisions: 1.356ms
+	GenerateScriptTypeHashes: 6.976ms
+	GenerateScriptTypeSerializationHashes: 11.642ms
+	Untracked: 4630.863ms
+
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 6.723ms
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-AQUA ECLIPSE
+Unloading 142 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7842 unused Assets / (14.8 MB). Loaded Objects now: 8675.
+Memory consumption went from 472.9 MB to 458.2 MB.
+Total: 46.754700 ms (FindLiveObjects: 1.622700 ms CreateObjectMapping: 0.667800 ms MarkObjects: 17.215900 ms  DeleteObjects: 26.744000 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Loaded scene 'Library/Unused/ad9c7dea8ea8a9744ae740ab22ee8a89'
+	Deserialize:            1.562 ms
+	Integration:            10.437 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       79.851 ms
+	Total Operation Time:   91.853 ms
+
+Asset Pipeline Refresh (id=8f7cae3a08c43c24781b605f4e8598a7): Total: 0.872 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=872 ms
+		Asset DB Callback time: managed=0 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1859, non-scripts=4141
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 2
+	ApplyChangesToAssetFolders: 0.572ms
+	Scan: 621.943ms
+	Collect global state as custom dependencies: 1.309ms
+	ProcessAssetsWithTransientArtifactChanges: 2.144ms
+	CategorizeAssets: 97.743ms
+	ImportOutOfDateAssets: 2.837ms (0.460ms without children)
+		ReloadNativeAssets: 0.160ms
+		UnloadImportedAssets: 0.184ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.436ms
+		ImportSchedulerStart: 0.593ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.694ms
+	UnloadStreamsBegin: 1.498ms
+	PersistCurrentRevisions: 0.273ms
+	Untracked: 76.321ms
+
+Opening scene 'Assets/Scenes/MainMenu.unity'
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MainMenu.unity'
+	Deserialize:            791.761 ms
+	Integration:            238.941 ms
+	Integration of assets:  2.686 ms
+	Thread Wait Time:       -0.058 ms
+	Total Operation Time:   1033.330 ms
+Unloading 1226 unused Assets / (38.8 MB). Loaded Objects now: 8909.
+Memory consumption went from 508.4 MB to 469.6 MB.
+Total: 23.414100 ms (FindLiveObjects: 0.954600 ms CreateObjectMapping: 0.325900 ms MarkObjects: 19.683100 ms  DeleteObjects: 2.061300 ms)
+
+Importing 'GUID: 5c856c19dd3dbe34fa20ef5a66f7e72d - Path: Assets/Scenes/MainMenu.unity' with importer (DefaultImporter)
+Imported 'GUID: 5c856c19dd3dbe34fa20ef5a66f7e72d' -> (Import Result ID: '4322779b2233b2ba2931391145310b11') in 0.023 seconds [static dependencies only]. Details - ImportResultOutputID=02a9ad0da52ae00c3f8be0b952f064b0 DependenciesID=8ecf27c3de8be464f3cfed6f7c64c45f StaticDependenciesID=ff519a41d9d53dc765fc65715f7ccb88 
+Refreshing native plugins compatible for Editor in 4.41 ms, found 5 plugins.
+Asset Pipeline Refresh (id=3e82ba1af7844d646a86cd84d730d371): Total: 0.103 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/Tutorial Map.unity'
+Unloading 36 Unused Serialized files (Serialized files now loaded: 0)
+Lighting data asset ‘LightingData’ is incompatible with the current Unity version because the scene it was baked for was not serialized. Please use Generate Lighting to rebuild the lighting data, or assign the target scene to the Lighting Data Asset in the inspector.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.SceneManagement.EditorSceneManager:OpenScene (string,UnityEditor.SceneManagement.OpenSceneMode)
+Round2Verification:PrepareScenes () (at Assets/Editor/Round2Verification.cs:65)
+Round2Verification:Run () (at Assets/Editor/Round2Verification.cs:31)
+
+[Assets/Editor/Round2Verification.cs line 65]
+
+Loaded scene 'Assets/Scenes/Tutorial Map.unity'
+	Deserialize:            433.449 ms
+	Integration:            889.825 ms
+	Integration of assets:  1.405 ms
+	Thread Wait Time:       0.029 ms
+	Total Operation Time:   1324.708 ms
+Unloading 169 unused Assets / (1.6 MB). Loaded Objects now: 9808.
+Memory consumption went from 0.53 GB to 0.53 GB.
+Total: 21.426300 ms (FindLiveObjects: 0.796300 ms CreateObjectMapping: 0.220800 ms MarkObjects: 19.222300 ms  DeleteObjects: 0.774200 ms)
+
+Importing 'GUID: b1c29b9ed9e52ad4ea1fe0cad07febb3 - Path: Assets/Scenes/Tutorial Map.unity' with importer (DefaultImporter)
+Imported 'GUID: b1c29b9ed9e52ad4ea1fe0cad07febb3' -> (Import Result ID: '69df9ba6f5dcce446da02c3e125d93b6') in 0.069 seconds [static dependencies only]. Details - ImportResultOutputID=20f3d81083628440c0f853b8a3a84bce DependenciesID=6c7d590b69a959be6aec6726a9b73c66 StaticDependenciesID=f4c3095fb5868f2fe3d65827cfc0cbc7 
+Refreshing native plugins compatible for Editor in 3.85 ms, found 5 plugins.
+Asset Pipeline Refresh (id=094be56293b255a4a9df1cac542ce2a3): Total: 0.187 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/1 stage.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/1 stage.unity'
+	Deserialize:            200.690 ms
+	Integration:            209.429 ms
+	Integration of assets:  0.049 ms
+	Thread Wait Time:       -0.006 ms
+	Total Operation Time:   410.163 ms
+Unloading 238 unused Assets / (1.8 MB). Loaded Objects now: 9756.
+Memory consumption went from 0.53 GB to 0.53 GB.
+Total: 24.930500 ms (FindLiveObjects: 0.839700 ms CreateObjectMapping: 0.254500 ms MarkObjects: 22.673500 ms  DeleteObjects: 0.595600 ms)
+
+Importing 'GUID: b8a59c11545f624449af557d5257217c - Path: Assets/Scenes/1 stage.unity' with importer (DefaultImporter)
+Imported 'GUID: b8a59c11545f624449af557d5257217c' -> (Import Result ID: '3225c6a551a7a9eaf93b97f428464998') in 0.042 seconds [static dependencies only]. Details - ImportResultOutputID=5a28422a123d1f949785bf61e67718fc DependenciesID=9f7e66b8abda8d4b16da89aa147c8da8 StaticDependenciesID=fc03be0e7bc481c95c3af793553f9959 
+Refreshing native plugins compatible for Editor in 3.99 ms, found 5 plugins.
+Asset Pipeline Refresh (id=6e7c0223be10d734cb5a5db9fa661d18): Total: 0.158 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/2 stage/2 stage.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/2 stage/2 stage.unity'
+	Deserialize:            327.235 ms
+	Integration:            53.843 ms
+	Integration of assets:  0.089 ms
+	Thread Wait Time:       -0.029 ms
+	Total Operation Time:   381.138 ms
+Unloading 272 unused Assets / (1.8 MB). Loaded Objects now: 10093.
+Memory consumption went from 0.52 GB to 0.52 GB.
+Total: 23.489000 ms (FindLiveObjects: 1.003300 ms CreateObjectMapping: 1.338000 ms MarkObjects: 20.056200 ms  DeleteObjects: 0.647700 ms)
+
+Importing 'GUID: 85644ae239b40324b9d1336ea19955ef - Path: Assets/Scenes/2 stage/2 stage.unity' with importer (DefaultImporter)
+Imported 'GUID: 85644ae239b40324b9d1336ea19955ef' -> (Import Result ID: 'bb38b601b3f13fba0759f6617d62fe8a') in 0.058 seconds [static dependencies only]. Details - ImportResultOutputID=dcacf20f9ff8f5150de0a882fdbccc23 DependenciesID=a5c3d2c827ef1933ab4b0daae39d0dff StaticDependenciesID=e37234fe6c7cc01b8444d4416880f404 
+Refreshing native plugins compatible for Editor in 4.09 ms, found 5 plugins.
+Asset Pipeline Refresh (id=226c80627179d254fbb88e8c25b11707): Total: 0.217 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/3stage/3 stage extra/3 stage boss.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage boss.unity'
+	Deserialize:            59.947 ms
+	Integration:            179.820 ms
+	Integration of assets:  0.016 ms
+	Thread Wait Time:       0.012 ms
+	Total Operation Time:   239.795 ms
+Unloading 670 unused Assets / (9.4 MB). Loaded Objects now: 9338.
+Memory consumption went from 0.51 GB to 0.50 GB.
+Total: 24.771700 ms (FindLiveObjects: 1.099600 ms CreateObjectMapping: 0.262800 ms MarkObjects: 21.509200 ms  DeleteObjects: 1.309000 ms)
+
+Importing 'GUID: 1c9a7e5450bb0964c82b4f884df7f866 - Path: Assets/Scenes/3stage/3 stage extra/3 stage boss.unity' with importer (DefaultImporter)
+Imported 'GUID: 1c9a7e5450bb0964c82b4f884df7f866' -> (Import Result ID: '1d358accfeed10ba273c84f8864dc0ca') in 0.092 seconds [static dependencies only]. Details - ImportResultOutputID=55357f8e77b3e6e6c7b87b70d30c1558 DependenciesID=3edd65a7ca6d8b35bab4d146e7a98299 StaticDependenciesID=b0552391895ebbb9f4e8ca74d44690a5 
+Refreshing native plugins compatible for Editor in 2.85 ms, found 5 plugins.
+Asset Pipeline Refresh (id=51f57c1caaf12a54288e97cce8bcc476): Total: 0.222 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/3stage/3 stage extra/3 stage final test.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage final test.unity'
+	Deserialize:            97.643 ms
+	Integration:            64.124 ms
+	Integration of assets:  0.027 ms
+	Thread Wait Time:       0.158 ms
+	Total Operation Time:   161.953 ms
+Unloading 168 unused Assets / (1.6 MB). Loaded Objects now: 9341.
+Memory consumption went from 510.7 MB to 509.1 MB.
+Total: 22.621700 ms (FindLiveObjects: 0.841500 ms CreateObjectMapping: 0.231000 ms MarkObjects: 20.489400 ms  DeleteObjects: 0.573900 ms)
+
+Importing 'GUID: 1e5e0623ecebbba4bb007bd67becced9 - Path: Assets/Scenes/3stage/3 stage extra/3 stage final test.unity' with importer (DefaultImporter)
+Imported 'GUID: 1e5e0623ecebbba4bb007bd67becced9' -> (Import Result ID: '53f0c312d8d61c9102e9d61bb5a085ea') in 0.026 seconds [static dependencies only]. Details - ImportResultOutputID=1a8440a0ea47f887d710160afee86fdf DependenciesID=6115c461f658de92124b1ec51145e1a6 StaticDependenciesID=eb9ad04b67d7db191523f2a91bda8195 
+Refreshing native plugins compatible for Editor in 4.05 ms, found 5 plugins.
+Asset Pipeline Refresh (id=3df9246d8d36e9b42b814bea52391663): Total: 0.116 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/3stage/3 stage extra/3 stage lake.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage lake.unity'
+	Deserialize:            52.541 ms
+	Integration:            16.930 ms
+	Integration of assets:  0.018 ms
+	Thread Wait Time:       0.288 ms
+	Total Operation Time:   69.776 ms
+Unloading 170 unused Assets / (2.7 MB). Loaded Objects now: 9339.
+Memory consumption went from 509.2 MB to 506.5 MB.
+Total: 20.516800 ms (FindLiveObjects: 0.878800 ms CreateObjectMapping: 0.233200 ms MarkObjects: 18.293000 ms  DeleteObjects: 0.597400 ms)
+
+Importing 'GUID: 47f2e9c0c629f69458debe753ea61941 - Path: Assets/Scenes/3stage/3 stage extra/3 stage lake.unity' with importer (DefaultImporter)
+Imported 'GUID: 47f2e9c0c629f69458debe753ea61941' -> (Import Result ID: 'a2318f96be91f082b2ed4aa992c9d18e') in 0.046 seconds [static dependencies only]. Details - ImportResultOutputID=9985767dfc2f8b43391d4247ff35dd25 DependenciesID=23fa76ea10f9f7628900e7a0f30602af StaticDependenciesID=6694248ad32264b9b226008a2ee81501 
+Refreshing native plugins compatible for Editor in 3.79 ms, found 5 plugins.
+Asset Pipeline Refresh (id=7223ddd73e8a4f944b3da86f0f230cef): Total: 0.123 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/3stage/3 stage extra/3 stage pump.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage pump.unity'
+	Deserialize:            105.731 ms
+	Integration:            28.190 ms
+	Integration of assets:  0.023 ms
+	Thread Wait Time:       0.133 ms
+	Total Operation Time:   134.077 ms
+Unloading 168 unused Assets / (1.6 MB). Loaded Objects now: 9341.
+Memory consumption went from 510.7 MB to 509.1 MB.
+Total: 21.333500 ms (FindLiveObjects: 0.774800 ms CreateObjectMapping: 0.234900 ms MarkObjects: 19.308200 ms  DeleteObjects: 0.565900 ms)
+
+Importing 'GUID: 01cffa1e9ba337c489e40214054594be - Path: Assets/Scenes/3stage/3 stage extra/3 stage pump.unity' with importer (DefaultImporter)
+Imported 'GUID: 01cffa1e9ba337c489e40214054594be' -> (Import Result ID: '0147854807c31cc3564a5700afdb5543') in 0.026 seconds [static dependencies only]. Details - ImportResultOutputID=62c3aa5830f4f288d62c4eaff80255f5 DependenciesID=9f3ecc1d8e474ca29bc0f139ce946193 StaticDependenciesID=b9e6c717a2fbc3ce15821785c2c6b9e7 
+Refreshing native plugins compatible for Editor in 4.76 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=c32eee0213c37bc4d9f60234394a1169): Total: 0.354 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=338 ms
+		Asset DB Callback time: managed=3 ms, native=11 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1859, non-scripts=4141
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.205ms
+	Scan: 297.581ms
+	Collect global state as custom dependencies: 0.435ms
+	ProcessAssetsWithTransientArtifactChanges: 0.086ms
+	CategorizeAssets: 4.330ms
+	ImportOutOfDateAssets: 30.368ms (0.509ms without children)
+		ImportManagerImport: 27.567ms (0.844ms without children)
+		ReloadNativeAssets: 0.124ms
+		UnloadImportedAssets: 0.239ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.138ms
+		ImportSchedulerStart: 0.775ms
+	PostProcessAllAssets: 9.723ms
+		XRBuildSystem.XRAssetImported 5.850ms
+		MonoPostProcessAllAssets: 3.706ms
+			SyncVS.PostprocessSyncProject 2.047ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.228ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.188ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.182ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.142ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.124ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.061ms
+	PostAssetChangesProfiler: 5.126ms
+	GatherAllCurrentPrimaryImportResultRevisions: 1.657ms
+	UnloadStreamsBegin: 0.084ms
+	PersistCurrentRevisions: 0.387ms
+	Untracked: 3.521ms
+
+Opening scene 'Assets/Scenes/3stage/3 stage extra/3 stage shrine.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage shrine.unity'
+	Deserialize:            73.944 ms
+	Integration:            34.392 ms
+	Integration of assets:  0.019 ms
+	Thread Wait Time:       0.092 ms
+	Total Operation Time:   108.447 ms
+Unloading 168 unused Assets / (1.7 MB). Loaded Objects now: 9341.
+Memory consumption went from 511.9 MB to 510.2 MB.
+Total: 23.388400 ms (FindLiveObjects: 0.759000 ms CreateObjectMapping: 0.358800 ms MarkObjects: 19.458000 ms  DeleteObjects: 2.264500 ms)
+
+Importing 'GUID: e0d44c942ec82be4f864082e6e492d5d - Path: Assets/Scenes/3stage/3 stage extra/3 stage shrine.unity' with importer (DefaultImporter)
+Imported 'GUID: e0d44c942ec82be4f864082e6e492d5d' -> (Import Result ID: 'b36ced1c595dabfdeb6c5401e053d9cf') in 0.031 seconds [static dependencies only]. Details - ImportResultOutputID=c8b13cf512ffaa76d1bd8dd783078214 DependenciesID=abf55faa2f1f8e7ed5c1f068228265c9 StaticDependenciesID=4569735616da0b764eb327b6877285de 
+Refreshing native plugins compatible for Editor in 2.69 ms, found 5 plugins.
+Asset Pipeline Refresh (id=99963f0d64320104fa0a6a18b093fc5f): Total: 0.110 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/3stage/3 stage extra/3 stage tower.unity'
+Unloading 33 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage tower.unity'
+	Deserialize:            164.366 ms
+	Integration:            23.079 ms
+	Integration of assets:  0.477 ms
+	Thread Wait Time:       0.014 ms
+	Total Operation Time:   187.936 ms
+Unloading 168 unused Assets / (1.7 MB). Loaded Objects now: 9436.
+Memory consumption went from 509.6 MB to 507.9 MB.
+Total: 24.817400 ms (FindLiveObjects: 1.070800 ms CreateObjectMapping: 0.283100 ms MarkObjects: 22.241400 ms  DeleteObjects: 0.447600 ms)
+
+Importing 'GUID: fa3696e8de1078545ad9ea127162e828 - Path: Assets/Scenes/3stage/3 stage extra/3 stage tower.unity' with importer (DefaultImporter)
+Imported 'GUID: fa3696e8de1078545ad9ea127162e828' -> (Import Result ID: '861a2f732664fb82f514c572b78226e0') in 0.030 seconds [static dependencies only]. Details - ImportResultOutputID=55dcad439593ec75ddb7d591ec2f44a6 DependenciesID=d564bbe2818885ccd66131293f7941a9 StaticDependenciesID=1bb2923b3da094a3176ee6614042001b 
+Refreshing native plugins compatible for Editor in 3.05 ms, found 5 plugins.
+Asset Pipeline Refresh (id=a40c2bea2e7b3a94e871efa8b60383d1): Total: 0.140 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/3stage/3 stage main.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/3stage/3 stage main.unity'
+	Deserialize:            74.859 ms
+	Integration:            24.005 ms
+	Integration of assets:  0.020 ms
+	Thread Wait Time:       0.252 ms
+	Total Operation Time:   99.137 ms
+Unloading 177 unused Assets / (1.7 MB). Loaded Objects now: 9361.
+Memory consumption went from 510.4 MB to 508.7 MB.
+Total: 21.058600 ms (FindLiveObjects: 0.781500 ms CreateObjectMapping: 0.210900 ms MarkObjects: 19.154300 ms  DeleteObjects: 0.460200 ms)
+
+Importing 'GUID: 6c785ee50f1f3234cb14ed88b03c374c - Path: Assets/Scenes/3stage/3 stage main.unity' with importer (DefaultImporter)
+Imported 'GUID: 6c785ee50f1f3234cb14ed88b03c374c' -> (Import Result ID: '6ad07805c74f407d002fbd1797b5bdbb') in 0.042 seconds [static dependencies only]. Details - ImportResultOutputID=8fc5ebdade432257052d1530be92a184 DependenciesID=7018cc615c01f8654d71a2a422f46384 StaticDependenciesID=96f3580e46556e64df46bdeb9557e729 
+Refreshing native plugins compatible for Editor in 2.82 ms, found 5 plugins.
+Asset Pipeline Refresh (id=6e107e7b490b7a34ba7db8aa1ec7e774): Total: 0.114 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/IntegrationVariants/Tutorial Map - Previous Integration.unity'
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Script 'InteractableWaterGate' on GameObject WaterGate has possibly missing Required Components!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.SceneManagement.EditorSceneManager:OpenScene (string,UnityEditor.SceneManagement.OpenSceneMode)
+Round2Verification:PrepareScenes () (at Assets/Editor/Round2Verification.cs:65)
+Round2Verification:Run () (at Assets/Editor/Round2Verification.cs:31)
+
+[Assets/Editor/Round2Verification.cs line 65]
+
+Loaded scene 'Assets/Scenes/IntegrationVariants/Tutorial Map - Previous Integration.unity'
+	Deserialize:            106.580 ms
+	Integration:            287.463 ms
+	Integration of assets:  1.239 ms
+	Thread Wait Time:       0.041 ms
+	Total Operation Time:   395.323 ms
+Unloading 200 unused Assets / (1.7 MB). Loaded Objects now: 9650.
+Memory consumption went from 0.53 GB to 0.53 GB.
+Total: 17.806300 ms (FindLiveObjects: 0.859900 ms CreateObjectMapping: 0.214000 ms MarkObjects: 15.675100 ms  DeleteObjects: 0.554200 ms)
+
+Importing 'GUID: ac7662ddbcf65f2194dcff2cec5fc1f1 - Path: Assets/Scenes/IntegrationVariants/Tutorial Map - Previous Integration.unity' with importer (DefaultImporter)
+Imported 'GUID: ac7662ddbcf65f2194dcff2cec5fc1f1' -> (Import Result ID: 'a0fb75f114b4b6d2a7c1ecb0c143cf1b') in 0.395 seconds [static dependencies only]. Details - ImportResultOutputID=8a7185d2fe72379ee86c3d77f17ecd41 DependenciesID=0b313e20bb2faf646d2fad8dd00a941f StaticDependenciesID=2ca7f283cf2cb6c15196094c9ef6b773 
+Refreshing native plugins compatible for Editor in 4.36 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=10b78608cf22f5d44acd66a3afab0141): Total: 0.583 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=567 ms
+		Asset DB Callback time: managed=2 ms, native=12 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1859, non-scripts=4141
+		Asset File Changes: new=0, changed=1, moved=0, deleted=0
+		Scan Filter Count: 4
+	ApplyChangesToAssetFolders: 0.162ms
+	Scan: 121.406ms
+	Collect global state as custom dependencies: 0.570ms
+	OnSourceAssetsModified: 0.135ms
+	ProcessAssetsWithTransientArtifactChanges: 0.091ms
+	CategorizeAssets: 38.589ms
+	ImportOutOfDateAssets: 399.766ms (0.557ms without children)
+		ImportManagerImport: 396.669ms (1.123ms without children)
+		ReloadNativeAssets: 0.161ms
+		UnloadImportedAssets: 0.235ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.532ms
+		ImportSchedulerStart: 0.594ms
+	PostProcessAllAssets: 10.485ms
+		XRBuildSystem.XRAssetImported 7.698ms
+		MonoPostProcessAllAssets: 2.596ms
+			SyncVS.PostprocessSyncProject 1.484ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.239ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.169ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.088ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.080ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.075ms
+	PostAssetChangesProfiler: 4.684ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.737ms
+	UnloadStreamsBegin: 0.469ms
+	PersistCurrentRevisions: 0.344ms
+	Untracked: 5.690ms
+
+Opening scene 'Assets/Scenes/IntegrationVariants/1 stage - Partner A.unity'
+Unloading 33 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/IntegrationVariants/1 stage - Partner A.unity'
+	Deserialize:            52.545 ms
+	Integration:            110.675 ms
+	Integration of assets:  1.024 ms
+	Thread Wait Time:       0.026 ms
+	Total Operation Time:   164.269 ms
+Unloading 317 unused Assets / (2.8 MB). Loaded Objects now: 9241.
+Memory consumption went from 0.53 GB to 0.53 GB.
+Total: 22.743500 ms (FindLiveObjects: 1.119400 ms CreateObjectMapping: 0.289000 ms MarkObjects: 20.109500 ms  DeleteObjects: 0.698100 ms)
+
+Importing 'GUID: 8bab78a9a3a34b64bc8ba841c20bedf9 - Path: Assets/Scenes/IntegrationVariants/1 stage - Partner A.unity' with importer (DefaultImporter)
+Imported 'GUID: 8bab78a9a3a34b64bc8ba841c20bedf9' -> (Import Result ID: 'fef68996258c5a2b6ec80a075c1998e0') in 0.033 seconds [static dependencies only]. Details - ImportResultOutputID=10c81beddc2cd39ad712d072191b62cd DependenciesID=ab10c36b201c17b54219a5248d14d7f2 StaticDependenciesID=ebf58ba3eb7c4c35b44d38015e9deb3f 
+Refreshing native plugins compatible for Editor in 4.31 ms, found 5 plugins.
+Asset Pipeline Refresh (id=7b9e90488a064af4996f8420ac0976a4): Total: 0.143 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/MapProgress_Stage1Progress.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MapProgress_Stage1Progress.unity'
+	Deserialize:            25.373 ms
+	Integration:            16.529 ms
+	Integration of assets:  0.009 ms
+	Thread Wait Time:       0.033 ms
+	Total Operation Time:   41.944 ms
+Unloading 331 unused Assets / (13.4 MB). Loaded Objects now: 8831.
+Memory consumption went from 0.50 GB to 502.0 MB.
+Total: 25.051400 ms (FindLiveObjects: 0.738600 ms CreateObjectMapping: 0.316500 ms MarkObjects: 22.488900 ms  DeleteObjects: 0.892500 ms)
+
+Importing 'GUID: 76ea2197cd3bea943948c0ed9c29ef64 - Path: Assets/Scenes/MapProgress_Stage1Progress.unity' with importer (DefaultImporter)
+Imported 'GUID: 76ea2197cd3bea943948c0ed9c29ef64' -> (Import Result ID: '7ce40f7840a961ac56867b1e12672593') in 0.015 seconds [static dependencies only]. Details - ImportResultOutputID=9b226d9c8a4591388217e95262eb39fa DependenciesID=aa3dca6740aa6ce3a82666185b073d64 StaticDependenciesID=ec61d5449091b93d6f1a16f04137818c 
+Refreshing native plugins compatible for Editor in 2.81 ms, found 5 plugins.
+Asset Pipeline Refresh (id=951f216f4cff6d849bf75e253ab1634e): Total: 0.117 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/MapProgress_Stage21Progress.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MapProgress_Stage21Progress.unity'
+	Deserialize:            5.717 ms
+	Integration:            16.258 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       0.021 ms
+	Total Operation Time:   22.000 ms
+Unloading 227 unused Assets / (1.2 MB). Loaded Objects now: 8951.
+Memory consumption went from 498.9 MB to 497.7 MB.
+Total: 23.351600 ms (FindLiveObjects: 0.757000 ms CreateObjectMapping: 0.244000 ms MarkObjects: 21.389200 ms  DeleteObjects: 0.484000 ms)
+
+Importing 'GUID: 42ad826babe281f48a59b8ce4a6b06e2 - Path: Assets/Scenes/MapProgress_Stage21Progress.unity' with importer (DefaultImporter)
+Imported 'GUID: 42ad826babe281f48a59b8ce4a6b06e2' -> (Import Result ID: '36548ea8f36eae5c20192339378f2e62') in 0.012 seconds [static dependencies only]. Details - ImportResultOutputID=7618609035821167d10787dd97c1332c DependenciesID=03a21e671858f9a044a473dc64077233 StaticDependenciesID=718973cb60cf2bf46e78cbc2e4a3e9f6 
+Refreshing native plugins compatible for Editor in 3.20 ms, found 5 plugins.
+Asset Pipeline Refresh (id=f8ea3a86a6dcdca4f9e8f5ad72aaea5a): Total: 0.158 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/MapProgress_Stage22Progress.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MapProgress_Stage22Progress.unity'
+	Deserialize:            3.827 ms
+	Integration:            15.822 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       0.035 ms
+	Total Operation Time:   19.687 ms
+Unloading 287 unused Assets / (1.2 MB). Loaded Objects now: 9019.
+Memory consumption went from 499.1 MB to 497.9 MB.
+Total: 23.036200 ms (FindLiveObjects: 0.764300 ms CreateObjectMapping: 0.257500 ms MarkObjects: 21.026800 ms  DeleteObjects: 0.521600 ms)
+
+Importing 'GUID: edcabaa1383cfa447ad15c6b55e464ee - Path: Assets/Scenes/MapProgress_Stage22Progress.unity' with importer (DefaultImporter)
+Imported 'GUID: edcabaa1383cfa447ad15c6b55e464ee' -> (Import Result ID: 'a82289cd06a8c5f070b675d897053ba5') in 0.013 seconds [static dependencies only]. Details - ImportResultOutputID=7942d97c2214828b2aec507827854bbc DependenciesID=6de92b3e6e9c64988f8afe0ae79a35a5 StaticDependenciesID=9c52ebbecfe492609d6aa8554a34179c 
+Refreshing native plugins compatible for Editor in 3.46 ms, found 5 plugins.
+Asset Pipeline Refresh (id=04cbfdd047644984aa5b5e5c40ebb860): Total: 0.104 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PlayerInteractionVerification PASSED
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlayerInteractionVerification:Run () (at Assets/Editor/PlayerInteractionVerification.cs:73)
+Round2Verification:Run () (at Assets/Editor/Round2Verification.cs:32)
+
+(Filename: Assets/Editor/PlayerInteractionVerification.cs Line: 73)
+
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 321 unused Assets / (6.0 MB). Loaded Objects now: 8707.
+Memory consumption went from 508.2 MB to 502.2 MB.
+Total: 23.867100 ms (FindLiveObjects: 1.288500 ms CreateObjectMapping: 0.452300 ms MarkObjects: 20.551600 ms  DeleteObjects: 0.798700 ms)
+
+D3D11 device created for Microsoft Media Foundation video decoding.
+[Project] Loading completed in 188.657 seconds
+	Project init time: 				168.134 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.544 seconds
+		Asset Database init time: 		3.544 seconds
+		Global illumination init time: 	0.005 seconds
+		Assemblies load time: 			3.188 seconds
+		Unity extensions init time: 	0.235 seconds
+		Asset Database refresh time: 	144.731 seconds
+	Scene opening time: 			20.064 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1795215028736,"processId":20240,"projectLoad":188.6572793,"projectInit":168.1337614,"templateInit":0.0,"packageManagerInit":0.5437515,"assetDatabaseInit":3.5440483,"globalIlluminationInit":0.0051898,"assembliesLoad":3.1878991,"unityExtensionsInit":0.2348928,"assetDatabaseRefresh":144.7313744,"sceneOpening":20.0640966}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1795215028737,"processId":20240,"editorVersion":"6000.6.9f1 (8c45277fb9c5)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+SpriteAtlasPacking completed in 0.010354 sec
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 5.67 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.305 seconds
+Domain Reload Profiling: 3876ms
+	BeginReloadAssembly (758ms)
+		DisableScriptedObjects (221ms)
+		CreateAndSetChildDomain (216ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (29ms)
+	initialDomainReloadingComplete (136ms)
+	LoadAllAssembliesAndSetupDomain (627ms)
+		LoadAssemblies (325ms)
+		TypeCache.Refresh (16ms)
+		AnalyzeDomain (53ms)
+			ResolveRequiredComponents (47ms)
+	FinalizeReload (2307ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (251ms)
+			ProcessInitializeOnLoadAttributes (640ms)
+			ProcessInitializeOnLoadMethodAttributes (469ms)
+			AfterProcessingInitializeOnLoad (20ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (109ms)
+No restricted APIs configured; Validation skipped.
+Checking 19 assemblies for restricted APIs found 0 usage(s) in 18 ms
+Refreshing native plugins compatible for Editor in 3.82 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=3bb268d0e17bd8a4c8a64a34d048b4cb): Total: 21.710 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3126 ms
+		Asset DB Callback time: managed=3244 ms, native=13653 ms
+		Scripting: domain reloads=1, domain reload time=1680 ms, compile time=5 ms, other=0 ms
+		Project Asset Count: scripts=1859, non-scripts=4141
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 840.484ms
+	ApplyChangesToAssetFolders: 0.533ms
+	Collect global state as custom dependencies: 16.133ms
+	ProcessAssetsWithTransientArtifactChanges: 425.730ms
+	CategorizeAssets: 129.809ms
+	CompileScripts: 4.912ms
+	ImportOutOfDateAssets: 2333.962ms (2327.049ms without children)
+		CollectScriptTypesHashes: 3.256ms
+		ReloadNativeAssets: 2.134ms
+		UnloadImportedAssets: 2.518ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.702ms
+		ImportSchedulerStart: 0.478ms
+	PostProcessAllAssets: 16073.292ms
+		PostProcessCallbackCreateDeferredMaterials 73.418ms
+		AssemblyValidation.PostprocessAllAssets 63.575ms
+		ShaderAssetModifiedCallback 43.842ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 42.656ms
+		RaytracingShaderImportPostprocess 23.585ms
+		ComputeShaderImportPostprocess 21.366ms
+		SpeedTreeImporter.PostprocessAllAssets 20.761ms
+		BlockShaderImporter.PostprocessAllAssets 10.496ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 7.493ms
+		XRBuildSystem.XRAssetImported 1.508ms
+		MonoPostProcessAllAssets: 3242.773ms
+			SyncVS.PostprocessSyncProject 1960.508ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 480.585ms
+			AssetPostprocessor.OnPostprocessAllAssets 116.568ms
+			PostProcessor.OnPostprocessAllAssets 89.985ms
+			MaterialPostprocessor.OnPostprocessAllAssets 78.284ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 72.777ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 68.100ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 50.025ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 47.850ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 46.044ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 33.904ms
+			AssetChangedListener.OnPostprocessAllAssets 29.773ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 14.526ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 10.762ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 10.046ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 4.459ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 3.067ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 2.145ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 1.612ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.103ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.945ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.839ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.766ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.688ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.657ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.610ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.525ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.513ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.486ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.426ms
+			AssetEvents.OnPostprocessAllAssets 0.422ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.419ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.293ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.279ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.278ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.258ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.236ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.206ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.193ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.136ms
+			AssetProcessor.OnPostprocessAllAssets 0.122ms
+	PostAssetChangesProfiler: 6.204ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.365ms
+	UnloadStreamsBegin: 0.071ms
+	PersistCurrentRevisions: 0.276ms
+	GenerateScriptTypeHashes: 11.349ms
+	GenerateScriptTypeSerializationHashes: 21.436ms
+	Untracked: 1806.256ms
+
+Refreshing native plugins compatible for Editor in 3.54 ms, found 5 plugins.
+[SaveLoadManager] No settings file - using defaults.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SaveLoadManager:LoadSettings () (at Assets/SaveSystem/Script/SaveLoadManager.cs:344)
+SaveLoadManager:Awake () (at Assets/SaveSystem/Script/SaveLoadManager.cs:43)
+UnityEngine.GameObject:Internal_AddComponentWithType (System.Type)
+UnityEngine.GameObject:AddComponent (System.Type)
+UnityEngine.GameObject:AddComponent<SaveLoadManager> ()
+SaveLoadManager:Bootstrap () (at Assets/SaveSystem/Script/SaveLoadManager.cs:34)
+
+(Filename: Assets/SaveSystem/Script/SaveLoadManager.cs Line: 344)
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.512 ms
+	Integration:            1128.835 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.051 ms
+	Total Operation Time:   1129.399 ms
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (BGMSource).
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[시스템] 대화 데이터 로드 완료! 총 1개의 대사
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DialogueManager:LoadDialogueData () (at Assets/DialogueSystem/DialogueManager.cs:59)
+DialogueManager:Awake () (at Assets/DialogueSystem/DialogueManager.cs:37)
+UnityEngine.GameObject:SetActive (bool)
+Round2Verification:VerifyIntegratedServices () (at Assets/Editor/Round2Verification.cs:207)
+Round2Verification:Begin () (at Assets/Editor/Round2Verification.cs:157)
+Round2Verification:BeginOnNextUpdate () (at Assets/Editor/Round2Verification.cs:152)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/DialogueSystem/DialogueManager.cs Line: 59)
+
+[시스템] 대화 종료
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DialogueManager:EndDialogue () (at Assets/DialogueSystem/DialogueManager.cs:129)
+Round2Verification:VerifyIntegratedServices () (at Assets/Editor/Round2Verification.cs:211)
+Round2Verification:Begin () (at Assets/Editor/Round2Verification.cs:157)
+Round2Verification:BeginOnNextUpdate () (at Assets/Editor/Round2Verification.cs:152)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/DialogueSystem/DialogueManager.cs Line: 129)
+
+MonoPathRemapper: Attempts to remap: 23538; Successful remaps: 10682
+Serialized file version minimum: 22, current 23
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-jgj10-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-jgj10 channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1795215057176,"processId":20240,"allocatedMemory":19812673,"memoryLabels":[{"Default":214567},{"Permanent":15516},{"NewDelete":70047},{"Thread":4138128},{"Manager":36445},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":853621},{"Material":132},{"GfxDevice":55968},{"Animation":5416},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":49440},{"Input":42840},{"JobScheduler":264},{"TextLib":336},{"Mono":48},{"MonoCode":832},{"ScriptingNativeRuntime":1307568},{"BaseObject":130528},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":63964},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":567333},{"StaticString":3808},{"Utility":2674806},{"Curl":2559},{"PoolAlloc":2600},{"AI":80},{"TypeTree":17165},{"ScriptManager":19032},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":3832},{"CloudService":7440},{"WebRequest":7065},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14536},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":128},{"EditorUtility":116432},{"VersionControl":8},{"Undo":931},{"AssetDatabase":8872235},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":40465},{"Upm":1912},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12901},{"AssetReference":32},{"IPCStream":32}]}

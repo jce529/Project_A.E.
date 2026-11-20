@@ -1,0 +1,4 @@
+PASS 20-slot/99-stack inventory, atomic overflow, removal bounds, V2 load + V3 version promotion and item+flag JSON roundtrip
+PASS normalized gimmick keys and Stage22 locked/unlocked/loop transitions; memory restored, disk untouched
+PASS persistent audio singleton, 16 pooled voices + BGM source, mixer routing and scene BGM adoption
+PASS Inventory action and common gameplay input/time gate

@@ -455,3 +455,8 @@ Plans:
 
 Plans:
 - [ ] TBD (promote with $gsd-review-backlog when ready)
+
+
+## 2026-11-21 통합 업데이트
+
+Phase 30 ZIP 통합 완료. 상세: phases/30-zip-integration/30-SUMMARY.md, 30-VERIFICATION.md. 이전 단계 기록은 출처 보존용이며 이번 결과는 Integration/Round2/README.md를 참조.

@@ -1,0 +1,15 @@
+{
+  "source_project": "D:\\Projeect_A.E_Merged",
+  "source_zip": "D:\\Project_A.E.--.zip",
+  "zip_sha256": "58cc173167c93456fd9e2bc23e94d3707404743eee7aa3f6db0031290a148cb4",
+  "project_files_checked": 2200,
+  "zip_files_checked": 2237,
+  "changed_source_project_files": [],
+  "changed_zip_files": [],
+  "base_commit": "34306e3f7305a4d3f9b457282291bb94a515b7a6",
+  "previous_integration_commit": "2ad8be5850fd89056bbb56c345c6b10d42b2b566",
+  "branch": "codex/merge-zip-2026-11-21",
+  "engine": "6000.6.9f1",
+  "incoming_engine": "6000.3.10f1",
+  "package_policy": "Keep verified embedded packages; incoming manifests archived, pipeline/assistant packages not required by gameplay code."
+}

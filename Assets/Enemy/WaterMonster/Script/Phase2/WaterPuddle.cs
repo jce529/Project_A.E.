@@ -5,6 +5,10 @@ namespace WaterMonster.Phase2
     public class WaterPuddle : MonoBehaviour, IPlayerInteractable
     {
         public bool isDestructible = true;
+        public float SpawnTime { get; private set; }
+        public float Age => Time.time - SpawnTime;
+        [SerializeField] private bool _removableByPlayerAttack = true;
+        private void OnEnable() => SpawnTime = Time.time;
         public bool playerInRange = false;
 
         [SerializeField] private Color indestructibleColor = new Color(0.3f, 0.3f, 1f, 0.5f);
@@ -47,6 +51,12 @@ namespace WaterMonster.Phase2
 
         private void OnTriggerEnter2D(Collider2D other)
         {
+            if (_removableByPlayerAttack && isDestructible && other.GetComponentInParent<PlayerAttackDamager>() != null)
+            {
+                if (PuddlePool.Instance != null) PuddlePool.Instance.Return(this);
+                else OnReturnToPool();
+                return;
+            }
             if (other.CompareTag("Player"))
             {
                 playerInRange = true;

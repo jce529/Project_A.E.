@@ -1,3 +1,7 @@
+# 최신 통합본 (2026-11-21)
+
+[새 병합 결과·콘텐츠·키 매핑·검증](Integration/Round2/README.md) · Unity 6000.6.9f1 · 로컬 브랜치 `codex/merge-zip-2026-11-21`.
+
 # AQUA ECLIPSE 통합 프로젝트
 
 Unity **6000.6.9f1**로 이 폴더를 열고 `Assets/Scenes/MainMenu.unity`에서 시작합니다.

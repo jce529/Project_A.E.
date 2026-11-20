@@ -57594,7 +57594,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnvironmentManager
   waterController: {fileID: 0}
   bgmSource: {fileID: 694150501}
-  lowPassFilter: {fileID: 694150500}
   backgroundRenderers:
   - {fileID: 1501150188}
   - {fileID: 0}
@@ -57603,9 +57602,6 @@ MonoBehaviour:
   aliveColor: {r: 1, g: 1, b: 1, a: 1}
   neutralColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
   witheredColor: {r: 0.38679248, g: 0.38679248, b: 0.38679248, a: 1}
-  aliveCutoff: 22000
-  neutralCutoff: 5000
-  witheredCutoff: 1000
 --- !u!4 &694150499
 Transform:
   m_ObjectHideFlags: 0
