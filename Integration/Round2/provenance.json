@@ -11,5 +11,9 @@
   "branch": "codex/merge-zip-2026-11-21",
   "engine": "6000.6.9f1",
   "incoming_engine": "6000.3.10f1",
-  "package_policy": "Keep verified embedded packages; incoming manifests archived, pipeline/assistant packages not required by gameplay code."
+  "package_policy": "Keep verified embedded packages; incoming manifests archived, pipeline/assistant packages not required by gameplay code.",
+  "implementation_commit": "8f027ce953c65aade4b75db77a6dbf416806d94e",
+  "verification_log": "Integration/Round2/unity-verification-6.log",
+  "verified_scenes": 16,
+  "gameplay_errors": 0
 }

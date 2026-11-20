@@ -13,3 +13,5 @@
 +해결일/수정 커밋/최종 증거는 재검증 후 기록.
 +
 해결 검증: 2026-11-21. new-services-verification.txt의 V2 load + V3 version promotion PASS, unity-verification-6.log의 16개 씬 오류 0.
+
+정확한 수정 커밋: `8f027ce953c65aade4b75db77a6dbf416806d94e`. 재검증: `Integration/Round2/unity-verification-6.log`, 16개 씬 오류 0.

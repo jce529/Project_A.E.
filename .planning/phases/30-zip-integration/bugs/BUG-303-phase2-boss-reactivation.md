@@ -18,3 +18,5 @@ Bind에서 이미 2페이즈 이상인 보스에 대해 현재 페이즈 상태�
 수정 커밋 및 최종 재검증: 검증 완료 후 이 문서에 기록.
 
 해결 검증: 2026-11-21. unity-verification-6.log, boss-verification.txt, scene-migration.txt, new-services-verification.txt. 16개 씬 × 120프레임 오류 0; Tab/Esc 상태 전환 검사 포함.
+
+정확한 수정 커밋: `8f027ce953c65aade4b75db77a6dbf416806d94e`. 재검증: `Integration/Round2/unity-verification-6.log`, 16개 씬 오류 0.
