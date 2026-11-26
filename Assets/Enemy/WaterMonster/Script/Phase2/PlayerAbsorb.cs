@@ -79,7 +79,7 @@ public class PlayerAbsorb : MonoBehaviour
             float distance = ((Vector2)(puddle.transform.position - transform.position)).sqrMagnitude;
             if (distance > radius * radius) continue;
             if (distance < nearestDistance || (distance == nearestDistance
-                && (nearest == null || puddle.GetInstanceID() < nearest.GetInstanceID())))
+                && (nearest == null || puddle.GetEntityId() < nearest.GetEntityId())))
             {
                 nearest = puddle;
                 nearestDistance = distance;

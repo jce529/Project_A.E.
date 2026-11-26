@@ -45,8 +45,8 @@ public static class PlayerInteractionVerification
             Physics2D.SyncTransforms();
             int beforeNear = near.calls, beforeFar = far.calls;
             player.TryInteract();
-            Require(near.calls - beforeNear == (near.GetInstanceID() < far.GetInstanceID() ? 1 : 0)
-                && far.calls - beforeFar == (far.GetInstanceID() < near.GetInstanceID() ? 1 : 0), "tie");
+            Require(near.calls - beforeNear == (near.GetEntityId() < far.GetEntityId() ? 1 : 0)
+                && far.calls - beforeFar == (far.GetEntityId() < near.GetEntityId() ? 1 : 0), "tie");
             player.enabled = false;
             Require(!player.TryInteract(), "disabled player");
             player.enabled = true;
