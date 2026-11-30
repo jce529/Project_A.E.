@@ -62,7 +62,7 @@ public class PlayerInteraction : MonoBehaviour
     private static InputAction FindAction(InputActionAsset actions)
     {
         var map = actions != null ? actions.FindActionMap("Player") : null;
-        return map?.FindAction("Interact") ?? map?.FindAction("Action");
+        return map?.FindAction("Interact");
     }
 
     // Scenes without an InputHandler still use their PlayerInput bindings.

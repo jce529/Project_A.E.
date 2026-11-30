@@ -114,12 +114,11 @@ public static class PlayerInteractionVerification
         typeof(PlayerInteraction).GetField("_lastInteractionFrame", BindingFlags.NonPublic | BindingFlags.Instance).SetValue(player, -1);
         typeof(PlayerAbsorb).GetMethod("TryAbsorb", BindingFlags.NonPublic | BindingFlags.Instance).Invoke(absorb, null);
         Require(!puddle.isDestructible, "other input absorption");
-        var locked = new GameObject("Locked puzzle").AddComponent<SlidingPuzzleTrigger>();
-        locked.isLocked = true;
-        locked.transform.position = player.transform.position;
-        locked.gameObject.AddComponent<BoxCollider2D>();
+        var closedPortal = new GameObject("Portal without a destination").AddComponent<SignpostPortal>();
+        closedPortal.transform.position = player.transform.position;
+        closedPortal.gameObject.AddComponent<BoxCollider2D>();
         Physics2D.SyncTransforms();
-        Require(TryNextFrame(player) && world.calls == 3, "locked real puzzle skipped");
+        Require(TryNextFrame(player) && world.calls == 3, "portal without a destination is skipped");
     }
 
     private static PlayerInteractionVerificationTarget Target(PlayerInteraction player, float distance)

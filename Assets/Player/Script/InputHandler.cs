@@ -91,7 +91,7 @@ public class InputHandler : MonoBehaviour
         skill1Action = playerMap.FindAction("Skill_1", false);
         skill2Action = playerMap.FindAction("Skill_2", false);
         healAction = playerMap.FindAction("Heal", false);
-        interactAction = playerMap.FindAction("Interact", false) ?? playerMap.FindAction("Action", false);
+        interactAction = playerMap.FindAction("Interact", false);
         skillQAction = playerMap.FindAction("Skill_Q", false) ?? playerMap.FindAction("Action", false);
         if (skillQAction == interactAction) skillQAction = null;
 

@@ -144,7 +144,7 @@ public class PlayerController : MonoBehaviour
             sharedInput.OnMoveEvent += SetMoveInput;
             sharedInput.OnJumpEvent += Jump;
             sharedInput.OnRunEvent += HandleRun;
-            sharedInput.OnDashEvent += HandleDash;
+            sharedInput.OnDashEvent += HandleDashInput;
         }
         else if (playerInput != null && playerInput.actions != null)
         {
@@ -162,7 +162,7 @@ public class PlayerController : MonoBehaviour
             sharedInput.OnMoveEvent -= SetMoveInput;
             sharedInput.OnJumpEvent -= Jump;
             sharedInput.OnRunEvent -= HandleRun;
-            sharedInput.OnDashEvent -= HandleDash;
+            sharedInput.OnDashEvent -= HandleDashInput;
             sharedInput = null;
         }
         if (playerInput != null && playerInput.actions != null)
@@ -177,6 +177,11 @@ public class PlayerController : MonoBehaviour
     private void HandleRun(bool pressed)
     {
         if (pressed && dashOnRunPress) HandleDash();
+    }
+
+    private void HandleDashInput()
+    {
+        if (!dashOnRunPress) HandleDash();
     }
 
     private void HandleDash()

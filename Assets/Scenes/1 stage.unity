@@ -1192,14 +1192,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerWaterUI
   waterController: {fileID: 1769671198}
-  bottlesParent: {fileID: 217498712}
-  bottleSlotPrefab: {fileID: 2753250913313347932, guid: e15ecaa441a34dc49b1c34259f63fdf2, type: 3}
+  bottlesParent: {fileID: 0}
+  bottleSlotPrefab: {fileID: 0}
   waterCountText: {fileID: 0}
   waterBottleSprite: {fileID: -8637019419371064383, guid: e0ecab6c09cdfbc49b5ff003148564e6, type: 3}
   corruptedWaterBottleSprite: {fileID: 2830215083501419391, guid: b1d743fad9a4a314d89e358b9d285c6b, type: 3}
   emptyBottleSprite: {fileID: -9108609692861251365, guid: c7a1c6f866885424f906b7d57db097d9, type: 3}
   corruptedEmptyBottleSprite: {fileID: -4054262012985350929, guid: 1fba4c9e18131f84a86e632e0e7759d5, type: 3}
-  waterBarPrefab: {fileID: 0}
+  waterBarPrefab: {fileID: 5533356396666398511, guid: c1f84ff39561a9945853c7b001635abe, type: 3}
   canvasParent: {fileID: 482171007}
   minSliderValue: 0.07
   maxSliderValue: 1
@@ -1498,7 +1498,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &217498712
 RectTransform:
   m_ObjectHideFlags: 0
@@ -183991,7 +183991,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a79e954e341ed344a633b9a35825b9b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SignpostPortal
-  nextSceneName: 1 stage
+  nextSceneName: ""
   spawnPointName: 1 stage start
 --- !u!61 &1126061181
 BoxCollider2D:
@@ -194180,10 +194180,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 51bcec5ca7012d345bc8320c48c627b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealthUI
-  healthBarPrefab: {fileID: 0}
+  healthBarPrefab: {fileID: 1536444944172653493, guid: 3e770b89e82ef3844a984267d8fbecd6, type: 3}
   canvasParent: {fileID: 482171007}
-  heartsParent: {fileID: 2055648155}
-  heartContainerPrefab: {fileID: 1000013667988280, guid: 677e3f20f0ab76a45bd59d5b73b0b446, type: 3}
+  heartsParent: {fileID: 0}
+  heartContainerPrefab: {fileID: 0}
   healthPerHeart: 5
   healthSlider: {fileID: 0}
   healthText: {fileID: 0}
@@ -196997,7 +196997,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2055648155
 RectTransform:
   m_ObjectHideFlags: 0

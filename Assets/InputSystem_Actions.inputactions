@@ -283,17 +283,6 @@
                 },
                 {
                     "name": "",
-                    "id": "8af76430-299d-5d9a-b529-ec58bf4eacc2",
-                    "path": "<Keyboard>/f",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "Keyboard&Mouse",
-                    "action": "BasicAttack",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "f2a3b4c5-d6e7-4901-5678-888888888888",
                     "path": "<Keyboard>/tab",
                     "interactions": "",

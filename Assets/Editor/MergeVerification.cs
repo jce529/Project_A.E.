@@ -40,8 +40,7 @@ public static class MergeVerification
     private static void PrepareScenes()
     {
         var report = new List<string>();
-        string[] paths = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path)
-            .Concat(new[] { "Assets/Scenes/IntegrationVariants/1 stage - Partner A.unity" }).ToArray();
+        string[] paths = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path).ToArray();
         var animator = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>("Assets/Player/Animation/PlayerAnim.controller");
         var healthBar = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/에셋/PlayerHealthBar.prefab");
         var waterBar = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/에셋/WaterBar.prefab");
@@ -160,8 +159,7 @@ public static class MergeVerification
             EditorApplication.Exit(1);
             return;
         }
-        scenes = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path)
-            .Concat(new[] { "Assets/Scenes/IntegrationVariants/1 stage - Partner A.unity" }).ToArray();
+        scenes = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path).ToArray();
         var settings = Object.Instantiate(InputSystem.settings);
         settings.updateMode = InputSettings.UpdateMode.ProcessEventsManually;
         settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;

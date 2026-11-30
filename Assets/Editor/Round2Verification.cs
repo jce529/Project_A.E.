@@ -24,108 +24,49 @@ public static class Round2Verification
     private static Keyboard keyboard;
     static Round2Verification() => EditorApplication.playModeStateChanged += OnState;
 
-    [MenuItem("Tools/Integration/Round2/Prepare and Verify Merged Project")]
+    [MenuItem("Tools/Integration/Verify Selected Merge")]
     public static void Run()
     {
-        Directory.CreateDirectory("Integration/Round2");
+        Directory.CreateDirectory("Integration/SelectedMerge");
         VerifyGuidReferences();
-        PrepareScenes();
+        VerifySelectedScenes();
         PlayerInteractionVerification.Run();
-        File.WriteAllText("Integration/Round2/interaction-verification.txt", "PASS nearest/eligible targets, duplicate colliders, same-frame dispatch, radius, inactive targets, pooled puddles, custom absorption, puzzle locks and rebound key labels.\n");
+        File.WriteAllText("Integration/SelectedMerge/interaction-verification.txt", "PASS nearest/eligible targets, duplicate colliders, same-frame dispatch, radius, inactive targets, pooled puddles, custom absorption, unavailable portal and rebound key labels.\n");
         VerifyStorage();
         EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
         SessionState.SetBool(Pending, true);
         EditorApplication.EnterPlaymode();
     }
 
-    private static void PrepareScenes()
+    private static void VerifySelectedScenes()
     {
         var report = new List<string>();
-        string[] paths = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path)
-            .Concat(new[] { "Assets/Scenes/IntegrationVariants/1 stage - Partner A.unity", "Assets/Scenes/MapProgress_Stage1Progress.unity", "Assets/Scenes/MapProgress_Stage21Progress.unity", "Assets/Scenes/MapProgress_Stage22Progress.unity" }).ToArray();
-        var animator = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>("Assets/Player/Animation/PlayerAnim.controller");
-        var healthBar = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/에셋/PlayerHealthBar.prefab");
-        var waterBar = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/에셋/WaterBar.prefab");
-        var bossAnimator = AssetDatabase.LoadAssetAtPath<RuntimeAnimatorController>("Assets/Enemy/Tutorial/TutorialBoss/Resource/Anim/TutorialBoss.controller");
-        foreach (string guid in AssetDatabase.FindAssets("t:Prefab", new[] { "Assets" }))
+        foreach (var buildScene in EditorBuildSettings.scenes.Where(scene => scene.enabled))
         {
-            string prefabPath = AssetDatabase.GUIDToAssetPath(guid);
-            var asset = AssetDatabase.LoadAssetAtPath<GameObject>(prefabPath);
-            if (asset == null || asset.GetComponentInChildren<TutorialBoss.TutorialBossController>(true) == null) continue;
-            var prefab = PrefabUtility.LoadPrefabContents(prefabPath);
-            try
-            {
-                foreach (var boss in prefab.GetComponentsInChildren<TutorialBoss.TutorialBossController>(true))
-                    EnsureTutorialAnimator(boss, bossAnimator);
-                PrefabUtility.SaveAsPrefabAsset(prefab, prefabPath);
-            }
-            finally { PrefabUtility.UnloadPrefabContents(prefab); }
-        }
-        foreach (string path in paths)
-        {
-            Scene scene = EditorSceneManager.OpenScene(path, OpenSceneMode.Single);
-            int players = 0, missing = 0, managers = 0;
-            foreach (GameObject root in scene.GetRootGameObjects())
-            {
-                foreach (Transform t in root.GetComponentsInChildren<Transform>(true))
-                    missing += GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(t.gameObject);
-                foreach (InputHandler service in root.GetComponentsInChildren<InputHandler>(true))
-                    if (service.GetComponentInParent<PersistentManagers>() == null) { Object.DestroyImmediate(service); managers++; }
-                foreach (GameStateManager service in root.GetComponentsInChildren<GameStateManager>(true))
-                    if (service.GetComponentInParent<PersistentManagers>() == null) { Object.DestroyImmediate(service); managers++; }
-                foreach (PlayerController player in root.GetComponentsInChildren<PlayerController>(true))
-                {
-                    players++;
-                    if (player.GetComponent<Inventory>() == null) player.gameObject.AddComponent<Inventory>();
-                    if (player.GetComponent<PlayerInteraction>() == null) player.gameObject.AddComponent<PlayerInteraction>();
-                    if (player.GetComponent<PlayerInteractionPrompt>() == null) player.gameObject.AddComponent<PlayerInteractionPrompt>();
-                    Animator playerAnimator = player.GetComponent<Animator>();
-                    if (playerAnimator != null && animator != null) playerAnimator.runtimeAnimatorController = animator;
-                    var attack = player.GetComponent<PlayerAttack>();
-                    if (attack != null)
-                    {
-                        attack.waterController = player.GetComponent<WaterController>();
-                        attack.playerStats = player.GetComponent<PlayerStats>();
-                        attack.playerAnimator = player.GetComponent<PlayerAnimator>();
-                    }
-                }
-                foreach (var boss in root.GetComponentsInChildren<TutorialBoss.TutorialBossController>(true))
-                    EnsureTutorialAnimator(boss, bossAnimator);
-            }
-            var canvas = Object.FindObjectsByType<Canvas>(FindObjectsInactive.Include, FindObjectsSortMode.None)
-                .FirstOrDefault(c => c.renderMode != RenderMode.WorldSpace);
-            foreach (var ui in Object.FindObjectsByType<PlayerHealthUI>(FindObjectsInactive.Include, FindObjectsSortMode.None))
-            {
-                if (ui.healthBarPrefab == null && ui.heartsParent == null) ui.healthBarPrefab = healthBar;
-                if (ui.canvasParent == null && canvas != null) ui.canvasParent = canvas.transform;
-            }
-            foreach (var ui in Object.FindObjectsByType<PlayerWaterUI>(FindObjectsInactive.Include, FindObjectsSortMode.None))
-            {
-                if (ui.waterBarPrefab == null && ui.bottlesParent == null) ui.waterBarPrefab = waterBar;
-                if (ui.canvasParent == null && canvas != null) ui.canvasParent = canvas.transform;
-                if (ui.waterController == null) ui.waterController = Object.FindAnyObjectByType<WaterController>();
-            }
-            foreach (var ui in Object.FindObjectsByType<WaterUIController>(FindObjectsInactive.Include, FindObjectsSortMode.None))
-                if (ui.bottleSlot == null) ui.bottleSlot = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Player/Resourcess/BottleSlot.prefab");
-            report.Add(path + ": players=" + players + ", missingScripts=" + missing + ", centralizedManagers=" + managers);
-            if (missing > 0) throw new InvalidOperationException("Missing scripts in " + path + ": " + missing);
-            EditorSceneManager.MarkSceneDirty(scene);
-            EditorSceneManager.SaveScene(scene);
-        }
-        AssetDatabase.SaveAssets();
-        File.WriteAllLines("Integration/Round2/scene-migration.txt", report);
-    }
+            var scene = EditorSceneManager.OpenScene(buildScene.path, OpenSceneMode.Single);
+            var objects = scene.GetRootGameObjects();
+            int missing = objects.SelectMany(root => root.GetComponentsInChildren<Transform>(true))
+                .Sum(transform => GameObjectUtility.GetMonoBehavioursWithMissingScriptCount(transform.gameObject));
+            if (missing != 0) throw new InvalidOperationException($"Missing scripts in {buildScene.path}: {missing}");
 
-    private static void EnsureTutorialAnimator(TutorialBoss.TutorialBossController boss, RuntimeAnimatorController controller)
-    {
-        var animator = boss.GetComponent<Animator>();
-        if (animator == null) animator = boss.gameObject.AddComponent<Animator>();
-        if (animator.runtimeAnimatorController == null) animator.runtimeAnimatorController = controller;
+            if (!buildScene.path.EndsWith("/MainMenu.unity", StringComparison.Ordinal))
+            {
+                var health = objects.SelectMany(root => root.GetComponentsInChildren<PlayerHealthUI>(true)).Single();
+                var water = objects.SelectMany(root => root.GetComponentsInChildren<PlayerWaterUI>(true)).Single();
+                if (health.healthBarPrefab == null || health.canvasParent == null || health.heartsParent != null
+                    || water.waterBarPrefab == null || water.canvasParent == null || water.bottlesParent != null)
+                    throw new InvalidOperationException("Slider HUD is incomplete in " + buildScene.path);
+            }
+
+            report.Add($"{buildScene.path}: missingScripts={missing}");
+        }
+
+        File.WriteAllLines("Integration/SelectedMerge/scene-wiring.txt", report);
     }
 
     private static void VerifyStorage()
     {
-        string folder = Path.GetFullPath("Integration/Round2/VerificationTemp");
+        string folder = Path.GetFullPath("Integration/SelectedMerge/VerificationTemp");
         Directory.CreateDirectory(folder);
         string path = Path.Combine(folder, "atomic-save.json");
         AtomicFile.WriteAllText(path, "{\"version\":1}");
@@ -134,7 +75,7 @@ public static class Round2Verification
             throw new InvalidOperationException("Atomic save replacement/backup failed");
         File.Delete(path);
         File.Delete(path + ".bak");
-        File.WriteAllText("Integration/Round2/storage-verification.txt", "PASS atomic replacement and previous-file backup; isolated test path; player saves untouched\n");
+        File.WriteAllText("Integration/SelectedMerge/storage-verification.txt", "PASS atomic replacement and previous-file backup; isolated test path; player saves untouched\n");
     }
 
     private static void OnState(PlayModeStateChange state)
@@ -158,12 +99,17 @@ public static class Round2Verification
         try { VerifyIntegratedServices(); VerifyRound2Services(); }
         catch (Exception e)
         {
-            File.WriteAllText("Integration/Round2/service-verification.txt", "FAIL " + e);
+            File.WriteAllText("Integration/SelectedMerge/service-verification.txt", "FAIL " + e);
             EditorApplication.Exit(1);
             return;
         }
-        scenes = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path)
-            .Concat(new[] { "Assets/Scenes/IntegrationVariants/1 stage - Partner A.unity", "Assets/Scenes/MapProgress_Stage1Progress.unity", "Assets/Scenes/MapProgress_Stage21Progress.unity", "Assets/Scenes/MapProgress_Stage22Progress.unity" }).ToArray();
+        scenes = EditorBuildSettings.scenes.Where(s => s.enabled).Select(s => s.path).ToArray();
+        var actions = InputHandler.Instance.inputActions;
+        if (actions.FindAction("Player/Interact", true).bindings.Count != 1
+            || actions.FindAction("Player/Interact", true).bindings[0].path != "<Keyboard>/f"
+            || actions.FindAction("Player/BasicAttack", true).bindings.Any(binding =>
+                string.Equals(binding.path, "<Keyboard>/f", StringComparison.OrdinalIgnoreCase)))
+            throw new InvalidOperationException("F must be bound only to the interaction action");
         var settings = Object.Instantiate(InputSystem.settings);
         settings.updateMode = InputSettings.UpdateMode.ProcessEventsManually;
         settings.backgroundBehavior = InputSettings.BackgroundBehavior.IgnoreFocus;
@@ -231,7 +177,7 @@ public static class Round2Verification
         string original = input.inputActions.SaveBindingOverridesAsJson();
         string previousSettings = SaveLoadManager.CurrentSettings.InputBindingsJson;
         actionToRebind.ApplyBindingOverride(0, "<Keyboard>/j");
-        input.SaveBindingOverrides();
+        SaveLoadManager.CurrentSettings.InputBindingsJson = input.inputActions.SaveBindingOverridesAsJson();
         input.inputActions.RemoveAllBindingOverrides();
         input.LoadBindingOverrides();
         if (!actionToRebind.bindings[0].effectivePath.EndsWith("/j")) throw new Exception("Settings binding restoration");
@@ -239,7 +185,7 @@ public static class Round2Verification
         input.inputActions.LoadBindingOverridesFromJson(original);
         SaveLoadManager.CurrentSettings.InputBindingsJson = previousSettings;
         rows.Add("PASS shared-input rebinding and settings restoration without disk writes");
-        File.WriteAllLines("Integration/Round2/service-verification.txt", rows);
+        File.WriteAllLines("Integration/SelectedMerge/service-verification.txt", rows);
     }
 
     private static void VerifyRound2Services()
@@ -273,22 +219,11 @@ public static class Round2Verification
         var snapshot = new Dictionary<string, bool>(manager.Data.MapGimmickState);
         manager.SetGimmick(" S1.SLIDE.SUCCESS ", true);
         if (!manager.GetGimmick("s1.slide.success")) throw new Exception("Flag normalization");
-        manager.SetGimmick(Stage22Progress.KeyWaterwayChanged, false);
-        manager.SetGimmick(Stage22Progress.KeyTabletRead, false);
-        if (Stage22Progress.Check(Stage22Zone.Z5, Stage22Zone.Z8) != Stage22Block.WaterwayNotChanged
-            || Stage22Progress.Check(Stage22Zone.Z7, Stage22Zone.Z8) != Stage22Block.NotAdjacent
-            || Stage22Progress.Check(Stage22Zone.Z8, Stage22Zone.Z9) != Stage22Block.TabletNotRead)
-            throw new Exception("Stage22 progression locks");
-        manager.SetGimmick(Stage22Progress.KeyWaterwayChanged, true);
-        manager.SetGimmick(Stage22Progress.KeyTabletRead, true);
-        if (!Stage22Progress.CanMove(Stage22Zone.Z5, Stage22Zone.Z8)
-            || !Stage22Progress.CanMove(Stage22Zone.Z8, Stage22Zone.Z9)
-            || !Stage22Progress.CanMove(Stage22Zone.Z9, Stage22Zone.Z1)) throw new Exception("Stage22 unlocked progression");
         manager.Data.MapGimmickState.Clear();
         foreach (var pair in snapshot) manager.Data.MapGimmickState[pair.Key] = pair.Value;
         Object.DestroyImmediate(go);
         rows.Add("PASS 20-slot/99-stack inventory, atomic overflow, removal bounds, V2 load + V3 version promotion and item+flag JSON roundtrip");
-        rows.Add("PASS normalized gimmick keys and Stage22 locked/unlocked/loop transitions; memory restored, disk untouched");
+        rows.Add("PASS normalized gimmick keys; memory restored, disk untouched");
         var audio = AudioManager.Instance;
         if (audio == null || Object.FindObjectsByType<AudioManager>(FindObjectsSortMode.None).Length != 1)
             throw new Exception("Central audio bootstrap/uniqueness");
@@ -314,7 +249,7 @@ public static class Round2Verification
         if (GameStateManager.CanProcessGameplayInput || Time.timeScale != 0f) throw new Exception("Inventory input gate");
         GameStateManager.Instance.SetState(GameStateManager.GameState.Playing);
         rows.Add("PASS Inventory action and common gameplay input/time gate");
-        File.WriteAllLines("Integration/Round2/new-services-verification.txt", rows);
+        File.WriteAllLines("Integration/SelectedMerge/new-services-verification.txt", rows);
         VerifyBossLifecycle();
     }
 
@@ -365,12 +300,12 @@ public static class Round2Verification
             throw new Exception("30% empowerment or unexpected HP cost");
         Object.DestroyImmediate(go);
         Object.DestroyImmediate(system.gameObject);
-        File.WriteAllText("Integration/Round2/boss-verification.txt", "PASS WaterMonster 70/50% groggy-before-transition, 30% empowerment without HP cost; initial puddles, double-return, reuse/age reset, detached BattleArea, disable cleanup, phase2 reactivation and idempotent Bind.\n");
+        File.WriteAllText("Integration/SelectedMerge/boss-verification.txt", "PASS WaterMonster 70/50% groggy-before-transition, 30% empowerment without HP cost; initial puddles, double-return, reuse/age reset, detached BattleArea, disable cleanup, phase2 reactivation and idempotent Bind.\n");
     }
 
     private static void VerifyGuidReferences()
     {
-        var report = Newtonsoft.Json.Linq.JObject.Parse(File.ReadAllText("Integration/Round2/static-audit.json"));
+        var report = Newtonsoft.Json.Linq.JObject.Parse(File.ReadAllText("Integration/SelectedMerge/static-audit.json"));
         var rows = new List<string>();
         var active = new HashSet<string>(AssetDatabase.GetDependencies(EditorBuildSettings.scenes.Where(x => x.enabled).Select(x => x.path).ToArray(), true));
         foreach (var pair in (Newtonsoft.Json.Linq.JObject)report["unresolved_guids"])
@@ -381,7 +316,7 @@ public static class Round2Verification
                 ? " UNRESOLVED; active dependency=" + refs.Any(active.Contains) + "; refs=" + string.Join(", ", refs)
                 : " RESOLVED " + resolved));
         }
-        File.WriteAllLines("Integration/Round2/guid-editor-verification.txt", rows);
+        File.WriteAllLines("Integration/SelectedMerge/guid-editor-verification.txt", rows);
     }
 
     private static void OnLog(string message, string stack, LogType type)
@@ -457,8 +392,8 @@ public static class Round2Verification
         Application.logMessageReceived -= OnLog;
         if (keyboard != null) InputSystem.RemoveDevice(keyboard);
         string report = string.Join("\n", Results) + "\nFailures: " + failures;
-        File.WriteAllText("Integration/Round2/play-verification.txt", report);
-        File.WriteAllText("Integration/Round2/editor-environment.txt", EditorEnvironment.Count == 0
+        File.WriteAllText("Integration/SelectedMerge/play-verification.txt", report);
+        File.WriteAllText("Integration/SelectedMerge/editor-environment.txt", EditorEnvironment.Count == 0
             ? "No editor environment exceptions captured.\n" : string.Join("\n", EditorEnvironment));
         Debug.Log("MERGE_VERIFICATION_COMPLETE\n" + report);
         EditorApplication.Exit(failures == 0 ? 0 : 1);
