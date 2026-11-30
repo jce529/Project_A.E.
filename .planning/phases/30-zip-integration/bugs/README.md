@@ -9,3 +9,4 @@
 | [BUG-305](BUG-305-save-version-migration.md) | V2 로드 후 V3 스키마 버전 승격 | 해결됨 |
 | [BUG-306](BUG-306-stage-one-self-portal.md) | 1스테이지 표지판의 자기 씬 재진입 | 수정됨 — 재검증 필요 |
 | [BUG-307](BUG-307-excluded-stage-dependencies.md) | 제외된 3스테이지 모듈 컴파일 참조 | 해결됨 |
+| [BUG-308](BUG-308-stage23-portal-wiring.md) | 2·3스테이지 포털 및 스폰 연결 | 수정됨 — 재검증 필요 |
