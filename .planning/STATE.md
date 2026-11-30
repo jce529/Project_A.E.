@@ -210,3 +210,11 @@ Progress: [████████░░] 79%
 ## 2026-11-21 통합 업데이트
 
 Phase 30 ZIP 통합 완료. 상세: phases/30-zip-integration/30-SUMMARY.md, 30-VERIFICATION.md. 이전 단계 기록은 출처 보존용이며 이번 결과는 Integration/Round2/README.md를 참조.
+
+## 2026-11-30 JCE·JGJ 통합
+
+11월 21일 통합 커밋 `8b3f0c43`을 기준으로 두 입력 스냅샷을 다시 대조했다. 런타임 코드와 Unity 에셋·설정에는 추가로 가져올 변경이 없으며, JCE의 최신 계획 기록을 반영했다.
+
+JCE는 11월 26일 기준 29개 Phase 중 23개, 94개 계획 중 83개 완료로 집계했다. Phase 23~28은 Play 모드 검증 대기, Phase 29는 실행 중이다. 통합 작업의 상태는 위의 Phase 30 기록을 참고한다.
+
+[JCE 상태 원문](../Integration/Round3/Incoming/.planning/STATE.md) · [이전 통합 기록](../Integration/Round2/README.md)

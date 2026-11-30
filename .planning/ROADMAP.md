@@ -460,3 +460,9 @@ Plans:
 ## 2026-11-21 통합 업데이트
 
 Phase 30 ZIP 통합 완료. 상세: phases/30-zip-integration/30-SUMMARY.md, 30-VERIFICATION.md. 이전 단계 기록은 출처 보존용이며 이번 결과는 Integration/Round2/README.md를 참조.
+
+## 2026-11-30 JCE·JGJ 통합
+
+JCE의 Phase 20 기록에 따르면 2026-10-01에 `PersistentManagers` 프리팹에서 `AudioManager` 자동 시작과 씬 전환 후 유지가 확인됐다. 20-06은 8/10 항목을 통과했고 배경색과 일시정지 메뉴 UI는 수동 확인이 남아 있다.
+
+[JCE 로드맵 원문](../Integration/Round3/Incoming/.planning/ROADMAP.md) · [Phase 20 확인 기록](../Assets/Audio/Check.md)
