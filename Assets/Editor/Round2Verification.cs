@@ -219,11 +219,22 @@ public static class Round2Verification
         var snapshot = new Dictionary<string, bool>(manager.Data.MapGimmickState);
         manager.SetGimmick(" S1.SLIDE.SUCCESS ", true);
         if (!manager.GetGimmick("s1.slide.success")) throw new Exception("Flag normalization");
+        manager.SetGimmick(Stage22Progress.KeyWaterwayChanged, false);
+        manager.SetGimmick(Stage22Progress.KeyTabletRead, false);
+        if (Stage22Progress.Check(Stage22Zone.Z5, Stage22Zone.Z8) != Stage22Block.WaterwayNotChanged
+            || Stage22Progress.Check(Stage22Zone.Z7, Stage22Zone.Z8) != Stage22Block.NotAdjacent
+            || Stage22Progress.Check(Stage22Zone.Z8, Stage22Zone.Z9) != Stage22Block.TabletNotRead)
+            throw new Exception("Stage22 progression locks");
+        manager.SetGimmick(Stage22Progress.KeyWaterwayChanged, true);
+        manager.SetGimmick(Stage22Progress.KeyTabletRead, true);
+        if (!Stage22Progress.CanMove(Stage22Zone.Z5, Stage22Zone.Z8)
+            || !Stage22Progress.CanMove(Stage22Zone.Z8, Stage22Zone.Z9)
+            || !Stage22Progress.CanMove(Stage22Zone.Z9, Stage22Zone.Z1)) throw new Exception("Stage22 unlocked progression");
         manager.Data.MapGimmickState.Clear();
         foreach (var pair in snapshot) manager.Data.MapGimmickState[pair.Key] = pair.Value;
         Object.DestroyImmediate(go);
         rows.Add("PASS 20-slot/99-stack inventory, atomic overflow, removal bounds, V2 load + V3 version promotion and item+flag JSON roundtrip");
-        rows.Add("PASS normalized gimmick keys; memory restored, disk untouched");
+        rows.Add("PASS normalized gimmick keys and Stage22 locked/unlocked/loop transitions; memory restored, disk untouched");
         var audio = AudioManager.Instance;
         if (audio == null || Object.FindObjectsByType<AudioManager>(FindObjectsSortMode.None).Length != 1)
             throw new Exception("Central audio bootstrap/uniqueness");

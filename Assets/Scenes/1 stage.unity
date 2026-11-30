@@ -183991,8 +183991,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a79e954e341ed344a633b9a35825b9b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SignpostPortal
-  nextSceneName: ""
-  spawnPointName: 1 stage start
+  nextSceneName: 2 stage
+  spawnPointName: 2 stage start
 --- !u!61 &1126061181
 BoxCollider2D:
   m_ObjectHideFlags: 0
