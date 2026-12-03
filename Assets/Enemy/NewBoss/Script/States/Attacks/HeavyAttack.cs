@@ -10,7 +10,7 @@ public class HeavyAttack : IAttackStrategy
         if (boss.Anim != null) boss.Anim.SetTrigger("Attack_Heavy");
         boss.StartHeavyAttackCooldown(Cooldown);
 
-        // [º¯°æ] °­°ø ¹° ¼Ò¸ð (10%)
+        // [ë³€ê²½] ê°•ê³µ ë¬¼ ì†Œëª¨ (10%)
         if (boss.Stats != null)
         {
             boss.Stats.ConsumeWater(boss.Stats.MaxWater * 0.10f);

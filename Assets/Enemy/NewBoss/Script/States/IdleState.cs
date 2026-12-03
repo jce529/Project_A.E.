@@ -5,12 +5,12 @@ public class IdleState : IBossState
 {
     public void Enter(BossController boss)
     {
-        // º¸½º°¡ ´ë±â »óÅÂ¿¡ µé¾î°¥ ¶§ ÇÊ¿äÇÑ ÃÊ±âÈ­ ÀÛ¾÷ ¼öÇà
+        // ë³´ìŠ¤ê°€ ëŒ€ê¸° ìƒíƒœì— ë“¤ì–´ê°ˆ ë•Œ í•„ìš”í•œ ì´ˆê¸°í™” ì‘ì—… ìˆ˜í–‰
     }
 
     public void Execute(BossController boss)
     {
-        //ÄÆ¾À Á¾·á È¤Àº ÇÃ·¹ÀÌ¾î ÀÎ½Ä ½Ã ÃßÀû »óÅÂ·Î ÀüÈ¯
+        //ì»·ì”¬ ì¢…ë£Œ í˜¹ì€ í”Œë ˆì´ì–´ ì¸ì‹ ì‹œ ì¶”ì  ìƒíƒœë¡œ ì „í™˜
         if (boss.TargetFound)
         {
             boss.ChangeState(new ChaseState());
@@ -19,7 +19,7 @@ public class IdleState : IBossState
 
     public void Exit(BossController boss)
     {
-        // º¸½º°¡ ´ë±â »óÅÂ¿¡¼­ ³ª¿Ã ¶§ ÇÊ¿äÇÑ Á¤¸® ÀÛ¾÷ ¼öÇà
+        // ë³´ìŠ¤ê°€ ëŒ€ê¸° ìƒíƒœì—ì„œ ë‚˜ì˜¬ ë•Œ í•„ìš”í•œ ì •ë¦¬ ì‘ì—… ìˆ˜í–‰
     }
 
 }

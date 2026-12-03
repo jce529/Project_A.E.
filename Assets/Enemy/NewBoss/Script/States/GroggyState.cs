@@ -8,8 +8,8 @@ public class GroggyState : IBossState
     public void Enter(BossController boss)
     {
         _timer = 0f;
-        //¾Ö´Ï¸ŞÀÌ¼Ç : ±×·Î±â ¸ğ¼Ç
-        //º£¸®¾î ÇØÁ¦ ÀÌÆÑÆ®
+        //ì• ë‹ˆë©”ì´ì…˜ : ê·¸ë¡œê¸° ëª¨ì…˜
+        //ë² ë¦¬ì–´ í•´ì œ ì´íŒ©íŠ¸
     }
 
     public void Execute(BossController boss)
@@ -24,6 +24,6 @@ public class GroggyState : IBossState
 
     public void Exit(BossController boss)
     {
-        //±×·Î±â »óÅÂ¿¡¼­ ³ª¿Ã ¶§ ÇÊ¿äÇÑ Á¤¸® ÀÛ¾÷ ¼öÇà
+        //ê·¸ë¡œê¸° ìƒíƒœì—ì„œ ë‚˜ì˜¬ ë•Œ í•„ìš”í•œ ì •ë¦¬ ì‘ì—… ìˆ˜í–‰
     }
 }

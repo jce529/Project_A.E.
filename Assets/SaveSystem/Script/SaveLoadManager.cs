@@ -98,7 +98,7 @@ public class SaveLoadManager : MonoBehaviour
 
     // Fallback location used by NewGame(). "1 stage" is the only gameplay scene currently
     // registered in EditorBuildSettings, so it is the only value LoadSceneAsync can resolve.
-    [SerializeField] private string defaultSceneName = "1 stage";
+    [SerializeField] private string defaultSceneName = "Tutorial Map";
     [SerializeField] private string defaultSpawnPointName = "";
 
     private static readonly JsonSerializerSettings JsonSettings = new JsonSerializerSettings
@@ -140,7 +140,7 @@ public class SaveLoadManager : MonoBehaviour
         CapturePlayerStats();
         CaptureInventoryItems();
         string json = JsonConvert.SerializeObject(_data, JsonSettings);
-        File.WriteAllText(SavePath, json);
+        AtomicFile.WriteAllText(SavePath, json);
         Debug.Log("[SaveLoadManager] Saved to " + SavePath);
 
         // Phase 16 (D-05): every save trigger - checkpoint, boss defeat, pause menu and the
@@ -332,7 +332,7 @@ public class SaveLoadManager : MonoBehaviour
     public void SaveSettings()
     {
         string json = JsonConvert.SerializeObject(_settings, JsonSettings);
-        File.WriteAllText(SettingsPath, json);
+        AtomicFile.WriteAllText(SettingsPath, json);
         Debug.Log("[SaveLoadManager] Settings saved to " + SettingsPath);
     }
 
@@ -484,6 +484,8 @@ public class SaveLoadManager : MonoBehaviour
     // collections. Re-materialize them so callers never have to null-check.
     private void EnsureCollections()
     {
+        if (_data.SaveVersion < SaveData.CurrentSaveVersion)
+            _data.SaveVersion = SaveData.CurrentSaveVersion;
         if (_data.PlayerStats == null) _data.PlayerStats = new PlayerStatsSaveData();
         if (_data.BossProgress == null) _data.BossProgress = new Dictionary<string, bool>();
         if (_data.MapGimmickState == null) _data.MapGimmickState = new Dictionary<string, bool>();

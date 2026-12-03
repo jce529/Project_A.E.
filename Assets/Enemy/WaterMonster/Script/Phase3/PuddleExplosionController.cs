@@ -24,6 +24,8 @@ public class PuddleExplosionController : MonoBehaviour
 
     private Coroutine _explosionRoutine;
     private bool _isExploding = false;
+    private PuddleStackManager _stackSource;
+    private PuddlePool _poolSource;
     private int _generation;
     public bool IsExploding => _isExploding;
 
@@ -81,26 +83,34 @@ public class PuddleExplosionController : MonoBehaviour
             PuddlePool.Instance.TotalExplosionThreshold = totalThreshold;
 
         // OnEnable이 Awake 직후 실행돼 Instance가 없었을 수 있으므로 여기서 재구독
-        if (enableIndestructibleExplosion && PuddleStackManager.Instance != null)
-            PuddleStackManager.Instance.OnThresholdReached += OnIndestructibleThresholdReached;
-        if (enableTotalExplosion && PuddlePool.Instance != null)
-            PuddlePool.Instance.OnTotalThresholdReached += OnTotalThresholdReached;
+        Subscribe();
     }
 
-    private void OnEnable()
+    private void OnEnable() => Subscribe();
+
+    private void Subscribe()
     {
-        if (enableIndestructibleExplosion && PuddleStackManager.Instance != null)
-            PuddleStackManager.Instance.OnThresholdReached += OnIndestructibleThresholdReached;
-        if (enableTotalExplosion && PuddlePool.Instance != null)
-            PuddlePool.Instance.OnTotalThresholdReached += OnTotalThresholdReached;
+        if (enableIndestructibleExplosion && _stackSource == null && PuddleStackManager.Instance != null)
+        {
+            _stackSource = PuddleStackManager.Instance;
+            _stackSource.OnThresholdReached += OnIndestructibleThresholdReached;
+        }
+        if (enableTotalExplosion && _poolSource == null && PuddlePool.Instance != null)
+        {
+            _poolSource = PuddlePool.Instance;
+            _poolSource.OnTotalThresholdReached += OnTotalThresholdReached;
+        }
     }
 
     private void OnDisable()
     {
-        if (PuddleStackManager.Instance != null)
-            PuddleStackManager.Instance.OnThresholdReached -= OnIndestructibleThresholdReached;
-        if (PuddlePool.Instance != null)
-            PuddlePool.Instance.OnTotalThresholdReached -= OnTotalThresholdReached;
+        if (_stackSource != null) _stackSource.OnThresholdReached -= OnIndestructibleThresholdReached;
+        if (_poolSource != null) _poolSource.OnTotalThresholdReached -= OnTotalThresholdReached;
+        _stackSource = null;
+        _poolSource = null;
+        if (_explosionRoutine != null) StopCoroutine(_explosionRoutine);
+        _explosionRoutine = null;
+        _isExploding = false;
     }
 
     private void OnIndestructibleThresholdReached()

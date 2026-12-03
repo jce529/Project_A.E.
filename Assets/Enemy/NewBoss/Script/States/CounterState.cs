@@ -4,15 +4,15 @@ public class CounterState : IBossState
 {
     public void Enter(BossController boss)
     {
-        //¾Ö´Ï¸ŞÀÌ¼Ç : ¹İ°İ ¸ğ¼Ç
-        //¹° ¼Ò¸ğ (±âÈ¹ : 10%)
+        //ì• ë‹ˆë©”ì´ì…˜ : ë°˜ê²© ëª¨ì…˜
+        //ë¬¼ ì†Œëª¨ (ê¸°íš : 10%)
         boss.Stats.ConsumeWater(boss.Stats.MaxWater * 0.1f);
-        //Áï¹ß¼º È¸ÇÇ ºÒ°¡ °ø°İ ·ÎÁ÷ ¼öÇà
+        //ì¦‰ë°œì„± íšŒí”¼ ë¶ˆê°€ ê³µê²© ë¡œì§ ìˆ˜í–‰
     }
 
     public void Execute(BossController boss)
     {
-        //¹İ°İ ¸ğ¼ÇÀÌ ³¡³ª¸é ÀüÅõ »óÅÂ·Î º¹±Í
+        //ë°˜ê²© ëª¨ì…˜ì´ ëë‚˜ë©´ ì „íˆ¬ ìƒíƒœë¡œ ë³µê·€
         if (boss.CheckAnimationState("CounterAttack"))
         {
             boss.ChangeState(new CombatState());
@@ -21,6 +21,6 @@ public class CounterState : IBossState
 
     public void Exit(BossController boss)
     {
-        //¹İ°İ »óÅÂ¿¡¼­ ³ª¿Ã ¶§ ÇÊ¿äÇÑ Á¤¸® ÀÛ¾÷ ¼öÇà
+        //ë°˜ê²© ìƒíƒœì—ì„œ ë‚˜ì˜¬ ë•Œ í•„ìš”í•œ ì •ë¦¬ ì‘ì—… ìˆ˜í–‰
     }
 }

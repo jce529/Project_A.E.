@@ -6,6 +6,10 @@ using System.Collections.Generic;
 public class PlayerHealthUI : MonoBehaviour
 {
     [Header("Heart Settings")]
+    public GameObject healthBarPrefab;
+    public Transform canvasParent;
+    private PlayerStats subscribedStats;
+    private bool started;
     public Transform heartsParent;
     public GameObject heartContainerPrefab;
     public float healthPerHeart = 5f; // 하트 1개당 체력 수치
@@ -28,21 +32,33 @@ public class PlayerHealthUI : MonoBehaviour
         }
 
         // 초기화 및 콜백 등록
+        if (healthBarPrefab != null && canvasParent != null && healthSlider == null)
+            healthSlider = Instantiate(healthBarPrefab, canvasParent).GetComponentInChildren<Slider>();
         InitHearts();
-        PlayerStats.Instance.onHealthChangedCallback += UpdateHealthUI;
-        UpdateHealthUI();
+        started = true;
+        Subscribe();
     }
 
-    private void OnDestroy()
+    private void OnEnable() { if (started) Subscribe(); }
+    private void Subscribe()
     {
-        if (PlayerStats.Instance != null)
+        if (subscribedStats == null)
         {
-            PlayerStats.Instance.onHealthChangedCallback -= UpdateHealthUI;
+            subscribedStats = PlayerStats.Instance;
+            if (subscribedStats != null) subscribedStats.onHealthChangedCallback += UpdateHealthUI;
         }
+        UpdateHealthUI();
+    }
+    private void OnDisable()
+    {
+        if (subscribedStats != null) subscribedStats.onHealthChangedCallback -= UpdateHealthUI;
+        subscribedStats = null;
     }
 
     private void InitHearts()
     {
+        if (heartsParent == null || heartContainerPrefab == null || PlayerStats.Instance == null) return;
+        healthPerHeart = Mathf.Max(0.01f, healthPerHeart);
         // 기존 하트 제거
         foreach (Transform child in heartsParent)
         {
@@ -62,15 +78,13 @@ public class PlayerHealthUI : MonoBehaviour
             
             // 프리팹 구조에 따라 HeartFill 이미지를 찾음
             Transform fillTransform = heart.transform.Find("HeartFill");
-            if (fillTransform != null)
-            {
-                heartFills.Add(fillTransform.GetComponent<Image>());
-            }
+            heartFills.Add(fillTransform != null ? fillTransform.GetComponent<Image>() : null);
         }
     }
 
     public void UpdateHealthUI()
     {
+        if (PlayerStats.Instance == null) return;
         float currentHealth = PlayerStats.Instance.Health;
         float maxHealth = PlayerStats.Instance.MaxHealth;
 
@@ -87,7 +101,7 @@ public class PlayerHealthUI : MonoBehaviour
                 float healthInThisHeart = currentHealth - (i * healthPerHeart);
                 float fillValue = healthInThisHeart / healthPerHeart;
                 
-                heartFills[i].fillAmount = Mathf.Clamp01(fillValue);
+                if (heartFills[i] != null) heartFills[i].fillAmount = Mathf.Clamp01(fillValue);
             }
             else
             {

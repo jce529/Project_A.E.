@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 using UnityEngine.UI; // 이것과 다른 시스템 라이브러리가 충돌한 것입니다.
 
 public class BossHealthBarController : MonoBehaviour

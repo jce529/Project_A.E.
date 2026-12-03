@@ -3,11 +3,11 @@ using UnityEngine;
 [RequireComponent(typeof(Rigidbody2D))]
 public class PlayerSpeedDisplay : MonoBehaviour
 {
-    [Header("Ç¥½Ã ¼³Á¤")]
+    [Header("í‘œì‹œ ì„¤ì •")]
     public bool show = true;
     public int fontSize = 20;
     public Color textColor = Color.white;
-    public Vector2 screenOffset = new Vector2(10, 10); // ÁÂ»ó´Ü ±âÁØ offset (ÇÈ¼¿)
+    public Vector2 screenOffset = new Vector2(10, 10); // ì¢Œìƒë‹¨ ê¸°ì¤€ offset (í”½ì…€)
 
     private Rigidbody2D rigid;
     private PlayerController playerController;
@@ -23,7 +23,7 @@ public class PlayerSpeedDisplay : MonoBehaviour
     {
         if (!show || rigid == null) return;
 
-        // ½ºÅ¸ÀÏÀº OnGUI ¾È¿¡¼­¸¸ »ı¼º °¡´É
+        // ìŠ¤íƒ€ì¼ì€ OnGUI ì•ˆì—ì„œë§Œ ìƒì„± ê°€ëŠ¥
         if (style == null)
         {
             style = new GUIStyle(GUI.skin.label);
@@ -32,18 +32,18 @@ public class PlayerSpeedDisplay : MonoBehaviour
             style.fontStyle = FontStyle.Bold;
         }
 
-        // ÇöÀç ½ÇÁ¦ ¼Óµµ (Rigidbody2D ±âÁØ)
+        // í˜„ì¬ ì‹¤ì œ ì†ë„ (Rigidbody2D ê¸°ì¤€)
         float currentVx = rigid.linearVelocity.x;
         float currentVy = rigid.linearVelocity.y;
         float currentSpeed = rigid.linearVelocity.magnitude;
 
-        // °è»êµÈ ÃÖ´ë¼Óµµ (PlayerController°¡ ÀÖÀ» ¶§¸¸)
+        // ê³„ì‚°ëœ ìµœëŒ€ì†ë„ (PlayerControllerê°€ ìˆì„ ë•Œë§Œ)
         string maxSpeedLine = "";
         if (playerController != null)
         {
             bool isRunning = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);
             float baseSpeed = isRunning ? playerController.runSpeed : playerController.defaultSpeed;
-            // currentSpeedModifier´Â privateÀÌ¶ó Á¢±Ù ºÒ°¡ ¡æ ½ÇÁ¦¼Óµµ¿Í baseSpeed Â÷ÀÌ·Î ÃßÁ¤ Ç¥½Ã ´ë½Å baseSpeed¸¸ Ç¥±â
+            // currentSpeedModifierëŠ” privateì´ë¼ ì ‘ê·¼ ë¶ˆê°€ â†’ ì‹¤ì œì†ë„ì™€ baseSpeed ì°¨ì´ë¡œ ì¶”ì • í‘œì‹œ ëŒ€ì‹  baseSpeedë§Œ í‘œê¸°
             string mode = isRunning ? "Run" : "Walk";
             maxSpeedLine = $"\nMode  : {mode} (base {baseSpeed:F1})";
         }
@@ -54,7 +54,7 @@ public class PlayerSpeedDisplay : MonoBehaviour
             $"\nVy    : {currentVy:F2}" +
             maxSpeedLine;
 
-        // ¹è°æ ¹Ú½º (°¡µ¶¼º¿ë)
+        // ë°°ê²½ ë°•ìŠ¤ (ê°€ë…ì„±ìš©)
         Rect bgRect = new Rect(screenOffset.x - 5, screenOffset.y - 5, 230, 110);
         GUI.Box(bgRect, GUIContent.none);
 

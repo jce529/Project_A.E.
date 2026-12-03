@@ -1,4 +1,4 @@
-﻿/*
+/*
  *  Author: ariel oliveira [o.arielg@gmail.com]
  */
 

@@ -15,11 +15,11 @@ public class PlayerAttack : PlayerInputHandler
     public float attackDuration = 0.2f;
 
     public float attackCooldown = 0.3f;
-    private bool canAttack = true;
 
     [Header("공격 콤보 설정")]
-    public int comboStep = 0;
-    public float comboResetTime = 0.8f;     // 콤보 유효 시간
+    public bool inputBuffered=false;
+    public int currentCombo = 0;
+    public float comboResetTime = 1.5f;     // 콤보 유효 시간
     private float lastAttackTime;
     public float combo3DamageMultiplier = 1.5f;
     public float combo3Cooldown = 0.6f;     // 3타 전용 긴 쿨타임 (기존 attackCooldown보다 길게 설정)
@@ -58,82 +58,103 @@ public class PlayerAttack : PlayerInputHandler
     [Header("기타 컴포넌트")]
     public WaterController waterController;
     public PlayerStats playerStats;
+    public PlayerAnimator playerAnimator;
 
     protected override void OnBasicAttack()
     {
-        // =====================================================================
-        // [버전 B] 바라보는 방향 고정형 (현재 활성화됨)
-        // =====================================================================
-        if (!canAttack) return;
-        if (spriteRenderer == null) return;
-
-        // 1. 콤보 시간 체크 (너무 늦게 누르면 1타부터)
-        if (Time.time - lastAttackTime > comboResetTime)
-        {
-            comboStep = 0;
-        }
-
-        comboStep++;
         lastAttackTime = Time.time;
 
-        // 2. 공격 방향 및 위치 계산
+        if (currentCombo == 0)
+        {
+            // 1. 공격 중이 아닐 때는 즉시 1타 모션 시작
+            ProceedToNextAttack();
+        }
+        else if (currentCombo < 3)
+        {
+            // 2. 공격 중일 때 버튼을 누르면 '바로 다음 1타'만 예약해 둡니다.
+            // 아무리 광클해도 이 스위치는 true 하나로 유지됩니다.
+            inputBuffered = true;
+        }
+    }
+
+    public void SpawnAttackBox()
+    {
         Vector2 direction = spriteRenderer.flipX ? Vector2.left : Vector2.right;
         Vector2 playerPos2D = new Vector2(transform.position.x, transform.position.y);
         Vector2 spawnPos = playerPos2D + direction * attackDistance;
 
-        // 3. 공격 박스 생성
         GameObject atkBox = Instantiate(attackBox, spawnPos, Quaternion.identity);
         if (direction == Vector2.left) atkBox.transform.rotation = Quaternion.Euler(0, 180, 0);
+
         PlayerAttackDamager damager = atkBox.GetComponent<PlayerAttackDamager>();
         if (damager != null) damager.playerAttack = this;
 
-        // 4. 변수 초기화 (기본값)
         float currentDamage = damage;
-        float finalCooldown = attackCooldown; // 기본 쿨타임 (0.3f)
+        float finalDuration = attackDuration;
 
-        // 5. 3타 특수 로직
-        if (comboStep == 3)
+        if (currentCombo == 3)
         {
             currentDamage *= combo3DamageMultiplier;
-            finalCooldown = combo3Cooldown; // 3타 후에는 더 긴 쿨타임 적용
-
-            comboStep = 0; // 콤보 초기화
         }
 
-        // 6. Water Boost(버프) 적용
-        float finalDuration = attackDuration;
+        // 워터 부스트 적용
         if (isWaterBoostActive)
         {
             finalDuration /= attackSpeedMultiplier;
-            finalCooldown /= attackSpeedMultiplier;
-
-            if (WaterBoostImprov)
-            {
-                ApplySplashEffect(spawnPos); // 공격 박스 생성 위치를 중심으로 스플래시
-            }
+            if (WaterBoostImprov) ApplySplashEffect(spawnPos);
         }
 
-        // 7. 실행
         StartCoroutine(DisableAfterTime(atkBox, finalDuration));
-        StartCoroutine(AttackCooldownRoutine(finalCooldown));
+    }
+
+    public void ProceedToNextAttack()
+    {
+        currentCombo++;
+        inputBuffered = false; // 💡 넘어가는 순간 예약된 입력을 '소모'하여 스위치를 끕니다.
+
+        if (playerAnimator != null)
+        {
+            playerAnimator.PlayAttackAnimation(currentCombo);
+        }
+    }
+
+    public void CheckNextCombo()
+    {
+        if (inputBuffered && currentCombo < 3)
+        {
+            // 예약된 입력이 있다면 끊김 없이 바로 다음 공격으로!
+            ProceedToNextAttack();
+        }
+        else
+        {
+            // 예약된 입력이 없다면(손을 뗐다면) 공격 종료
+            ResetComboState();
+        }
+    }
+
+    public void ResetComboState()
+    {
+        currentCombo = 0;
+        inputBuffered = false; // 예약된 입력도 싹 날려줍니다.
     }
 
     protected override void OnSkillE()
     {
         if (!canLeap || waterController == null) return;
         if (!WaterLeapImprov && !controller.IsGrounded()) return;
-
-        if (waterController.waterCounter() + waterController.corruptedwaterCounter() < leapWaterCost)
+        ResetComboState();
+        if (waterController.TotalWater < leapWaterCost)
             return;
         waterController.UseBottle(leapWaterCost);
         StartCoroutine(WaterLeap());
     }
 
     protected override void OnSkillR()
-    {
+    {     
         if (waterController == null) return;
-        if (waterController.waterCounter() + waterController.corruptedwaterCounter() < 1)
+        if (waterController.TotalWater < 1)
             return;
+        ResetComboState();
         isWaterBoostActive = !isWaterBoostActive;
         waterBoostDrainTimer = 0f;
     }
@@ -142,7 +163,7 @@ public class PlayerAttack : PlayerInputHandler
     {
         if (waterController == null || playerStats == null) return;
 
-        if (waterController.waterCounter() + waterController.corruptedwaterCounter() < 1)
+        if (waterController.TotalWater < 1)
             return;
 
         waterController.UseBottle(1);
@@ -152,7 +173,11 @@ public class PlayerAttack : PlayerInputHandler
     protected override void OnSkillQ()
     {
         if (!canUseQ) return;
-
+        ResetComboState();
+        if (playerAnimator != null)
+        {
+            playerAnimator.PlayParryAnimation();
+        }
         StartCoroutine(Q_ClearObstacle());
     }
 
@@ -170,11 +195,18 @@ public class PlayerAttack : PlayerInputHandler
 
         controller = GetComponent<PlayerController>();
         spriteRenderer = GetComponent<SpriteRenderer>();
+        playerAnimator = GetComponent<PlayerAnimator>();
     }
 
     protected override void Update()
     {
         base.Update();
+        if (!GameStateManager.CanProcessGameplayInput) return;
+
+        if (currentCombo > 0 && (Time.time - lastAttackTime > comboResetTime))
+        {
+            ResetComboState();
+        }
 
         if (isWaterBoostActive)
         {
@@ -182,7 +214,7 @@ public class PlayerAttack : PlayerInputHandler
 
             if (waterBoostDrainTimer >= 1f)
             {
-                if (waterController.waterCounter() + waterController.corruptedwaterCounter() >= 1)
+                if (waterController.TotalWater >= 1)
                 {
                     waterController.UseBottle(1);
                     waterBoostDrainTimer = 0f;
@@ -243,7 +275,7 @@ public class PlayerAttack : PlayerInputHandler
         canUseQ = false;
 
         Vector2 center = transform.position;
-        float radius = attackDistance * 1.5f;
+        float radius = attackDistance * 0.8f;
 
         Collider2D[] hits = Physics2D.OverlapCircleAll(center, radius);
         bool isSuccess = false;
@@ -272,6 +304,7 @@ public class PlayerAttack : PlayerInputHandler
 
         yield return new WaitForSeconds(qCooldown);
         canUseQ = true;
+        Debug.Log("Q 준비완료!");
     }
 
     IEnumerator DisableAfterTime(GameObject obj, float time)
@@ -281,13 +314,6 @@ public class PlayerAttack : PlayerInputHandler
         {
             Destroy(obj);
         }
-    }
-
-    private IEnumerator AttackCooldownRoutine(float cooldown)
-    {
-        canAttack = false;
-        yield return new WaitForSeconds(cooldown);
-        canAttack = true;
     }
 
     private void OnDrawGizmosSelected()
@@ -302,8 +328,9 @@ public class PlayerAttack : PlayerInputHandler
         }
     }
 
-    private void OnDisable()
+    protected override void OnDisable()
     {
+        base.OnDisable();
         if (playerLayer >= 0 && enemyLayer >= 0) Physics2D.IgnoreLayerCollision(playerLayer, enemyLayer, false);
         if (playerLayer >= 0 && enemyAttackLayer >= 0) Physics2D.IgnoreLayerCollision(playerLayer, enemyAttackLayer, false);
 
@@ -347,6 +374,7 @@ public class PlayerAttack : PlayerInputHandler
                     enemyRb.AddForce(knockbackDir.normalized * splashKnockbackForce, ForceMode2D.Impulse);
                 }
 
+                Debug.Log(enemyCollider.name + "에게 스플래시 효과 적용!");
             }
         }
     }

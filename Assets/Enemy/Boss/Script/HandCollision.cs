@@ -12,7 +12,7 @@ public class HandCollision : MonoBehaviour
             if (hp != null)
                 hp.TakeDamage(damage);
 
-            Destroy(gameObject); // ¼Õ ¿ÀºêÁ§Æ® »èÁ¦
+            Destroy(gameObject); // ì† ì˜¤ë¸Œì íŠ¸ ì‚­ì œ
         }
     }
 }

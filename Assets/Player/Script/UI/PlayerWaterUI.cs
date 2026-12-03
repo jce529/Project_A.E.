@@ -1,99 +1,88 @@
+using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using TMPro;
-using System.Collections.Generic;
 
 public class PlayerWaterUI : MonoBehaviour
 {
-    [Header("References")]
     public WaterController waterController;
     public Transform bottlesParent;
     public GameObject bottleSlotPrefab;
-
-    [Header("Text Settings (Optional)")]
-    public TextMeshProUGUI waterCountText; // "3 / 5" 처럼 숫자로도 표시
-
-    [Header("Sprites")]
-    public Sprite waterBottleSprite;        // 가득 찬 물병 (순수)
-    public Sprite corruptedWaterBottleSprite; // 가득 찬 물병 (오염)
-    public Sprite emptyBottleSprite;         // 빈 물병 (순수 계열)
-    public Sprite corruptedEmptyBottleSprite; // 빈 물병 (오염 계열)
-
-    private List<Image> bottleImages = new List<Image>();
+    public TextMeshProUGUI waterCountText;
+    public Sprite waterBottleSprite, corruptedWaterBottleSprite, emptyBottleSprite, corruptedEmptyBottleSprite;
+    private readonly List<GameObject> slots = new List<GameObject>();
+    private readonly List<Image> bottleImages = new List<Image>();
+    public GameObject waterBarPrefab;
+    public Transform canvasParent;
+    public float minSliderValue = 0.07f;
+    public float maxSliderValue = 1f;
+    private Slider waterSlider;
+    private Image fillImage;
+    private WaterController _subscribedWater;
+    private bool _started;
 
     private void Start()
     {
-        if (waterController == null)
-            waterController = FindAnyObjectByType<WaterController>();
-
-        if (waterController != null)
+        if (waterController == null) waterController = FindAnyObjectByType<WaterController>();
+        if (waterBarPrefab != null && canvasParent != null)
         {
-            InitBottles();
+            var bar = Instantiate(waterBarPrefab, canvasParent);
+            waterSlider = bar.GetComponent<Slider>();
+            if (waterSlider != null) { waterSlider.minValue = 0f; waterSlider.maxValue = 1f; }
+            var fill = bar.transform.Find("Fill Area/Fill");
+            if (fill != null) fillImage = fill.GetComponent<Image>();
         }
+        _started = true;
+        Subscribe();
     }
 
-    private void Update()
+    private void OnEnable() { if (_started) Subscribe(); }
+    private void OnDisable()
     {
-        if (waterController != null)
-        {
-            UpdateWaterUI();
-        }
+        if (_subscribedWater != null) _subscribedWater.OnWaterChanged -= UpdateWaterUI;
+        _subscribedWater = null;
     }
 
-    private void InitBottles()
+    private void Subscribe()
     {
-        // 기존 UI 제거
-        foreach (Transform child in bottlesParent)
+        if (waterController != null && _subscribedWater == null)
         {
-            Destroy(child.gameObject);
+            _subscribedWater = waterController;
+            _subscribedWater.OnWaterChanged += UpdateWaterUI;
         }
-        bottleImages.Clear();
-
-        // WaterController의 초기 병 개수만큼 슬롯 생성
-        for (int i = 0; i < waterController.bottles.Count; i++)
-        {
-            GameObject slot = Instantiate(bottleSlotPrefab, bottlesParent);
-            Image img = slot.GetComponent<Image>();
-            if (img == null) img = slot.GetComponentInChildren<Image>();
-            if (img == null)
-                Debug.LogError($"[PlayerWaterUI] bottleSlotPrefab({slot.name})에 Image 컴포넌트가 없습니다!", slot);
-            bottleImages.Add(img);
-        }
+        UpdateWaterUI();
     }
 
     public void UpdateWaterUI()
     {
-        // 런타임에 병 개수가 변할 수 있으므로 체크
-        if (bottleImages.Count != waterController.bottles.Count)
+        if (waterController == null) return;
+        int count = waterController.TotalWater;
+        if (waterSlider != null)
         {
-            InitBottles();
-            return;
+            float ratio = waterController.Capacity > 0 ? (float)count / waterController.Capacity : 0f;
+            waterSlider.value = Mathf.Lerp(minSliderValue, maxSliderValue, ratio);
+            if (fillImage != null) fillImage.gameObject.SetActive(count > 0);
         }
-
-        int filledCount = 0;
-        for (int i = 0; i < waterController.bottles.Count; i++)
+        if (bottlesParent != null && bottleSlotPrefab != null)
         {
-            int[] bottleState = waterController.bottles[i];
-            bool isFilled = bottleState[0] == 1;
-            bool isCorrupted = bottleState[1] == 1;
-
-            if (bottleImages[i] == null) continue;
-
-            if (isFilled)
+            while (slots.Count < waterController.Capacity)
             {
-                filledCount++;
-                bottleImages[i].sprite = isCorrupted ? corruptedWaterBottleSprite : waterBottleSprite;
+                var slot = Instantiate(bottleSlotPrefab, bottlesParent);
+                slots.Add(slot);
+                bottleImages.Add(slot.GetComponentInChildren<Image>());
             }
-            else
+            for (int i = 0; i < slots.Count; i++)
             {
-                bottleImages[i].sprite = isCorrupted ? corruptedEmptyBottleSprite : emptyBottleSprite;
+                bool active = i < waterController.Capacity;
+                slots[i].SetActive(active);
+                if (!active || bottleImages[i] == null) continue;
+                int[] state = waterController.bottles[i];
+                if (state == null || state.Length < 2) continue;
+                bottleImages[i].sprite = state[0] == 1
+                    ? (state[1] == 1 ? corruptedWaterBottleSprite : waterBottleSprite)
+                    : (state[1] == 1 ? corruptedEmptyBottleSprite : emptyBottleSprite);
             }
         }
-
-        // 텍스트 업데이트 (현재 물 양 / 전체 병 개수)
-        if (waterCountText != null)
-        {
-            waterCountText.text = $"{filledCount} / {waterController.bottles.Count}";
-        }
+        if (waterCountText != null) waterCountText.text = $"{count} / {waterController.Capacity}";
     }
 }

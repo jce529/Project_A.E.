@@ -2,7 +2,7 @@ public interface IAttackStrategy
 {
     void ExecuteAttack(BossController boss);
     float Cooldown { get; }
-    string AnimationName { get; } // ¾Ö´Ï¸ŞÀÌ¼Ç È®ÀÎ¿ë (À¯Áö)
+    string AnimationName { get; } // ì• ë‹ˆë©”ì´ì…˜ í™•ì¸ìš© (ìœ ì§€)
 
-    // [»èÁ¦µÊ] float WaterCost { get; } 
+    // [ì‚­ì œë¨] float WaterCost { get; } 
 }

@@ -9,7 +9,7 @@ public class RangedPokeAttack : IAttackStrategy
     {
         if (boss.Anim != null) boss.Anim.SetTrigger("Attack_Ranged");
 
-        // [º¯°æ] ¿©±â¼­ Á÷Á¢ ¹°À» ¼Ò¸ğÇÕ´Ï´Ù (1%)
+        // [ë³€ê²½] ì—¬ê¸°ì„œ ì§ì ‘ ë¬¼ì„ ì†Œëª¨í•©ë‹ˆë‹¤ (1%)
         if (boss.Stats != null)
         {
             boss.Stats.ConsumeWater(boss.Stats.MaxWater * 0.01f);

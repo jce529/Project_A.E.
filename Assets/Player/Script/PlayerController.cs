@@ -1,13 +1,18 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.InputSystem;
 
+[RequireComponent(typeof(PlayerInteraction), typeof(Inventory))]
 public class PlayerController : MonoBehaviour
 {
     [Header("Components")]
     private Rigidbody2D rigid;
     private SpriteRenderer spriteRenderer;
     private CapsuleCollider2D capsuleCollider;
+    private PlayerInput playerInput;
     private PlayerAnimator playerAnimator;
+    private InputHandler sharedInput;
+    private bool inputStarted;
 
     [Header("Player Settings")]
     public float jumpPower = 15f;
@@ -27,13 +32,16 @@ public class PlayerController : MonoBehaviour
 
     [Header("Dash Settings")]
     public float dashSpeed = 20f;
+    [Tooltip("Reference controller behavior: pressing Shift dashes, holding it runs. Disable to keep X dash.")]
+    public bool dashOnRunPress = true;
+    // Compatibility with callers using the supplied controller's dashPower name.
+    public float dashPower { get => dashSpeed; set => dashSpeed = value; }
     public float dashDuration = 0.15f;
     public float dashCooldown = 1.0f;
     public Color dashColor = Color.cyan;
 
     private bool canDash = true;
     private bool isDashing = false;
-    private bool isRunning = false;
     private Color originalColor;
 
     // 내부 상태 변수
@@ -58,34 +66,128 @@ public class PlayerController : MonoBehaviour
 
     void Awake()
     {
-        if (GetComponent<PlayerInteraction>() == null)
-            gameObject.AddComponent<PlayerInteraction>();
-
+        if (GetComponent<PlayerInteraction>() == null) gameObject.AddComponent<PlayerInteraction>();
+        if (GetComponent<Inventory>() == null) gameObject.AddComponent<Inventory>();
         rigid = GetComponent<Rigidbody2D>();
         spriteRenderer = GetComponent<SpriteRenderer>();
         capsuleCollider = GetComponent<CapsuleCollider2D>();
+        playerInput = GetComponent<PlayerInput>();
+
         playerAnimator = GetComponent<PlayerAnimator>();
 
         originalColor = spriteRenderer.color;
         defaultGravity = rigid.gravityScale;
+
     }
 
-    void Start()
+    private void Start()
     {
-        if (InputHandler.Instance == null) { Debug.LogError("InputHandler가 씬에 없습니다!"); return; }
-        InputHandler.Instance.OnMoveEvent += OnMove;
-        InputHandler.Instance.OnJumpEvent += OnJump;
-        InputHandler.Instance.OnRunEvent += OnRun;
-        InputHandler.Instance.OnDashEvent += OnDash;
+        inputStarted = true;
+        BindInput();
+    }
+    // ==========================================
+    // [대화 시스템 연동 이벤트 구독]
+  
+    void OnEnable()
+    {
+        // 대화가 시작/종료될 때 Lock/Unlock 함수를 실행하도록 방송 구독
+        if (inputStarted) BindInput();
+        DialogueManager.OnDialogueStarted += LockForDialogue;
+        DialogueManager.OnDialogueEnded += UnlockForDialogue;
     }
 
+    void OnDisable()
+    {
+        UnbindInput();
+        DialogueManager.OnDialogueStarted -= LockForDialogue;
+        DialogueManager.OnDialogueEnded -= UnlockForDialogue;
+    }
+
+    private void LockForDialogue()
+    {
+        movementLocked = true; // 이동 제한 스위치 ON
+        moveInput = Vector2.zero; // 누르고 있던 키보드 입력 초기화
+
+        // 💡 중요: 걷던 중에 대화가 시작되면 얼음판처럼 미끄러지지 않도록 X축 속도를 0으로 강제 고정 (Y축 중력은 유지)
+        if (rigid != null)
+        {
+            rigid.linearVelocity = new Vector2(0f, rigid.linearVelocity.y);
+        }
+
+        // 애니메이션을 강제로 Idle(대기) 상태로 변경
+        if (playerAnimator != null)
+        {
+            playerAnimator.UpdateAnimation(Vector2.zero, false, IsGrounded(), true);
+        }
+    }
+
+    private void UnlockForDialogue()
+    {
+        // 만약 대화가 끝났는데 플레이어가 감옥(IsImprisoned) 상태라면 풀어주면 안 되므로 예외 처리
+        if (!_isImprisoned)
+        {
+            movementLocked = false;
+        }
+    }
+ // ==========================================
     void OnDestroy()
     {
-        if (InputHandler.Instance == null) return;
-        InputHandler.Instance.OnMoveEvent -= OnMove;
-        InputHandler.Instance.OnJumpEvent -= OnJump;
-        InputHandler.Instance.OnRunEvent -= OnRun;
-        InputHandler.Instance.OnDashEvent -= OnDash;
+        UnbindInput();
+    }
+
+    private void BindInput()
+    {
+        UnbindInput();
+        sharedInput = InputHandler.Instance;
+        if (sharedInput != null)
+        {
+            sharedInput.OnMoveEvent += SetMoveInput;
+            sharedInput.OnJumpEvent += Jump;
+            sharedInput.OnRunEvent += HandleRun;
+            sharedInput.OnDashEvent += HandleDashInput;
+        }
+        else if (playerInput != null && playerInput.actions != null)
+        {
+            playerInput.actions.FindActionMap("Player")?.Enable();
+            playerInput.actions["Move"].performed += OnMove;
+            playerInput.actions["Move"].canceled += OnMove;
+            playerInput.actions["Jump"].performed += OnJump;
+        }
+    }
+
+    private void UnbindInput()
+    {
+        if (sharedInput != null)
+        {
+            sharedInput.OnMoveEvent -= SetMoveInput;
+            sharedInput.OnJumpEvent -= Jump;
+            sharedInput.OnRunEvent -= HandleRun;
+            sharedInput.OnDashEvent -= HandleDashInput;
+            sharedInput = null;
+        }
+        if (playerInput != null && playerInput.actions != null)
+        {
+            playerInput.actions["Move"].performed -= OnMove;
+            playerInput.actions["Move"].canceled -= OnMove;
+            playerInput.actions["Jump"].performed -= OnJump;
+        }
+        moveInput = Vector2.zero;
+    }
+
+    private void HandleRun(bool pressed)
+    {
+        if (pressed && dashOnRunPress) HandleDash();
+    }
+
+    private void HandleDashInput()
+    {
+        if (!dashOnRunPress) HandleDash();
+    }
+
+    private void HandleDash()
+    {
+        if (canDash && !movementLocked && GameStateManager.CanProcessGameplayInput)
+            StartCoroutine(DashTowardsMouse());
     }
 
     public void ApplyKnockback(Vector2 dir, float force)
@@ -106,19 +208,28 @@ public class PlayerController : MonoBehaviour
         isKnockedBack = false;
     }
 
-    private void OnMove(Vector2 input)
+    public void OnMove(InputAction.CallbackContext context)
     {
-        moveInput = input;
+        SetMoveInput(context.ReadValue<Vector2>());
+    }
 
+    private void SetMoveInput(Vector2 input)
+    {
+        moveInput = GameStateManager.CanProcessGameplayInput ? input : Vector2.zero;
         if (moveInput.y < 0 && currentPlatform != null)
         {
             StartCoroutine(DropDownFromPlatform());
         }
     }
 
-    private void OnJump()
+    public void OnJump(InputAction.CallbackContext context)
     {
-        if (!movementLocked)
+        if (context.performed) Jump();
+    }
+
+    private void Jump()
+    {
+        if (GameStateManager.CanProcessGameplayInput && !movementLocked)
         {
             if (isClimbing)
             {
@@ -134,22 +245,9 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    private void OnDash()
-    {
-        if (canDash && !isDashing && !movementLocked)
-        {
-            StartCoroutine(DashTowardsMouse());
-        }
-    }
-
-    private void OnRun(bool running)
-    {
-        isRunning = running;
-    }
-
     void Update()
     {
-        if (movementLocked) return;
+        if (movementLocked || !GameStateManager.CanProcessGameplayInput) return;
 
         ResetJumpCount();
 
@@ -159,11 +257,18 @@ public class PlayerController : MonoBehaviour
             currentSpeedModifier = 0f;
             needSpeedReset = false;
         }
+
+        if (sharedInput == null && Keyboard.current != null && (dashOnRunPress ? Keyboard.current.leftShiftKey.wasPressedThisFrame : Keyboard.current.xKey.wasPressedThisFrame) && canDash)
+        {
+            StartCoroutine(DashTowardsMouse());
+        }
     }
 
     void FixedUpdate()
     {
-        if (isDashing || isKnockedBack || movementLocked) return;
+        if (isDashing || isKnockedBack || movementLocked || !GameStateManager.CanProcessGameplayInput) return;
+
+        bool isRunning = sharedInput != null ? sharedInput.IsRunning : Keyboard.current != null && Keyboard.current.leftShiftKey.isPressed;
 
         // 팀원의 장판 기믹 적용
         float baseSpeed = isRunning ? runSpeed : defaultSpeed;
@@ -196,7 +301,7 @@ public class PlayerController : MonoBehaviour
 
         Vector2 direction = spriteRenderer.flipX ? Vector2.left : Vector2.right;
 
-        capsuleCollider.enabled = false;
+        // Keep ground collision active during dash, as in the supplied controller.
         spriteRenderer.color = dashColor;
         float originalGravity = rigid.gravityScale;
         rigid.gravityScale = 0;
@@ -210,7 +315,7 @@ public class PlayerController : MonoBehaviour
 
         rigid.linearVelocity = Vector2.zero;
         rigid.gravityScale = originalGravity;
-        capsuleCollider.enabled = true;
+        // Ground collision stays enabled throughout the dash.
         spriteRenderer.color = originalColor;
 
         isDashing = false;

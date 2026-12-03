@@ -2,21 +2,21 @@ using UnityEngine;
 
 public class FallZone : MonoBehaviour
 {
-    [Header("³«»ç µ¥¹ÌÁö ¼³Á¤")]
-    public float fallDamage = 1f; // ¿©±â¼­ ¿øÇÏ´Â µ¥¹ÌÁö ¼öÄ¡¸¦ ¼³Á¤ÇÏ¼¼¿ä!
+    [Header("ë‚™ì‚¬ ë°ë¯¸ì§€ ì„¤ì •")]
+    public float fallDamage = 1f; // ì—¬ê¸°ì„œ ì›í•˜ëŠ” ë°ë¯¸ì§€ ìˆ˜ì¹˜ë¥¼ ì„¤ì •í•˜ì„¸ìš”!
 
     private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("Player"))
         {
-            // 1. µ¥¹ÌÁö ÀÔÈ÷±â (PlayerStats »ç¿ë)
+            // 1. ë°ë¯¸ì§€ ì…íˆê¸° (PlayerStats ì‚¬ìš©)
             PlayerStats playerStats = collision.GetComponent<PlayerStats>();
             if (playerStats != null)
             {
                 playerStats.TakeDamage(fallDamage);
             }
 
-            // 2. Ã¼Å©Æ÷ÀÎÆ®·Î À§Ä¡ µÇµ¹¸®±â (PlayerRespawn »ç¿ë)
+            // 2. ì²´í¬í¬ì¸íŠ¸ë¡œ ìœ„ì¹˜ ë˜ëŒë¦¬ê¸° (PlayerRespawn ì‚¬ìš©)
             PlayerRespawn playerRespawn = collision.GetComponent<PlayerRespawn>();
             if (playerRespawn != null)
             {

@@ -40,6 +40,8 @@ public class InputHandler : MonoBehaviour
     private InputAction skillQAction;
     private InputAction inventoryAction;
 
+    public bool IsRunning => GameStateManager.CanProcessGameplayInput && runAction != null && runAction.IsPressed();
+
     private bool initialized;
     private bool callbacksBound;
     private bool ownsRuntimeActions;
@@ -54,7 +56,7 @@ public class InputHandler : MonoBehaviour
     {
         if (Instance != null && Instance != this)
         {
-            Destroy(gameObject);
+            Destroy(this);
             return;
         }
 
@@ -90,7 +92,9 @@ public class InputHandler : MonoBehaviour
         skill2Action = playerMap.FindAction("Skill_2", false);
         healAction = playerMap.FindAction("Heal", false);
         interactAction = playerMap.FindAction("Interact", false);
-        skillQAction = playerMap.FindAction("Action", false);
+        skillQAction = playerMap.FindAction("Skill_Q", false) ?? playerMap.FindAction("Action", false);
+        if (skillQAction == interactAction) skillQAction = null;
+
         inventoryAction = playerMap.FindAction("Inventory", false);
 
         LoadBindingOverrides();
@@ -195,31 +199,24 @@ public class InputHandler : MonoBehaviour
         callbacksBound = false;
     }
 
-    // Phase 21 (D-04/D-05): while the inventory panel is open, gameplay actions are suppressed here
-    // once instead of in every subscriber (PlayerController, PlayerAttack, PlayerInteraction, ...).
-    // Move/Run stay live so key releases are not lost; Pause/Inventory stay live because they close
-    // the panel. Paused has the same leak but is intentionally out of scope for this phase.
-    private static bool GameplayInputBlocked =>
-        GameStateManager.Instance != null &&
-        GameStateManager.Instance.CurrentState == GameStateManager.GameState.Inventory;
-
     private void HandleMovePerformed(InputAction.CallbackContext context) =>
-        OnMoveEvent?.Invoke(context.ReadValue<Vector2>());
+        OnMoveEvent?.Invoke(GameStateManager.CanProcessGameplayInput ? context.ReadValue<Vector2>() : Vector2.zero);
 
     private void HandleMoveCanceled(InputAction.CallbackContext context) =>
         OnMoveEvent?.Invoke(Vector2.zero);
 
-    private void HandleJumpPerformed(InputAction.CallbackContext context) { if (!GameplayInputBlocked) OnJumpEvent?.Invoke(); }
+    private void HandleJumpPerformed(InputAction.CallbackContext context) { if (GameStateManager.CanProcessGameplayInput) OnJumpEvent?.Invoke(); }
     private void HandlePausePerformed(InputAction.CallbackContext context) => OnPauseEvent?.Invoke();
-    private void HandleRunPerformed(InputAction.CallbackContext context) => OnRunEvent?.Invoke(true);
+    private void HandleRunPerformed(InputAction.CallbackContext context) => OnRunEvent?.Invoke(GameStateManager.CanProcessGameplayInput);
     private void HandleRunCanceled(InputAction.CallbackContext context) => OnRunEvent?.Invoke(false);
-    private void HandleDashPerformed(InputAction.CallbackContext context) { if (!GameplayInputBlocked) OnDashEvent?.Invoke(); }
-    private void HandleBasicAttackPerformed(InputAction.CallbackContext context) { if (!GameplayInputBlocked) OnBasicAttackEvent?.Invoke(); }
-    private void HandleSkill1Performed(InputAction.CallbackContext context) { if (!GameplayInputBlocked) OnSkill1Event?.Invoke(); }
-    private void HandleSkill2Performed(InputAction.CallbackContext context) { if (!GameplayInputBlocked) OnSkill2Event?.Invoke(); }
-    private void HandleHealPerformed(InputAction.CallbackContext context) { if (!GameplayInputBlocked) OnHealEvent?.Invoke(); }
-    private void HandleInteractPerformed(InputAction.CallbackContext context) { if (!GameplayInputBlocked) OnInteractEvent?.Invoke(); }
-    private void HandleSkillQPerformed(InputAction.CallbackContext context) { if (!GameplayInputBlocked) OnSkillQEvent?.Invoke(); }
+    private void HandleDashPerformed(InputAction.CallbackContext context) { if (GameStateManager.CanProcessGameplayInput) OnDashEvent?.Invoke(); }
+    private void HandleBasicAttackPerformed(InputAction.CallbackContext context) { if (GameStateManager.CanProcessGameplayInput) OnBasicAttackEvent?.Invoke(); }
+    private void HandleSkill1Performed(InputAction.CallbackContext context) { if (GameStateManager.CanProcessGameplayInput) OnSkill1Event?.Invoke(); }
+    private void HandleSkill2Performed(InputAction.CallbackContext context) { if (GameStateManager.CanProcessGameplayInput) OnSkill2Event?.Invoke(); }
+    private void HandleHealPerformed(InputAction.CallbackContext context) { if (GameStateManager.CanProcessGameplayInput) OnHealEvent?.Invoke(); }
+    private void HandleInteractPerformed(InputAction.CallbackContext context) { if (GameStateManager.CanProcessGameplayInput) OnInteractEvent?.Invoke(); }
+    private void HandleSkillQPerformed(InputAction.CallbackContext context) { if (GameStateManager.CanProcessGameplayInput) OnSkillQEvent?.Invoke(); }
+
     private void HandleInventoryPerformed(InputAction.CallbackContext context) => OnInventoryEvent?.Invoke();
 
     public void SaveBindingOverrides()

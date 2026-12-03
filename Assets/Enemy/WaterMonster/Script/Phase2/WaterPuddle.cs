@@ -7,34 +7,40 @@ namespace WaterMonster.Phase2
         public bool isDestructible = true;
         public float SpawnTime { get; private set; }
         public float Age => Time.time - SpawnTime;
+        [SerializeField] private bool _removableByPlayerAttack = true;
+        private void OnEnable() => SpawnTime = Time.time;
+        public bool playerInRange = false;
 
         [SerializeField] private Color indestructibleColor = new Color(0.3f, 0.3f, 1f, 0.5f);
-        [SerializeField] private bool _removableByPlayerAttack = true;
         
         private SpriteRenderer _sr;
 
         private void Awake()
         {
             _sr = GetComponent<SpriteRenderer>();
-            var body = GetComponent<Rigidbody2D>();
-            if (body == null) body = gameObject.AddComponent<Rigidbody2D>();
-            body.bodyType = RigidbodyType2D.Kinematic;
-            body.gravityScale = 0;
         }
 
-        private void OnEnable() => SpawnTime = Time.time;
-
-        private void OnTriggerEnter2D(Collider2D other)
+        public bool CanInteract(PlayerInteraction player)
         {
-            if (!_removableByPlayerAttack || !isDestructible
-                || other.GetComponentInParent<PlayerAttackDamager>() == null) return;
-            if (PuddlePool.Instance != null) PuddlePool.Instance.Return(this);
-            else OnReturnToPool();
+            if (player == null || !isDestructible) return false;
+            var water = player.WaterController;
+            var absorb = player.GetComponent<PlayerAbsorb>();
+            // Respect existing non-interaction configurations and custom absorption radius.
+            if (absorb != null && absorb.isActiveAndEnabled && !absorb.UsesInteraction) return false;
+            if (absorb != null && absorb.isActiveAndEnabled &&
+                ((Vector2)(player.transform.position - transform.position)).sqrMagnitude > absorb.AbsorbRadius * absorb.AbsorbRadius) return false;
+            return water != null && water.waterCounter() + water.corruptedwaterCounter() < water.bottles.Count;
+        }
+
+        public void Interact(PlayerInteraction player)
+        {
+            if (!CanInteract(player)) return;
+            player.WaterController.RecoveryWater();
+            SetIndestructible();
         }
 
         public void SetIndestructible()
         {
-            if (!isDestructible) return;
             isDestructible = false;
             if (_sr != null)
                 _sr.color = indestructibleColor;
@@ -43,21 +49,32 @@ namespace WaterMonster.Phase2
                 PuddleStackManager.Instance.RegisterIndestructible(this);
         }
 
-        public bool CanInteract(PlayerInteraction player)
+        private void OnTriggerEnter2D(Collider2D other)
         {
-            var absorb = player != null ? player.GetComponent<PlayerAbsorb>() : null;
-            return absorb != null && absorb.CanAbsorb(this, true);
+            if (_removableByPlayerAttack && isDestructible && other.GetComponentInParent<PlayerAttackDamager>() != null)
+            {
+                if (PuddlePool.Instance != null) PuddlePool.Instance.Return(this);
+                else OnReturnToPool();
+                return;
+            }
+            if (other.CompareTag("Player"))
+            {
+                playerInRange = true;
+            }
         }
 
-        public void Interact(PlayerInteraction player)
+        private void OnTriggerExit2D(Collider2D other)
         {
-            var absorb = player != null ? player.GetComponent<PlayerAbsorb>() : null;
-            if (absorb != null) absorb.Absorb(this, true);
+            if (other.CompareTag("Player"))
+            {
+                playerInRange = false;
+            }
         }
 
         public void OnReturnToPool()
         {
             isDestructible = true;
+            playerInRange = false;
             if (_sr != null)
                 _sr.color = Color.white;
 

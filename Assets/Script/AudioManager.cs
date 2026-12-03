@@ -40,6 +40,11 @@ public class AudioManager : MonoBehaviour
     public float SfxVolume { get; private set; } = 1f;
     public float UiVolume { get; private set; } = 1f;
 
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+    private static void ResetStatics() => Instance = null;
+    private void OnDestroy() { if (Instance == this) Instance = null; }
+    private void Start() => LoadVolumes();
+
     private void Awake()
     {
         if (Instance == null)
@@ -237,6 +242,17 @@ public class AudioManager : MonoBehaviour
         src.spatialBlend = cue.SpatialBlend;
         src.outputAudioMixerGroup = GetMixerGroup(cue.Category);
         src.Play();
+    }
+
+    public void AdoptSceneBgm(AudioSource source)
+    {
+        if (source == null || source == bgmSource) return;
+        var clip = source.clip;
+        source.Stop();
+        source.playOnAwake = false;
+        if (clip == null || bgmSource == null) return;
+        if (bgmSource.clip != clip) bgmSource.clip = clip;
+        if (!bgmSource.isPlaying) bgmSource.Play();
     }
 
     public void SetEnvironmentState(EnvironmentState state)

@@ -13,6 +13,7 @@ namespace TutorialBoss
         public void Enter(BossController boss)
         {
             boss.StopMove();
+
             boss.Anim?.SetTrigger("GroggyTrigger");
 
             // 코어 콜라이더 비활성화 (더 이상 피격되지 않도록)
@@ -36,6 +37,8 @@ namespace TutorialBoss
 
             // 클리어 UI 표시
             var tb = boss as TutorialBossController;
+            if (tb != null && tb.ClearPanel == null && UIManager.Instance != null)
+                tb.ClearPanel = UIManager.Instance.ClearPanel;
             if (tb != null && tb.ClearPanel != null)
             {
                 tb.ClearPanel.SetActive(true);

@@ -9,7 +9,7 @@ public class LightAttack : IAttackStrategy
     {
         if (boss.Anim != null) boss.Anim.SetTrigger("Attack_Light");
 
-        // [º¯°æ] ÆòÅ¸ ¹° ¼Ò¸ğ (5%)
+        // [ë³€ê²½] í‰íƒ€ ë¬¼ ì†Œëª¨ (5%)
         if (boss.Stats != null)
         {
             boss.Stats.ConsumeWater(boss.Stats.MaxWater * 0.05f);

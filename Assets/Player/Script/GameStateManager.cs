@@ -4,6 +4,10 @@ using UnityEngine.SceneManagement;
 
 public class GameStateManager : MonoBehaviour
 {
+    public static bool CanProcessGameplayInput => Time.timeScale > 0f
+        && !DialogueManager.AnyDialogueActive
+        && (Instance == null || Instance.CurrentState == GameState.Playing);
+
     public enum GameState
     {
         Playing,
@@ -29,7 +33,7 @@ public class GameStateManager : MonoBehaviour
     {
         if (Instance != null && Instance != this)
         {
-            Destroy(gameObject);
+            Destroy(this);
             return;
         }
 
@@ -71,7 +75,7 @@ public class GameStateManager : MonoBehaviour
                 break;
 
             case GameState.Playing:
-                Time.timeScale = 1f;
+                Time.timeScale = DialogueManager.AnyDialogueActive ? 0f : 1f;
                 break;
         }
 
@@ -82,7 +86,7 @@ public class GameStateManager : MonoBehaviour
     {
         bool stateChanged = CurrentState != GameState.Playing;
         CurrentState = GameState.Playing;
-        Time.timeScale = 1f;
+        Time.timeScale = DialogueManager.AnyDialogueActive ? 0f : 1f;
 
         if (stateChanged)
             OnGameStateChange?.Invoke(CurrentState);

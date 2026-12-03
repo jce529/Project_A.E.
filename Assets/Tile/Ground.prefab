@@ -2156,12 +2156,6 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2303651393931217889}
-  - {fileID: 4596473436313619864}
-  - {fileID: 8310918732386554736}
-  - {fileID: 6915848439043433481}
-  - {fileID: 4030998002174885539}
-  - {fileID: 12457103147130450}
-  - {fileID: 1488931945121513919}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!156049354 &4117009921600745132

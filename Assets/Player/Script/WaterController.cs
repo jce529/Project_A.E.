@@ -1,96 +1,90 @@
+using System;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class WaterController : MonoBehaviour
 {
-    public System.Collections.Generic.List<int[]> bottles = new System.Collections.Generic.List<int[]>();
-    public bool PureWaterMod = false;
-    public bool CorruptedWaterMod = false;
+    // Keep the serialized field and legacy methods for existing scenes and UnityEvents.
+    public List<int[]> bottles = new List<int[]>();
+    public bool PureWaterMod;
+    public bool CorruptedWaterMod;
+    public event Action OnWaterChanged;
 
-    public void AddBottle(int amout1)
+    private int _pureCount;
+    private int _corruptedCount;
+    private int _knownCapacity = -1;
+    public int Capacity => bottles.Count;
+    public int TotalWater { get { EnsureCounts(); return _pureCount + _corruptedCount; } }
+
+    private void Awake() => RefreshCounts();
+    private void Start() => AddBottle(5);
+    private void OnValidate() => RefreshCounts();
+
+    private void EnsureCounts()
     {
-        // 각 물병은 int 2칸짜리 배열
-        for (int i = 0; i < amout1; i++)
-        {
-            int[] bottle_State = new int[2]; // [0]:0 = 빈 물통, 1 = 물이 들어있는 물통, [1]: 0 = 정화됨, 1 = 오염됨
-            bottles.Add(bottle_State); // 리스트에 추가
-            bottles[i][0] = 1; // 물병이 물로 차있음
-        }
+        if (_knownCapacity != bottles.Count) RefreshCounts();
     }
 
-    public void UseBottle(int amount2)
+    private void RefreshCounts()
     {
-
-        for (int i = 0; i < amount2; i++)
+        _pureCount = 0;
+        _corruptedCount = 0;
+        for (int i = 0; i < bottles.Count; i++)
         {
-                bottles[waterCounter() + corruptedwaterCounter() - 1][0] = 0; // 물병에서 물을 사용함
+            int[] bottle = bottles[i];
+            if (bottle == null || bottle.Length < 2 || bottle[0] != 1) continue;
+            if (bottle[1] == 0) _pureCount++;
+            else _corruptedCount++;
         }
-        
+        _knownCapacity = bottles.Count;
+        PureWaterMod = _corruptedCount == 0;
+        CorruptedWaterMod = _pureCount == 0;
     }
 
-    public void RecoveryWater()
+    private void NotifyChanged()
+    {
+        RefreshCounts();
+        OnWaterChanged?.Invoke();
+    }
+
+    public void AddBottle(int amount)
+    {
+        if (amount <= 0) return;
+        for (int i = 0; i < amount; i++) bottles.Add(new[] { 1, 0 });
+        NotifyChanged();
+    }
+
+    public void UseBottle(int amount)
+    {
+        if (amount <= 0) return;
+        int remaining = Math.Min(amount, TotalWater);
+        if (remaining == 0) return;
+        for (int i = bottles.Count - 1; i >= 0 && remaining > 0; i--)
+        {
+            int[] bottle = bottles[i];
+            if (bottle == null || bottle.Length < 2 || bottle[0] != 1) continue;
+            bottle[0] = 0;
+            remaining--;
+        }
+        NotifyChanged();
+    }
+
+    public void RecoveryWater() => FillEmptyBottle(false);
+    public void RecoveryCorruptedWater() => FillEmptyBottle(true);
+
+    private void FillEmptyBottle(bool corrupted)
     {
         for (int i = 0; i < bottles.Count; i++)
         {
-            if (bottles[i][0] == 0) // 내용물이 없는 물병을 찾음
-            {
-                bottles[i][0] = 1; // 물병에 물을 채움
-                return; // 물병을 채운 후 함수 종료
-            }
+            int[] bottle = bottles[i];
+            if (bottle == null || bottle.Length < 2 || bottle[0] != 0) continue;
+            bottle[0] = 1;
+            bottle[1] = corrupted ? 1 : 0;
+            NotifyChanged();
+            return;
         }
     }
 
-    public void RecoveryCorruptedWater()
-    {
-        for (int i = 0; i < bottles.Count; i++)
-        {
-            if (bottles[i][0] == 0) // 내용물이 없는 물병을 찾음
-            {
-                bottles[i][0] = 1; // 물병에 물을 채우고
-                bottles[i][1] = 1; // 상태를 오염된 물로 설정
-                return; // 오염된 물병을 채운 후 함수 종료
-            }
-        }
-    }
-
-    public int waterCounter()
-    {
-        int count1 = 0;
-        for (int i = 0; i < bottles.Count; i++)
-        {
-            if (bottles[i][0] == 1 && bottles[i][1] == 0) // 물이 있는 물병을 찾음
-            {
-                count1++;
-            }
-        }
-        return count1; // 물이 있는 물병의 개수를 반환
-    }
-    public int corruptedwaterCounter()
-    {
-        int count2 = 0;
-        for (int i = 0; i < bottles.Count; i++)
-        {
-            if (bottles[i][0] == 1 && bottles[i][1] == 1) //오염된 물이 있는 물병을 찾음
-            {
-                count2++;
-            }
-        }
-        return count2; // 오염된 물이 있는 물병의 개수를 반환
-    }
-    void Start()
-    {
-        AddBottle(5); // 물병을 5개 추가
-    }
-
-    void Update()
-    {
-        waterCounter();
-        corruptedwaterCounter();
-        if (corruptedwaterCounter() == 0) PureWaterMod = true; // 오염된 물병이 없으면 순수한 물 모드 활성화
-        else PureWaterMod = false; // 오염된 물병이 있으면 순수한 물 모드 비활성화 
-
-        if (waterCounter() == 0) CorruptedWaterMod = true; // 물병이 없으면 오염된 물 모드 활성화
-        else CorruptedWaterMod = false; // 물병이 있으면 오염된 물 모드 비활성화
-
-
-    }
+    public int waterCounter() { EnsureCounts(); return _pureCount; }
+    public int corruptedwaterCounter() { EnsureCounts(); return _corruptedCount; }
 }

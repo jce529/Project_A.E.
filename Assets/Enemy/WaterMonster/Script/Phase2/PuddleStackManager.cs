@@ -10,12 +10,12 @@ namespace WaterMonster.Phase2
 
         private int explosionThreshold = 5;
         public int ExplosionThreshold { set => explosionThreshold = value; }
-        private int _indestructibleCount = 0;
+        private readonly HashSet<WaterPuddle> _registered = new HashSet<WaterPuddle>();
         private List<WaterPuddle> _indestructiblePuddles = new List<WaterPuddle>();
 
         public event Action OnThresholdReached;
 
-        public int IndestructibleCount => _indestructibleCount;
+        public int IndestructibleCount => _indestructiblePuddles.Count;
         public IReadOnlyList<WaterPuddle> IndestructiblePuddles => _indestructiblePuddles;
 
         private void Awake()
@@ -31,11 +31,16 @@ namespace WaterMonster.Phase2
             }
         }
 
+        private void OnDestroy()
+        {
+            if (Instance == this) Instance = null;
+        }
+
         public void RegisterIndestructible(WaterPuddle puddle)
         {
-            _indestructibleCount++;
+            if (puddle == null || !_registered.Add(puddle)) return;
             _indestructiblePuddles.Add(puddle);
-            if (_indestructibleCount >= explosionThreshold)
+            if (IndestructibleCount >= explosionThreshold)
             {
                 OnThresholdReached?.Invoke();
             }
@@ -43,8 +48,7 @@ namespace WaterMonster.Phase2
 
         public void UnregisterIndestructible(WaterPuddle puddle)
         {
-            if (_indestructiblePuddles.Remove(puddle))
-                _indestructibleCount = Mathf.Max(0, _indestructibleCount - 1);
+            if (_registered.Remove(puddle)) _indestructiblePuddles.Remove(puddle);
         }
 
         public void ReturnAllIndestructibleToPool()
@@ -55,13 +59,13 @@ namespace WaterMonster.Phase2
                 PuddlePool.Instance.Return(puddle);
             }
 
-            _indestructibleCount = 0;
+            _registered.Clear();
             _indestructiblePuddles.Clear();
         }
 
         public void ForceReset()
         {
-            _indestructibleCount = 0;
+            _registered.Clear();
             _indestructiblePuddles.Clear();
         }
     }

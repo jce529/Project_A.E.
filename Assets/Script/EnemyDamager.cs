@@ -1,4 +1,4 @@
-﻿using UnityEngine;
+using UnityEngine;
 
 /// <summary>
 /// Damager를 상속받아, 적이 몸으로 부딪혔을 때 데미지를 주는 기능을 구현한 클래스.

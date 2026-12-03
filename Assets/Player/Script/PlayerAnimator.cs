@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// ÀÌ ½ºÅ©¸³Æ®´Â ÇÃ·¹ÀÌ¾îÀÇ ¾Ö´Ï¸ŞÀÌ¼Ç°ú ½ºÇÁ¶óÀÌÆ® ¹İÀü(Flip)¸¸ Àü´ãÇÕ´Ï´Ù.
+// ì´ ìŠ¤í¬ë¦½íŠ¸ëŠ” í”Œë ˆì´ì–´ì˜ ì• ë‹ˆë©”ì´ì…˜ê³¼ ìŠ¤í”„ë¼ì´íŠ¸ ë°˜ì „(Flip)ë§Œ ì „ë‹´í•©ë‹ˆë‹¤.
 public class PlayerAnimator : MonoBehaviour
 {
     private Animator anim;
@@ -10,28 +10,34 @@ public class PlayerAnimator : MonoBehaviour
     private readonly int animIsMove = Animator.StringToHash("isMove");
     private readonly int animIsRun = Animator.StringToHash("isRun");
     private readonly int animIsJump = Animator.StringToHash("isJump");
-    private readonly int animAttack = Animator.StringToHash("Attack");
+
+    private readonly int animAttack1 = Animator.StringToHash("Attack1");
+    private readonly int animAttack2 = Animator.StringToHash("Attack2");
+    private readonly int animAttack3 = Animator.StringToHash("Attack3");
+    
+    private readonly int animHit = Animator.StringToHash("Hit");
+    private readonly int animParry = Animator.StringToHash("Parry");
 
     void Awake()
     {
-        // µ¿ÀÏÇÑ °ÔÀÓ¿ÀºêÁ§Æ®¿¡ ÀÖ´Â ÄÄÆ÷³ÍÆ®µéÀ» °¡Á®¿É´Ï´Ù.
+        // ë™ì¼í•œ ê²Œì„ì˜¤ë¸Œì íŠ¸ì— ìˆëŠ” ì»´í¬ë„ŒíŠ¸ë“¤ì„ ê°€ì ¸ì˜µë‹ˆë‹¤.
         anim = GetComponent<Animator>();
         spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
     /// <summary>
-    /// PlayerController·ÎºÎÅÍ ÇöÀç ¹°¸®/ÀÔ·Â »óÅÂ¸¦ Àü´Ş¹Ş¾Æ ¾Ö´Ï¸ŞÀÌ¼ÇÀ» ¾÷µ¥ÀÌÆ®ÇÕ´Ï´Ù.
+    /// PlayerControllerë¡œë¶€í„° í˜„ì¬ ë¬¼ë¦¬/ì…ë ¥ ìƒíƒœë¥¼ ì „ë‹¬ë°›ì•„ ì• ë‹ˆë©”ì´ì…˜ì„ ì—…ë°ì´íŠ¸í•©ë‹ˆë‹¤.
     /// </summary>
     public void UpdateAnimation(Vector2 moveInput, bool isRunning, bool isGrounded, bool movementLocked)
     {
         bool isMoving = Mathf.Abs(moveInput.x) > 0.1f;
 
-        // 1. ÆÄ¶ó¹ÌÅÍ ¾÷µ¥ÀÌÆ®
+        // 1. íŒŒë¼ë¯¸í„° ì—…ë°ì´íŠ¸
         anim.SetBool(animIsMove, isMoving);
         anim.SetBool(animIsRun, isMoving && isRunning);
         anim.SetBool(animIsJump, !isGrounded);
 
-        // 2. Ä³¸¯ÅÍ ÀÌµ¿ ¹æÇâ¿¡ µû¸¥ ÁÂ¿ì ¹İÀü (°ø°İ ÁßÀÌ ¾Æ´Ò ¶§¸¸)
+        // 2. ìºë¦­í„° ì´ë™ ë°©í–¥ì— ë”°ë¥¸ ì¢Œìš° ë°˜ì „ (ê³µê²© ì¤‘ì´ ì•„ë‹ ë•Œë§Œ)
         if (!movementLocked)
         {
             if (moveInput.x > 0) spriteRenderer.flipX = false;
@@ -40,10 +46,23 @@ public class PlayerAnimator : MonoBehaviour
     }
 
     /// <summary>
-    /// ¿ÜºÎ(°ø°İ ½ºÅ©¸³Æ® µî)¿¡¼­ È£ÃâÇÏ¿© °ø°İ ¾Ö´Ï¸ŞÀÌ¼ÇÀ» ½ÇÇàÇÕ´Ï´Ù.
+    /// ì™¸ë¶€(ê³µê²© ìŠ¤í¬ë¦½íŠ¸ ë“±)ì—ì„œ í˜¸ì¶œí•˜ì—¬ ê³µê²© ì• ë‹ˆë©”ì´ì…˜ì„ ì‹¤í–‰í•©ë‹ˆë‹¤.
     /// </summary>
-    public void PlayAttackAnimation()
+
+    public void PlayAttackAnimation(int step)
     {
-        anim.SetTrigger(animAttack);
+        if (step == 1) anim.SetTrigger(animAttack1);
+        else if (step == 2) anim.SetTrigger(animAttack2);
+        else if (step == 3) anim.SetTrigger(animAttack3);
+    }
+
+    public void PlayHitAnimation()
+    {
+        anim.SetTrigger(animHit);
+    }
+    
+    public void PlayParryAnimation()
+    {
+        anim.SetTrigger(animParry);
     }
 }

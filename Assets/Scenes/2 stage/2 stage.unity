@@ -277,7 +277,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -547,7 +547,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -625,14 +625,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8805644a0817f9f4ea011ef560e24f75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerWaterUI
-  waterController: {fileID: 0}
-  bottlesParent: {fileID: 217498712}
-  bottleSlotPrefab: {fileID: 2753250913313347932, guid: e15ecaa441a34dc49b1c34259f63fdf2, type: 3}
+  waterController: {fileID: 1769671198}
+  bottlesParent: {fileID: 0}
+  bottleSlotPrefab: {fileID: 0}
   waterCountText: {fileID: 0}
   waterBottleSprite: {fileID: -8637019419371064383, guid: e0ecab6c09cdfbc49b5ff003148564e6, type: 3}
   corruptedWaterBottleSprite: {fileID: 2830215083501419391, guid: b1d743fad9a4a314d89e358b9d285c6b, type: 3}
   emptyBottleSprite: {fileID: -9108609692861251365, guid: c7a1c6f866885424f906b7d57db097d9, type: 3}
   corruptedEmptyBottleSprite: {fileID: -4054262012985350929, guid: 1fba4c9e18131f84a86e632e0e7759d5, type: 3}
+  waterBarPrefab: {fileID: 5533356396666398511, guid: c1f84ff39561a9945853c7b001635abe, type: 3}
+  canvasParent: {fileID: 482171007}
+  minSliderValue: 0.07
+  maxSliderValue: 1
 --- !u!1 &217498711
 GameObject:
   m_ObjectHideFlags: 0
@@ -652,7 +656,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &217498712
 RectTransform:
   m_ObjectHideFlags: 0
@@ -783,6 +787,7 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 890000000000000102}
   - {fileID: 1218738269}
   - {fileID: 1310427904}
   - {fileID: 650715983}
@@ -808,6 +813,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b5e17df526692ac4291a71a3c48e2f1e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIPanelProperties
+  targetState: 1
 --- !u!114 &219304656
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -815,11 +821,12 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 219304653}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 016da9b5f70e6014b82d50916ff9b5d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenuController
+  pausePanel: {fileID: 0}
 --- !u!114 &219304657
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -878,6 +885,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 25
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -990,7 +998,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1260,7 +1268,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -1393,21 +1401,28 @@ Tilemap:
   m_Tiles: {}
   m_AnimatedTiles: {}
   m_TileAssetArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
   m_TileSpriteArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
   m_TileMatrixArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data:
       e00: 1.8009733e-11
       e01: 0
@@ -1426,7 +1441,8 @@ Tilemap:
       e32: 6.94e-43
       e33: 6.91e-43
   m_TileColorArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {r: 1.29917e-40, g: 1.29917e-40, b: 1.29917e-40, a: 1.29917e-40}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -1615,6 +1631,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName:
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &358451887
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1949,7 +1968,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2086,7 +2105,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -2223,7 +2242,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -4346,13 +4365,16 @@ Tilemap:
       m_AllTileFlags: 2147483649
   m_AnimatedTiles: {}
   m_TileAssetArray:
-  - m_RefCount: 182
+  - serializedVersion: 2
+    m_RefCount: 182
     m_Data: {fileID: 11400000, guid: 789bc17c959b41e4c844d6d902b649f4, type: 2}
   m_TileSpriteArray:
-  - m_RefCount: 182
+  - serializedVersion: 2
+    m_RefCount: 182
     m_Data: {fileID: -1424951491896746355, guid: 4084b7ace9e5aeb48b2174f781ac9ffa, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 182
+  - serializedVersion: 2
+    m_RefCount: 182
     m_Data:
       e00: 1
       e01: 0
@@ -4371,7 +4393,8 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 182
+  - serializedVersion: 2
+    m_RefCount: 182
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -4472,8 +4495,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
+  m_Name:
+  m_EditorClassIdentifier:
   m_IgnoreReversedGraphics: 1
   m_BlockingObjects: 0
   m_BlockingMask:
@@ -4489,8 +4512,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
+  m_Name:
+  m_EditorClassIdentifier:
   m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
@@ -4520,6 +4543,7 @@ Canvas:
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
   m_VertexColorAlwaysGammaSpace: 0
+  m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
@@ -4568,7 +4592,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &488899427
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -4625,6 +4649,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!4 &488899428
 Transform:
   m_ObjectHideFlags: 0
@@ -4729,13 +4754,16 @@ Tilemap:
   m_Tiles: {}
   m_AnimatedTiles: {}
   m_TileAssetArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
   m_TileSpriteArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
   m_TileMatrixArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data:
       e00: 1.8009733e-11
       e01: 0
@@ -4754,7 +4782,8 @@ Tilemap:
       e32: 6.94e-43
       e33: 6.91e-43
   m_TileColorArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {r: 1.3015e-40, g: 1.3015e-40, b: 1.3015e-40, a: 1.3015e-40}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -4920,6 +4949,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractableWall
   wallTilemap: {fileID: 518375663}
+  allowPlayerInteraction: 0
   unlockDataKey: 
 --- !u!1 &519420028
 GameObject:
@@ -5202,7 +5232,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -5394,15 +5424,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  m_ComponentVersion: 2
+  m_ComponentVersion: 4
   m_LightType: 4
   m_BlendStyleIndex: 0
+  m_Light2DProvider:
+    rid: -2
+  m_SelectionSources:
+    rid: 9119245427225919489
   m_FalloffIntensity: 0.5
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 00000000
+  m_ApplyToSortingLayers: 00000000i
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -5417,6 +5451,9 @@ MonoBehaviour:
   m_ShadowSoftnessFalloffIntensity: 0.5
   m_ShadowVolumeIntensityEnabled: 0
   m_ShadowVolumeIntensity: 0.75
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
   m_LocalBounds:
     m_Center: {x: -0.00024998188, y: -0.000100016594, z: 0}
     m_Extent: {x: 1.00045, y: 1.0009, z: 0}
@@ -5434,6 +5471,19 @@ MonoBehaviour:
   - {x: 0.5, y: -0.5, z: 0}
   - {x: 0.5, y: 0.5, z: 0}
   - {x: -0.5, y: 0.5, z: 0}
+  references:
+    version: 2
+    RefIds:
+    - rid: -2
+      type: {class: , ns: , asm: }
+    - rid: 9119245427225919489
+      type: {class: Light2DProviderSources, ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
+      data:
+        m_SelectedHashCode: 4
+        m_SelectedSource:
+          rid: -2
+        m_Provider2DCache:
+          rid: -2
 --- !u!4 &619394802
 Transform:
   m_ObjectHideFlags: 0
@@ -81290,13 +81340,16 @@ Tilemap:
       m_AllTileFlags: 2147483649
   m_AnimatedTiles: {}
   m_TileAssetArray:
-  - m_RefCount: 7570
+  - serializedVersion: 2
+    m_RefCount: 7570
     m_Data: {fileID: 11400000, guid: 789bc17c959b41e4c844d6d902b649f4, type: 2}
   m_TileSpriteArray:
-  - m_RefCount: 7570
+  - serializedVersion: 2
+    m_RefCount: 7570
     m_Data: {fileID: -1424951491896746355, guid: 4084b7ace9e5aeb48b2174f781ac9ffa, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 7570
+  - serializedVersion: 2
+    m_RefCount: 7570
     m_Data:
       e00: 1
       e01: 0
@@ -81315,7 +81368,8 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 7570
+  - serializedVersion: 2
+    m_RefCount: 7570
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -81480,6 +81534,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1170a36d804a80249a3c6a9efd7914ea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControlMenuController
+  keybindingPanel: {fileID: 0}
 --- !u!114 &650715981
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -81649,7 +81704,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -81732,6 +81787,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName:
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &670334871
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -81847,7 +81905,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &688334905
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -81904,6 +81962,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!4 &688334906
 Transform:
   m_ObjectHideFlags: 0
@@ -81931,6 +81990,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 896e11b1992513d4eb5b0907dbbb5886, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Checkpoint
+  isActiveCheckpoint: 0
 --- !u!61 &688334909
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -82009,6 +82069,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnvironmentManager
   waterController: {fileID: 0}
+  bgmSource: {fileID: 0}
   backgroundRenderers:
   - {fileID: 1501150188}
   - {fileID: 0}
@@ -82399,7 +82460,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -82536,7 +82597,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -82675,7 +82736,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -83093,7 +83154,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -83327,6 +83388,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 72.1
       objectReference: {fileID: 0}
+    - target: {fileID: 5734082204104009579, guid: 5ae5f9f130cb53a4c98df78801c9f7a8, type: 3}
+      propertyPath: stage22Entry
+      value:
+      objectReference: {fileID: 890000000000000103}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -83439,7 +83504,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -83522,6 +83587,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName:
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &976251846
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -83723,7 +83791,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -83861,8 +83929,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a79e954e341ed344a633b9a35825b9b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SignpostPortal
-  nextSceneName: 1 stage
-  spawnPointName: 1 stage start
+  nextSceneName: 3 stage main
+  spawnPointName: 3 stage start
 --- !u!61 &1126061181
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -83911,7 +83979,7 @@ BoxCollider2D:
   m_EdgeRadius: 0
 --- !u!212 &1126061182
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -83968,6 +84036,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!4 &1126061183
 Transform:
   m_ObjectHideFlags: 0
@@ -84092,7 +84161,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -84229,7 +84298,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -84362,21 +84431,28 @@ Tilemap:
   m_Tiles: {}
   m_AnimatedTiles: {}
   m_TileAssetArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
   m_TileSpriteArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
   m_TileMatrixArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data:
       e00: 1.8009733e-11
       e01: 0
@@ -84395,7 +84471,8 @@ Tilemap:
       e32: 6.94e-43
       e33: 6.91e-43
   m_TileColorArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {r: 1.30705e-40, g: 1.30705e-40, b: 1.30705e-40, a: 1.30705e-40}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -84771,7 +84848,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -89824,13 +89901,16 @@ Tilemap:
       m_AllTileFlags: 2147483649
   m_AnimatedTiles: {}
   m_TileAssetArray:
-  - m_RefCount: 492
+  - serializedVersion: 2
+    m_RefCount: 492
     m_Data: {fileID: 11400000, guid: 789bc17c959b41e4c844d6d902b649f4, type: 2}
   m_TileSpriteArray:
-  - m_RefCount: 492
+  - serializedVersion: 2
+    m_RefCount: 492
     m_Data: {fileID: -1424951491896746355, guid: 4084b7ace9e5aeb48b2174f781ac9ffa, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 492
+  - serializedVersion: 2
+    m_RefCount: 492
     m_Data:
       e00: 1
       e01: 0
@@ -89849,7 +89929,8 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 492
+  - serializedVersion: 2
+    m_RefCount: 492
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -90175,7 +90256,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1250312560
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -90232,6 +90313,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!4 &1250312561
 Transform:
   m_ObjectHideFlags: 0
@@ -90259,6 +90341,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 896e11b1992513d4eb5b0907dbbb5886, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Checkpoint
+  isActiveCheckpoint: 0
 --- !u!61 &1250312563
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -90355,6 +90438,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b5e17df526692ac4291a71a3c48e2f1e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIPanelProperties
+  targetState: 1
 --- !u!114 &1263857378
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -90500,7 +90584,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -90549,7 +90633,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1287383758
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -90606,6 +90690,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!4 &1287383759
 Transform:
   m_ObjectHideFlags: 0
@@ -90652,6 +90737,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9abbd20a6dcce489230a98b853223c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SettingMenuController
+  controlPanel: {fileID: 0}
 --- !u!114 &1310427902
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -90824,7 +90910,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -90907,6 +90993,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName:
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &1312445490
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -91241,7 +91330,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -91290,7 +91379,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1353416314
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -91347,6 +91436,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!4 &1353416315
 Transform:
   m_ObjectHideFlags: 0
@@ -91614,13 +91704,16 @@ Tilemap:
       m_AllTileFlags: 2147483649
   m_AnimatedTiles: {}
   m_TileAssetArray:
-  - m_RefCount: 15
+  - serializedVersion: 2
+    m_RefCount: 15
     m_Data: {fileID: 11400000, guid: 789bc17c959b41e4c844d6d902b649f4, type: 2}
   m_TileSpriteArray:
-  - m_RefCount: 15
+  - serializedVersion: 2
+    m_RefCount: 15
     m_Data: {fileID: -1424951491896746355, guid: 4084b7ace9e5aeb48b2174f781ac9ffa, type: 3}
   m_TileMatrixArray:
-  - m_RefCount: 15
+  - serializedVersion: 2
+    m_RefCount: 15
     m_Data:
       e00: 1
       e01: 0
@@ -91639,7 +91732,8 @@ Tilemap:
       e32: 0
       e33: 1
   m_TileColorArray:
-  - m_RefCount: 15
+  - serializedVersion: 2
+    m_RefCount: 15
     m_Data: {r: 1, g: 1, b: 1, a: 1}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -91886,7 +91980,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -92068,7 +92162,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1501150188
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -92125,6 +92219,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!4 &1501150189
 Transform:
   m_ObjectHideFlags: 0
@@ -92249,7 +92344,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -92332,6 +92427,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName:
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &1510294253
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -92533,7 +92631,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -92704,7 +92802,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -92787,6 +92885,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName:
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &1613843122
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -93108,7 +93209,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -93317,61 +93418,88 @@ Tilemap:
   m_Tiles: {}
   m_AnimatedTiles: {}
   m_TileAssetArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
   m_TileSpriteArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: 0}
   m_TileMatrixArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data:
       e00: 1.8009733e-11
       e01: 0
@@ -93390,7 +93518,8 @@ Tilemap:
       e32: 6.94e-43
       e33: 6.91e-43
   m_TileColorArray:
-  - m_RefCount: 0
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {r: 8.262549e-22, g: 8.262549e-22, b: 8.262549e-22, a: 8.262549e-22}
   m_TileObjectToInstantiateArray: []
   m_AnimationFrameRate: 1
@@ -93469,6 +93598,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName:
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &1693235417
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -93670,7 +93802,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -93750,7 +93882,7 @@ GameObject:
   m_IsActive: 1
 --- !u!212 &1745805754
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -93807,6 +93939,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 0
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!4 &1745805755
 Transform:
   m_ObjectHideFlags: 0
@@ -93931,7 +94064,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -94009,8 +94142,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 51bcec5ca7012d345bc8320c48c627b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealthUI
-  heartsParent: {fileID: 2055648155}
-  heartContainerPrefab: {fileID: 1000013667988280, guid: 677e3f20f0ab76a45bd59d5b73b0b446, type: 3}
+  healthBarPrefab: {fileID: 1536444944172653493, guid: 3e770b89e82ef3844a984267d8fbecd6, type: 3}
+  canvasParent: {fileID: 482171007}
+  heartsParent: {fileID: 0}
+  heartContainerPrefab: {fileID: 0}
   healthPerHeart: 5
   healthSlider: {fileID: 0}
   healthText: {fileID: 0}
@@ -94216,6 +94351,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ae14109d864ad904cb8f45a57e5fa1bd, type: 3}
+--- !u!114 &1769671198 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2110438378948093241, guid: ae14109d864ad904cb8f45a57e5fa1bd, type: 3}
+  m_PrefabInstance: {fileID: 1769671197}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2697451e693ef614a83280f084eb6de3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1777196778
 GameObject:
   m_ObjectHideFlags: 0
@@ -94323,7 +94469,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -94705,7 +94851,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -94873,7 +95019,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -95010,7 +95156,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -95093,6 +95239,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName:
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &1943161930
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -95394,7 +95543,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -95531,7 +95680,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -95614,6 +95763,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName:
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &1963912678
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -95815,7 +95967,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -95952,7 +96104,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -96053,7 +96205,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2055648155
 RectTransform:
   m_ObjectHideFlags: 0
@@ -96326,6 +96478,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5a2e0880af2691646bd0fd8bcca81990, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
+  BackgroundPanel: {fileID: 0}
+  ClearPanel: {fileID: 0}
 --- !u!1 &2117190743
 GameObject:
   m_ObjectHideFlags: 0
@@ -96433,7 +96587,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 6e72656b
+  m_ActiveFontFeatures: 6e72656bu
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -96516,6 +96670,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName:
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &2120968909
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -96610,6 +96767,29 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2120968906}
   m_CullTransparentMesh: 1
+--- !u!1001 &890000000000000101
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 219304654}
+    m_Modifications: []
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+--- !u!224 &890000000000000102 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+  m_PrefabInstance: {fileID: 890000000000000101}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &890000000000000103 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8561827093211628087, guid: 4fd9d952b18384f4086a25bc7fc6893a, type: 3}
+  m_PrefabInstance: {fileID: 1833691968}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

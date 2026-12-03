@@ -9,7 +9,8 @@ using System.Collections.Generic;
 public class SaveData
 {
     // Schema version for future migration. Bump only when field meaning changes.
-    public int SaveVersion = 3;
+    public const int CurrentSaveVersion = 3;
+    public int SaveVersion = CurrentSaveVersion;
 
     // D-05: location is stored as scene name + spawn point GameObject name,
     // NOT raw x/y floats. PlayerSpawner.targetSpawnPointName consumes SpawnPointName

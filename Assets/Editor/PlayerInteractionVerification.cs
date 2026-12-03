@@ -15,6 +15,8 @@ public static class PlayerInteractionVerification
         if (EditorApplication.isPlayingOrWillChangePlaymode)
             throw new InvalidOperationException("Run interaction verification in Edit mode.");
         Scene previous = SceneManager.GetActiveScene();
+        if (Application.isBatchMode && string.IsNullOrEmpty(previous.path))
+            previous = EditorSceneManager.OpenScene("Assets/Scenes/MainMenu.unity", OpenSceneMode.Single);
         var stackField = typeof(PuddleStackManager).GetField("<Instance>k__BackingField", BindingFlags.Static | BindingFlags.NonPublic);
         var previousStack = PuddleStackManager.Instance;
         Scene scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Additive);
@@ -23,35 +25,36 @@ public static class PlayerInteractionVerification
             stackField.SetValue(null, new GameObject("Verification puddle stack").AddComponent<PuddleStackManager>());
             var player = new GameObject("Verification player").AddComponent<PlayerInteraction>();
             player.transform.position = new Vector2(10000, 10000);
-            Require(!player.TryInteract(), "empty");
+            Require(!TryNextFrame(player), "empty");
             var far = Target(player, 1.5f);
             var near = Target(player, 0.5f);
             near.gameObject.AddComponent<BoxCollider2D>();
             Physics2D.SyncTransforms();
-            Require(player.TryInteract() && near.calls == 1 && far.calls == 0, "nearest and duplicate");
+            Require(TryNextFrame(player) && near.calls == 1 && far.calls == 0, "nearest and duplicate");
+            Require(!player.TryInteract() && near.calls == 1, "same-frame dispatch is unique");
             near.eligible = false;
-            Require(player.TryInteract() && far.calls == 1, "ineligible skipped");
+            Require(TryNextFrame(player) && far.calls == 1, "ineligible skipped");
             far.enabled = false;
-            Require(!player.TryInteract(), "disabled");
+            Require(!TryNextFrame(player), "disabled");
             far.enabled = true;
             far.transform.position = player.transform.position + Vector3.right * 3;
             Physics2D.SyncTransforms();
-            Require(!player.TryInteract(), "outside radius");
+            Require(!TryNextFrame(player), "outside radius");
             far.gameObject.SetActive(false);
-            Require(!player.TryInteract(), "inactive");
+            Require(!TryNextFrame(player), "inactive");
             far.gameObject.SetActive(true);
             near.eligible = true;
             far.transform.position = near.transform.position;
             Physics2D.SyncTransforms();
             int beforeNear = near.calls, beforeFar = far.calls;
-            player.TryInteract();
-            Require(near.calls - beforeNear == (near.GetInstanceID() < far.GetInstanceID() ? 1 : 0)
-                && far.calls - beforeFar == (far.GetInstanceID() < near.GetInstanceID() ? 1 : 0), "tie");
+            TryNextFrame(player);
+            Require(near.calls - beforeNear == (near.GetHashCode() < far.GetHashCode() ? 1 : 0)
+                && far.calls - beforeFar == (far.GetHashCode() < near.GetHashCode() ? 1 : 0), "tie");
             player.enabled = false;
-            Require(!player.TryInteract(), "disabled player");
+            Require(!TryNextFrame(player), "disabled player");
             player.enabled = true;
             beforeNear = near.calls; beforeFar = far.calls;
-            player.TryInteract();
+            TryNextFrame(player);
             Require(near.calls + far.calls == beforeNear + beforeFar + 1, "reenable single dispatch");
             player.RefreshTargetAndPrompt();
             Require(player.CurrentTarget != null, "prompt selects nearest");
@@ -77,6 +80,13 @@ public static class PlayerInteractionVerification
         }
     }
 
+    // Each legacy assertion represents a separate input frame. The integrated
+    // dispatcher additionally rejects repeated calls within one real frame.
+    private static bool TryNextFrame(PlayerInteraction player)
+    {
+        typeof(PlayerInteraction).GetField("_lastInteractionFrame", BindingFlags.NonPublic | BindingFlags.Instance).SetValue(player, -1);
+        return player.TryInteract();
+    }
     private static void VerifyPuddles(PlayerInteraction player)
     {
         // These objects belong only to the temporary scene; no save or scene transition actions run.
@@ -89,10 +99,10 @@ public static class PlayerInteractionVerification
         puddle.transform.position = player.transform.position + Vector3.right * 0.5f;
         puddle.gameObject.AddComponent<CircleCollider2D>().isTrigger = true;
         Physics2D.SyncTransforms();
-        Require(player.TryInteract() && !puddle.isDestructible && world.calls == 0, "puddle wins one action");
+        Require(TryNextFrame(player) && !puddle.isDestructible && world.calls == 0, "puddle wins one action");
         Require(water.bottles[0][0] == 1, "water recovery");
         Require(PuddleStackManager.Instance.IndestructibleCount == 1, "stack registration");
-        Require(player.TryInteract() && world.calls == 1, "absorbed puddle skipped");
+        Require(TryNextFrame(player) && world.calls == 1, "absorbed puddle skipped");
         puddle.OnReturnToPool();
         Require(puddle.isDestructible && !puddle.gameObject.activeSelf, "pool return reset");
         Require(PuddleStackManager.Instance.IndestructibleCount == 0, "pool unregister");
@@ -100,15 +110,15 @@ public static class PlayerInteractionVerification
         typeof(PlayerAbsorb).GetField("_inputType", BindingFlags.NonPublic | BindingFlags.Instance)
             .SetValue(absorb, PlayerAbsorb.InputType.BasicAttack);
         Physics2D.SyncTransforms();
-        Require(player.TryInteract() && world.calls == 2 && puddle.isDestructible, "other input does not compete");
+        Require(TryNextFrame(player) && world.calls == 2 && puddle.isDestructible, "other input does not compete");
+        typeof(PlayerInteraction).GetField("_lastInteractionFrame", BindingFlags.NonPublic | BindingFlags.Instance).SetValue(player, -1);
         typeof(PlayerAbsorb).GetMethod("TryAbsorb", BindingFlags.NonPublic | BindingFlags.Instance).Invoke(absorb, null);
         Require(!puddle.isDestructible, "other input absorption");
-        var locked = new GameObject("Locked puzzle").AddComponent<SlidingPuzzleTrigger>();
-        locked.isLocked = true;
-        locked.transform.position = player.transform.position;
-        locked.gameObject.AddComponent<BoxCollider2D>();
+        var closedPortal = new GameObject("Portal without a destination").AddComponent<SignpostPortal>();
+        closedPortal.transform.position = player.transform.position;
+        closedPortal.gameObject.AddComponent<BoxCollider2D>();
         Physics2D.SyncTransforms();
-        Require(player.TryInteract() && world.calls == 3, "locked real puzzle skipped");
+        Require(TryNextFrame(player) && world.calls == 3, "portal without a destination is skipped");
     }
 
     private static PlayerInteractionVerificationTarget Target(PlayerInteraction player, float distance)
