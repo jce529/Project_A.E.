@@ -63,7 +63,7 @@ Progress: [█████████░] 88% (83/94 plans, 23/29 phases; 2026-
 | 24 | 1스테이지 진행 연결 (1/1 plans) | 구현 완료·미검증 (s1.* 8개 플래그, 브랜치 claude/phase-24-stage1-496c85, 1→2-1 전환 연결은 씬 작업 필요) | - |
 | 25 | 2-1 진행 상태 머신 (1/1 plans) | 구현 완료·미검증 (s2.a.*, 브랜치 claude/phase-25-stage21-08f89a) | - |
 | 26 | 2-2 진행 상태 머신 (1/1 plans) | 구현 완료·미검증 (s2.b.*, 브랜치 claude/phase-26-stage22-7c1a5b) | - |
-| 27 | 2스테이지 기믹 구현 (6 plans) | 구현 완료·미검증 (석등·석판·망원경·물레방아·나무·레버·수문, 브랜치 claude/phase-27-gimmicks-6e4fe7) | - |
+| 27 | 2스테이지 기믹 구현 (6/6 plans) | Complete (석등·석판·망원경·물레방아·나무·레버·수문 구현, Phase 28 에서 병합·컴파일 통과. Play 검증은 Phase 28 통합 검증으로 이연) | 2026-12-17 |
 | 28 | 리소스 통합 및 1~2스테이지 통합 (1/1 plans) | 통합 브랜치 claude/phase-28-integration-e29556 (23~27 병합, 키 대조·FlagStateVisual·MapProgress 프리팹 3종·additive 씬 3종, 컴파일 통과). Play 검증과 기존 씬 연결·노민기 아트 대기 | - |
 | 29 | WaterMonster 3스테이지 보스 재구현 (5/6 plans) | In Progress (29-01~05 구현 완료, 29-06 자동 실측 P1~P22 PASS — V1~V6 시각 확인·Open Decision 9건 승인 대기, 웅덩이 시스템 재활성화 gap 후보 1건) | - |
 
