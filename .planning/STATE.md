@@ -207,6 +207,7 @@ Progress: [█████████░] 88% (83/94 plans, 23/29 phases; 2026-
 - **2026-09-21 병합**: `Item` 브랜치의 Phase 16(아이템 코어)/17(인벤토리)/18(아이템 세이브·로드)를 17/18/19로 재번호한 뒤 `주창은` 브랜치(Phase 14 슬롯 배선, Phase 15 완료 처리, Phase 16 구간 자동저장 COMPLETE, BUG-009 수정, Phase 999.1 오디오 중앙화 백로그)를 병합. 코드 파일은 겹치지 않아 충돌 없었고, `.planning/ROADMAP.md`/`STATE.md` 서술만 수동으로 합침. **주의**: 이 병합은 원격(`origin/주창은`) 쪽 히스토리에서 일어난 것이며, 로컬 `주창은`은 이 시점에 별도로 자체 Phase 17/18/19 구현을 진행 중이었다 — 두 히스토리는 2026-09-24 실제 git merge로 재통합됨(아래 참고).
 - Phase 20 added: Phase 999.1(중앙 집중형 오디오 시스템 및 AudioSource 풀링) 백로그를 정식 phase로 승격. `20-audio-centralization` 브랜치에서 진행. `## Backlog` 섹션은 이 승격으로 비어 다시 제거함. Requirements는 아직 TBD — discuss-phase/plan-phase 미착수 (0 plans).
 - Phase 21 added: 인벤토리 UI(슬롯 그리드 표시/토글), 키 바인딩(인벤토리 열기/닫기 등 입력 액션), 월드 드롭 아이템 상호작용 시 인벤토리로 자동 획득되는 UI 피드백. Depends on Phase 18(Inventory)/19(저장·로드). (gsd-tools가 999.1 백로그 정수부를 잘못 집어 1000으로 산출한 것을 21로 수동 정정 — 실제 마지막 완료 페이즈는 19.)
+- Phase 30 added (2026-12-17): 2스테이지 기믹 보완 — 기획서 2-1~2-8 대조 결과 `2 stage` 씬 미진입, 2-1→2-2 게이트 이벤트 미연결, 안개 제거 트리거 꺼짐, 2-1 석판 적 목록 비어 있음, 힌트·관측 패널 빈 오브젝트, 나무 몬스터 비전투, 보물상자 수문 없음. 목록은 phases/30-2-ui/30-GAPS.md
 
 ## Session Continuity
 

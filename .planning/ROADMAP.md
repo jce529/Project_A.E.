@@ -685,3 +685,21 @@ Plans:
 - [x] 29-04-PLAN.md — 웅덩이 패턴 3종 + WaterTeleportState 재구성(빈 대상 루프/HP 소모 제거) (wave 3)
 - [x] 29-05-PLAN.md — WaterMonsterCombatState: 누적 후보, 단일/겹침 규칙, 쿨다운 배율 1회 적용, 보스 보유 패턴 이력 (wave 4)
 - [ ] 29-06-PLAN.md — TestScene Unity CLI 실측 P1~P12, Check.md/SSOT 갱신, 시각 확인 + Open Decisions 승인 체크포인트 (wave 5)
+
+### Phase 30: 2스테이지 기믹 보완 - 씬 진입·게이트·안개·석판·UI·나무 몬스터·보물상자 수문 연결
+
+**Goal:** 기획서(주창은 2스테이지 기믹 2-1~2-8) 기준으로 Phase 27 기믹과 Phase 25/26 상태 머신을 실제 `2 stage` 씬에서 끝까지 플레이 가능하게 연결한다. 미구현·미연결 목록은 `30-GAPS.md`.
+**Requirements**: TBD
+**Depends on:** Phase 27, Phase 28 (코드 의존성 — 번호상 이전 phase 29 와는 무관)
+**Success Criteria** (what must be TRUE):
+  1. 게임 흐름 안에서 `2 stage` 씬에 진입할 수 있고(빌드 등록 + 진입 경로), 2-1 → 2-2 이동이 실제로 일어난다.
+  2. 2-1: 지정 구역 적을 모두 처치해야 석판 힌트가 열리고, 힌트 UI 에 정답 패턴이 보이며 닫고 다시 열 수 있다.
+  3. 2-1: 퍼즐 해결 후 안개 구역에 들어가면 안개가 영구 제거되고, 그 뒤에만 숨겨진 2-2 진입 경로를 쓸 수 있다.
+  4. 망원경이 정적 관측 이미지를 보여주고 닫으면 게임으로 돌아온다.
+  5. 나무 몬스터가 2초 체류 후 실제로 싸울 수 있는 적으로 변신한다.
+  6. 물레방아 가동 중 플레이어가 상승 장치를 타고 위 구역으로 이동할 수 있다.
+  7. 2-2: 9 → 1 복귀 경로가 맵에 존재하고, 보물상자 수문은 제거 후 영구 삭제된다(물길 제어 수문과 별개).
+**Plans:** 0 plans
+
+Plans:
+- [ ] TBD (run /gsd:plan-phase 30 to break down)
