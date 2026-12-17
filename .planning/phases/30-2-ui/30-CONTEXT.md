@@ -12,6 +12,7 @@ Phase 27 기믹 10종과 Phase 25/26 진행 상태 머신을 실제 `Assets/Scen
 - **D-00a:** Phase 30 실행(execute)은 stage2-layout 작업이 병합된 뒤에 한다. 모든 씬/프리팹 수정 plan 의 선행 조건으로 적는다.
 - **D-00b:** Phase 30 plan 에 오브젝트 좌표·크기 지정을 넣지 않는다. 새로 필요한 오브젝트(스폰 포인트, 숨은 경로 차단체, 루프백 복귀 지점, 잡몹, 보물상자 수문·상자, 06 환경 토글 대상)는 레이아웃 세션이 잡은 구역 앵커의 자식으로 로컬 원점에 두거나, 레이아웃 쪽에 이미 있는 오브젝트를 참조해 연결한다. 위치가 없으면 실행 중 총괄에 요청한다.
 - **D-00c (앵커 이름, 총괄 확정):** 모두 `2 stage` 씬 루트 `Anchors_Phase30` 아래. 2-1: `A21_SpawnFromStage1`, `A21_HiddenPath06`(안개 차단벽 자리), `A21_LoopbackReturn`, `A21_TabletEnemyArea05`(자식 `Spawn1`·`Spawn2`·`Spawn3`), `A21_TreeMonster`. 2-2: `A22_Portal09`, `A22_Arrival01`, `A22_Zone06EnvChange`, `A22_TreasureFloodgate`, `A22_TreasureChest`. 좌표 목록은 stage2-layout SUMMARY 에 기록된다.
+- **D-00d (D-00b 예외, 2026-12-17 사용자 승인):** 배치 결과(9ebddf2d 병합) 앵커는 빈 오브젝트라 콜라이더가 없다. Phase 30 이 앵커 자체에 고정 크기 BoxCollider2D 를 붙인다(offset 0, 앵커 위치·스케일 불변): `A21_HiddenPath06` 단단한 (2,4), `A22_TreasureFloodgate` 단단한 (1,2), `A22_TreasureChest`·`A22_Portal09` 트리거 (1,2). 에디터 버전은 30-02 체크포인트에서 사용자가 고른다(씬은 6000.6.11f1 로 저장, 커밋된 ProjectVersion 은 6000.3.10f1).
 
 </domain>
 
