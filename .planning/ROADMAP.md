@@ -283,7 +283,7 @@ Plans:
 - [x] 11-01-PLAN.md — Newtonsoft.Json manifest 직접 고정 + SaveData/PlayerStatsSaveData 스키마 신규 + PlayerStats.RestoreStats additive 메서드
 - [x] 11-02-PLAN.md — SaveLoadManager 싱글톤(부트스트랩/DontDestroyOnLoad) + 메모리 캐시 + save.json I/O + 코루틴 LoadSceneAsync 로드 흐름
 - [x] 11-03-PLAN.md — 저장 트리거 5곳 통합 (Checkpoint S키 + Group A 2종 HandleDeath + Group B 2종 Die 오버라이드)
-- [ ] 11-04-PLAN.md — 훅/정적 15종 및 비보스 핵심 Play 검증 통과(2026-09-10); UI 일부·보스 항목 보류
+- [x] 11-04-PLAN.md — 훅/정적 15종 + Play 검증 전 항목 통과 (보스 자동 저장·체력 UI 포함, 2026-12-17)
 
 ### Phase 12: 피격 시 카메라 흔들림 (Camera Shake on Hit)
 
@@ -421,7 +421,7 @@ Plans:
 Plans:
 - [x] 14-01-PLAN.md — SaveLoadManager 슬롯화 (SlotCount/CurrentSlot/GetSavePath/SelectSlot/HasSaveFile(int) + PeekSlotData/NewGameInSlot/LoadSlot + Phase14 ContextMenu 훅)
 - [x] 14-02-PLAN.md — 슬롯 UI 스크립트 신규 (OverwriteConfirmPanel D-04/D-05 + SlotSelectPanel 3카드/의도 분기)
-- [ ] 14-03-PLAN.md — MainMenu 배선/정적 13종/비보스 핵심 Play 검증 통과; UI 일부·보스 회귀 보류
+- [x] 14-03-PLAN.md — MainMenu 배선/정적 13종/Play 검증 전 항목 통과 (체력 UI·보스 회귀 포함, 2026-12-17)
 
 ### Phase 15: 로드 시점 및 로드 범위 정의 - 사망 시 자동 로드, 로드 실패 폴백, 격파 보스 미등장, 체력 불변식 보정
 
@@ -466,7 +466,7 @@ Plans:
 - [x] 15-01-PLAN.md — D-01/D-02/D-08/D-09를 `PlayerStats`/`Player.prefab`에 구현 (사망 시 자동 로드, 체력 불변식 보정, 기본 체력값)
 - [x] 15-02-PLAN.md — D-04/D-05를 `SaveLoadManager`에 구현 (로드 실패 5개 분기 → 메인메뉴 복귀, 세이브 파일 무손상 보존)
 - [x] 15-03-PLAN.md — D-06/D-07을 보스 스크립트 3종에 구현 (자가 제거 가드, `SaveLoadManager` 무수정)
-- [ ] 15-04-PLAN.md — 정적 회귀 검사(16 PASS/2 FAIL, 원인 플랜 특정됨) + Check.md Play 모드 체크리스트 34건 작성 — **Play 모드 실측 미완료, BUG-007 미해결로 미종결**
+- [x] 15-04-PLAN.md — 정적 회귀 + Play 검증 완료, UAT 6/6 통과, BUG-007 재검증 통과 (2026-12-17)
 
 ### Phase 16: 일정 간격 자동저장 - 플레이 중 주기적으로 현재 진행 상황을 자동 저장해 세이브 부재/장시간 미저장 구간을 없앤다
 
@@ -685,3 +685,21 @@ Plans:
 - [x] 29-04-PLAN.md — 웅덩이 패턴 3종 + WaterTeleportState 재구성(빈 대상 루프/HP 소모 제거) (wave 3)
 - [x] 29-05-PLAN.md — WaterMonsterCombatState: 누적 후보, 단일/겹침 규칙, 쿨다운 배율 1회 적용, 보스 보유 패턴 이력 (wave 4)
 - [ ] 29-06-PLAN.md — TestScene Unity CLI 실측 P1~P12, Check.md/SSOT 갱신, 시각 확인 + Open Decisions 승인 체크포인트 (wave 5)
+
+### Phase 30: 2스테이지 기믹 보완 - 씬 진입·게이트·안개·석판·UI·나무 몬스터·보물상자 수문 연결
+
+**Goal:** 기획서(주창은 2스테이지 기믹 2-1~2-8) 기준으로 Phase 27 기믹과 Phase 25/26 상태 머신을 실제 `2 stage` 씬에서 끝까지 플레이 가능하게 연결한다. 미구현·미연결 목록은 `30-GAPS.md`.
+**Requirements**: TBD
+**Depends on:** Phase 27, Phase 28 (코드 의존성 — 번호상 이전 phase 29 와는 무관)
+**Success Criteria** (what must be TRUE):
+  1. 게임 흐름 안에서 `2 stage` 씬에 진입할 수 있고(빌드 등록 + 진입 경로), 2-1 → 2-2 이동이 실제로 일어난다.
+  2. 2-1: 지정 구역 적을 모두 처치해야 석판 힌트가 열리고, 힌트 UI 에 정답 패턴이 보이며 닫고 다시 열 수 있다.
+  3. 2-1: 퍼즐 해결 후 안개 구역에 들어가면 안개가 영구 제거되고, 그 뒤에만 숨겨진 2-2 진입 경로를 쓸 수 있다.
+  4. 망원경이 정적 관측 이미지를 보여주고 닫으면 게임으로 돌아온다.
+  5. 나무 몬스터가 2초 체류 후 실제로 싸울 수 있는 적으로 변신한다.
+  6. 물레방아 가동 중 플레이어가 상승 장치를 타고 위 구역으로 이동할 수 있다.
+  7. 2-2: 9 → 1 복귀 경로가 맵에 존재하고, 보물상자 수문은 제거 후 영구 삭제된다(물길 제어 수문과 별개).
+**Plans:** 0 plans
+
+Plans:
+- [ ] TBD (run /gsd:plan-phase 30 to break down)

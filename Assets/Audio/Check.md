@@ -28,10 +28,10 @@ Before testing, turn off Console > Error Pause. The existing BUG-008 exception c
 4. [x] Pause menu > Sound: moving BGM slider changes the `BGM` mixer group level and audible BGM volume. (mixer level via `SetBGMVolume`; audible output and the panel UI itself are a manual check)
 5. [x] BGM slider at 0 is silent and mixer reads -80 dB, with no infinity or NaN.
 6. [x] Moving SFX slider changes the `SFX` mixer group level.
-7. [~] Cross water-ratio thresholds above 0.66, between 0.33 and 0.66, and below 0.33. BGM filtering and background colours change at each state. (low-pass cutoff 22000/5000/1000 Hz verified; background colours are a manual check)
+7. [x] Cross water-ratio thresholds above 0.66, between 0.33 and 0.66, and below 0.33. BGM filtering and background colours change at each state. (2026-12-17 Unity CLI: water 5/5 Alive 색 1.0 / 22000 Hz → 2/5 Neutral 0.5 / 5000 Hz → 1/5 Withered 0.387 / 1000 Hz → 재충전 시 Alive 복귀. 색이 '적절한지'는 사용자 판단 — .planning/VERIFY-2026-12-17.md)
 8. [x] BGM continues from its current position through an environment-state transition.
 9. [x] Transition to another scene. The same AudioManager survives and the BGM/SFX values remain set.
-10. [ ] Return to the pause menu after the transition. Sliders show the saved values and continue to work. (manual check — panel UI not exercised)
+10. [x] Return to the pause menu after the transition. Sliders show the saved values and continue to work. (2026-12-17: 실제 ESC·마우스 드래그로 BGM 1.00→0.45, AudioManager·믹서 -6.86 dB 동기, 1 stage→Tutorial Map 전환 후 슬라이더 0.45 유지. 단, 설정 저장 버튼이 어느 씬에도 연결돼 있지 않아 setting.json 에는 기록되지 않음)
 
 ## Play mode results (2026-10-01, Unity CLI, merged tree `6b89940`)
 

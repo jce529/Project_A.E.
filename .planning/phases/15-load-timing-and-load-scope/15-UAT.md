@@ -1,14 +1,14 @@
 ---
-status: partial
+status: complete
 phase: 15-load-timing-and-load-scope
 source: [15-01-SUMMARY.md, 15-02-SUMMARY.md, 15-03-SUMMARY.md, Check.md]
 started: 2026-09-11T12:06:00+09:00
-updated: 2026-09-11T13:10:00+09:00
+updated: 2026-12-17T13:30:00+09:00
 ---
 
 ## Current Test
 
-[testing paused — D-02 and BUG-007 outstanding]
+[complete — 2026-12-17 Unity CLI + 실제 키보드 입력으로 남은 2건 재검증]
 
 ## Tests
 
@@ -19,9 +19,8 @@ evidence: Player remained active immediately after Die(); the scene reloaded at 
 
 ### 2. Death without any save restarts the current scene
 expected: With all three save slots absent, death restarts Tutorial Map from its default start with health 100/100/200.
-result: blocked
-blocked_by: other
-reason: "All three user save files exist and Unity MCP rejected runtime file move/delete commands."
+result: pass
+evidence: "2026-12-17: 세이브 3개를 백업 후 임시 폴더로 이동, MainMenu 새시작→Tutorial Map, x=200 으로 이동 후 HP 0. 메인메뉴로 가지 않고 Tutorial Map 이 기본 시작점(269.62,-40.50)에서 100/100/200, timeScale 1 로 재시작. 세이브 파일은 생성되지 않았고 검증 후 원본과 바이트 일치로 복구."
 
 ### 3. Invalid scene load returns to MainMenu without altering the save
 expected: Loading a save whose SceneName is not registered returns to MainMenu and leaves the file unchanged.
@@ -40,7 +39,8 @@ evidence: Unity MCP observed 100/100/200, then 101/101/200, then 200/200/200.
 
 ### 6. Input remains available after transitioning to 1 stage
 expected: The persistent InputHandler retains a valid InputSystem_Actions asset and Player action map after Tutorial Map transitions to 1 stage.
-result: issue
+result: pass
+retest_2026-12-17: "실제 표지판 포탈(Interact)로 Tutorial Map→1 stage 전환. InputHandler/GameStateManager/AudioManager EntityId 동일·각 1개. 실제 키보드로 D 1.5초 x 137.50→144.27, A 0.8초 →140.66, Space 점프 OnJumpEvent 1회·최고 y -15.96→-12.90. ESC 로 일시정지 메뉴 열림."
 reported: "InputHandler loses its action asset after the scene transition and the player cannot move."
 severity: major
 evidence: Unity MCP confirmed both InputManager objects are children of Manager, DontDestroyOnLoad rejects the Tutorial handler, and 1 stage resolves its broken inputActions reference as null while the fallback Resources.Load path also returns null. Follow-up hierarchy inspection confirmed the same child-object persistence defect affects GameManager, GameStateManager, and AudioManager; this expanded scope is tracked in BUG-007.
@@ -55,16 +55,16 @@ retest: "Fix implemented. MainMenu → Tutorial Map → 1 stage retained the sam
 ## Summary
 
 total: 6
-passed: 4
-issues: 1
+passed: 6
+issues: 0
 pending: 0
 skipped: 0
-blocked: 1
+blocked: 0
 
 ## Gaps
 
 - truth: "Player input remains initialized across Tutorial Map to 1 stage transition."
-  status: failed
+  status: resolved (2026-12-17 재검증)
   reason: "The Tutorial InputManager is not a root object so DontDestroyOnLoad fails; the replacement 1 stage InputManager has no InputActionAsset and its Resources fallback cannot locate the asset."
   severity: major
   test: 6
