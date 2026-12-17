@@ -134,8 +134,11 @@ public static class WhiteboxTools
                 Tilemap map;
                 if (!maps.TryGetValue(name, out map)) continue;
                 map.CompressBounds();
+                RebuildComposite(map);
                 EditorUtility.SetDirty(map);
-                report.AppendLine(name + ": " + Count(map) + " tiles, cellBounds " + Bounds(map.cellBounds));
+                var composite = map.GetComponent<CompositeCollider2D>();
+                report.AppendLine(name + ": " + Count(map) + " tiles, cellBounds " + Bounds(map.cellBounds) +
+                                  (composite != null ? ", composite paths " + composite.pathCount : ""));
             }
             EditorSceneManager.MarkSceneDirty(scene);
             if (!EditorSceneManager.SaveScene(scene)) report.AppendLine("WARNING: scene save failed");
@@ -446,6 +449,23 @@ public static class WhiteboxTools
     private static string Bounds(BoundsInt b)
     {
         return "(" + b.xMin + "," + b.yMin + ")..(" + (b.xMax - 1) + "," + (b.yMax - 1) + ")";
+    }
+
+    // 6000.6: 타일을 다시 칠해도 CompositeCollider2D 경로가 갱신되지 않아 빈 경로(0개)가 씬에 저장된다.
+    // 합성 연산을 한 번 껐다 켜서 타일 콜라이더를 다시 등록하고 경로를 만든다.
+    private static void RebuildComposite(Tilemap map)
+    {
+        var tileCollider = map.GetComponent<TilemapCollider2D>();
+        var composite = map.GetComponent<CompositeCollider2D>();
+        if (tileCollider == null || composite == null) return;
+        var operation = tileCollider.compositeOperation;
+        if (operation == Collider2D.CompositeOperation.None) return;
+        tileCollider.compositeOperation = Collider2D.CompositeOperation.None;
+        tileCollider.ProcessTilemapChanges();
+        tileCollider.compositeOperation = operation;
+        tileCollider.ProcessTilemapChanges();
+        composite.GenerateGeometry();
+        EditorUtility.SetDirty(composite);
     }
 
     private static void SetTint(Dictionary<string, Tilemap> maps, string name, Color color)
