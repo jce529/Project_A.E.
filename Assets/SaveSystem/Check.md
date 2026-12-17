@@ -74,27 +74,27 @@ Group A 와 Group B 는 서로 다른 코드 경로이기 때문에, 한쪽만 �
 - [x] `1 stage` 씬에서 체크포인트에 들어가 S키를 누른다 → Console 에 `[SaveLoadManager] Saved to <경로>` 가 출력된다
 - [x] 출력된 경로(`Application.persistentDataPath`, Windows 기준 `%userprofile%/AppData/LocalLow/<회사명>/<제품명>/save.json`)를 탐색기로 열어 `save.json` 이 실제로 생성되었는지 확인한다
 - [x] `save.json` 내용에 `"SceneName": "1 stage"` 와 `"SpawnPointName": "<S키를 누른 체크포인트 GameObject 이름>"` 이 들어 있다
-- [ ] 체크포인트 저장 시 현재 체력이 `MaxHealth`까지 즉시 회복된다
-- [ ] `save.json`의 `PlayerStats`에는 MaxHealth/MaxTotalHealth만 있고 현재 Health는 없다
-- [ ] 로드 시 현재 체력이 저장된·보정된 MaxHealth까지 완전히 회복된다
+- [x] 체크포인트 저장 시 현재 체력이 `MaxHealth`까지 즉시 회복된다 — check3 실제 상호작용+슬롯 다이얼로그, 60→100 (2026-12-17 Unity CLI 실측)
+- [x] `save.json`의 `PlayerStats`에는 MaxHealth/MaxTotalHealth만 있고 현재 Health는 없다 (2026-12-17 Unity CLI 실측)
+- [x] 로드 시 현재 체력이 저장된·보정된 MaxHealth까지 완전히 회복된다 — 65 상태에서 이어하기→100/100/200 (2026-12-17 Unity CLI 실측)
 - [x] `save.json` 에 `"BossProgress": {}`, `"MapGimmickState": {}`, `"Items": []` 스텁이 존재한다 (D-03, D-03b)
 - [x] 체크포인트 저장 이후 그냥 돌아다니는 동안 Console 에 `Saved to` 로그가 추가로 찍히지 않는다 (플레이 중 파일 I/O 0회)
 
 ## 섹션 3) Play 모드 체크리스트 — 보스 격파 자동 저장 (D-01, 두 아키텍처)
-- [ ] **Group A / TutorialBoss** (`HP.OnDeath` → `HandleDeath()` 경로): 튜토리얼 보스 처치 → Console 에 `Saved to` 출력 → `save.json` 의 `BossProgress` 에 `"TutorialBoss": true` 추가
-- [ ] **Group A / WoodBoss** (`HP.OnDeath` → `HandleDeath()` 경로): 우드 보스 처치 → `BossProgress` 에 `"WoodBoss": true` 추가 (클리어 패널이 뜨기 전에 저장이 끝나야 함)
-- [ ] **Group B / WaterSpirit** (`BossStatsSystem.Die()` 오버라이드 경로 — 이벤트 없음): 물의 정령 처치 → `BossProgress` 에 `"WaterSpirit": true` 추가 — **이 항목이 Group B 의 조용한 실패를 잡는 핵심 체크다**
-- [ ] **Group B / WaterMonster** (`BossStatsSystem.Die()` 오버라이드 경로 — 이벤트 없음): 물괴물 처치 → `BossProgress` 에 `"WaterMonster": true` 추가
-- [ ] 보스 격파 저장 후에도 `SceneName` / `SpawnPointName` 이 **직전 체크포인트 값 그대로**다 (보스 위치로 바뀌지 않음 — 연구 Open Question 1 확정 사항)
-- [ ] 물의 정령 분신(IsDummy)이 사라질 때는 저장이 발생하지 않는다 (Console 에 추가 `Saved to` 없음)
+- [x] **Group A / TutorialBoss** (`HP.OnDeath` → `HandleDeath()` 경로): 튜토리얼 보스 처치 → Console 에 `Saved to` 출력 → `save.json` 의 `BossProgress` 에 `"TutorialBoss": true` 추가
+- [~] (N/A — WoodBoss 는 Phase 13 에서 삭제됨) **Group A / WoodBoss** (`HP.OnDeath` → `HandleDeath()` 경로): 우드 보스 처치 → `BossProgress` 에 `"WoodBoss": true` 추가 (클리어 패널이 뜨기 전에 저장이 끝나야 함)
+- [x] **Group B / WaterSpirit** (`BossStatsSystem.Die()` 오버라이드 경로 — 이벤트 없음): 물의 정령 처치 → `BossProgress` 에 `"WaterSpirit": true` 추가 — **이 항목이 Group B 의 조용한 실패를 잡는 핵심 체크다**
+- [x] **Group B / WaterMonster** (`BossStatsSystem.Die()` 오버라이드 경로 — 이벤트 없음): 물괴물 처치 → `BossProgress` 에 `"WaterMonster": true` 추가
+- [x] 보스 격파 저장 후에도 `SceneName` / `SpawnPointName` 이 **직전 체크포인트 값 그대로**다 (보스 위치로 바뀌지 않음 — 연구 Open Question 1 확정 사항)
+- [x] 물의 정령 분신(IsDummy)이 사라질 때는 저장이 발생하지 않는다 (Console 에 추가 `Saved to` 없음)
 
 ## 섹션 4) Play 모드 체크리스트 — 로드 (D-05, 비동기 씬 로드)
-- [ ] `MainMenu` 씬에서 Play 시작 → `SaveLoadManager` 컨텍스트 메뉴 `Phase11/2. Load Game` 실행
+- [x] `MainMenu` 씬에서 Play 시작 → `SaveLoadManager` 컨텍스트 메뉴 `Phase11/2. Load Game` 실행
 - [x] 씬이 저장된 `SceneName` 으로 전환되고, 전환 중 프레임이 멈추지 않는다 (`LoadSceneAsync`)
 - [x] 전환 완료 후 플레이어가 저장된 체크포인트 위치에 서 있다 (`PlayerSpawner` 경로 재사용)
 - [x] Console 에 `[SaveLoadManager] Restored stats: <health>/<maxHealth> (maxTotal ...), scene=..., spawnPoint=...` 가 출력되고 값이 `save.json` 과 일치한다 — `PlayerStats.Instance is null after scene load` 에러가 **없어야** 한다 (연구 Pitfall 5)
-- [ ] 체력 UI 가 복원된 체력을 반영한다 (`ClampHealth()` 가 `onHealthChangedCallback` 을 호출하므로)
-- [ ] 저장 파일이 없는 상태에서 `Phase11/2. Load Game` 실행 → `LoadGame aborted - no save file at ...` 경고만 뜨고 씬 전환이 일어나지 않는다
+- [x] 체력 UI 가 복원된 체력을 반영한다 — 하트 40개 중 20개 활성·전부 채움 (2026-12-17 Unity CLI 실측) (`ClampHealth()` 가 `onHealthChangedCallback` 을 호출하므로)
+- [x] 저장 파일이 없는 상태에서 `Phase11/2. Load Game` 실행 → `LoadGame aborted - no save file at ...` 경고만 뜨고 씬 전환이 일어나지 않는다
 
 ## 섹션 5) Play 모드 체크리스트 — 새 게임 (D-06)
 - [x] 저장 파일이 존재하는 상태에서 `NewGameInSlot`의 memory-only 경로 실행
@@ -237,7 +237,7 @@ ContextMenu 경고, 보스 저장 항목은 확인하지 않았으므로 미체�
 
 *회귀*
 - [x] 체크포인트 저장이 현재 슬롯 파일에 기록된다
-- [ ] 보스 격파 저장이 현재 슬롯 파일에 기록된다
+- [x] 보스 격파 저장이 현재 슬롯 파일에 기록된다 — 슬롯 1: TutorialBoss→save.json, 슬롯 2: WaterSpirit·WaterMonster→save_1.json (2026-12-17 Unity CLI 실측)
 - [x] 설정 저장은 슬롯과 무관하게 `setting.json`에 기록된다
 
 ### 결과 기록

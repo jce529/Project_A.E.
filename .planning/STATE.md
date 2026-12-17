@@ -48,11 +48,11 @@ Progress: [█████████░] 88% (83/94 plans, 23/29 phases; 2026-
 | 8 | WaterMonster 보스 CombatState 마이그레이션 (3/3 plans) | Plans complete (08-03 Play 검증: WaterMonster 8 PASS, D-05 텔레포트·WaterSpirit D-07 수동 확인 대기, ColorPrison 존 136개 잔존 조사 중) | - |
 | 9 | 일반/보스 스테이지 카메라 줌 변화 | Complete (Play 모드 실측 미검증, UAT 보류) | 2026-07-30 |
 | 10 | 카메라 데드존 3종 (Base/Dynamic Asymmetrical/Peeking) (4/4 plans) | Plans complete (수동 시각 확인·보스 항목 Play 검증 대기) | - |
-| 11 | Newtonsoft.Json 세이브/로드 매니저 (3/4 plans) | In Progress (비보스 I/O·로드·새게임 실측 통과, UI 일부·보스 항목 대기) | - |
+| 11 | Newtonsoft.Json 세이브/로드 매니저 (4/4 plans) | Complete (2026-12-17 보스 자동 저장·체력 UI·파일 없음 경고 실측 통과) | 2026-12-17 |
 | 12 | 피격 시 카메라 흔들림 (0/1 plans) | In Progress (Task 3 비보스 실측 통과, BUG-005 수정·재검증 완료, 사망 피격·보스 항목 대기) | - |
 | 13 | 코드베이스 정리 감사 (프로젝트 폴더 전수 스캔) | Complete (5/5 plans + 후속 정리 라운드 D-07/D-08 전량 실행 완료, D-09/D-10은 백로그) | 2026-08-20 |
-| 14 | 세이브 슬롯 확장 (슬롯 3개, 슬롯별 진행도) (2/3 plans) | In Progress (비보스 전부 통과 — 3슬롯 독립성 + Load 버튼 전 구간 실측, 체력 UI·보스 회귀만 대기) | - |
-| 15 | 로드 시점 및 로드 범위 정의 (3/4 plans) | In Progress (15-01/02/03 완료, 15-04 정적 회귀+Play 모드 검증 대기, BUG-007 미해결) | - |
+| 14 | 세이브 슬롯 확장 (슬롯 3개, 슬롯별 진행도) (3/3 plans) | Complete (2026-12-17 체력 UI·보스 회귀 실측 통과) | 2026-12-17 |
+| 15 | 로드 시점 및 로드 범위 정의 (4/4 plans) | Complete (UAT 6/6, BUG-007 실제 키 입력 재검증 통과, 2026-12-17) | 2026-12-17 |
 | 16 | 일정 간격 자동저장 (3/3 plans) | Complete (정적 회귀 22/22 대체 PASS, Play 모드 29/29 PASS, Assets·ProjectSettings 0줄 변경) | 2026-09-14 |
 | 17 | 아이템 코어: IItem + ItemData ScriptableObject (2/2 plans) | Complete (배치모드 임포트 0 error, Play 모드 실측 통과, 데이터 레이어 전용) | 2026-09-20 |
 | 18 | 인벤토리 시스템 (2/2 plans) | Complete (UAT 7/7 PASS — TryAddItem/WorldItem 픽업/UseEffect/풀 인벤토리 보호 전부 실측) | 2026-09-21 |

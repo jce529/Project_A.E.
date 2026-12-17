@@ -283,7 +283,7 @@ Plans:
 - [x] 11-01-PLAN.md — Newtonsoft.Json manifest 직접 고정 + SaveData/PlayerStatsSaveData 스키마 신규 + PlayerStats.RestoreStats additive 메서드
 - [x] 11-02-PLAN.md — SaveLoadManager 싱글톤(부트스트랩/DontDestroyOnLoad) + 메모리 캐시 + save.json I/O + 코루틴 LoadSceneAsync 로드 흐름
 - [x] 11-03-PLAN.md — 저장 트리거 5곳 통합 (Checkpoint S키 + Group A 2종 HandleDeath + Group B 2종 Die 오버라이드)
-- [ ] 11-04-PLAN.md — 훅/정적 15종 및 비보스 핵심 Play 검증 통과(2026-09-10); UI 일부·보스 항목 보류
+- [x] 11-04-PLAN.md — 훅/정적 15종 + Play 검증 전 항목 통과 (보스 자동 저장·체력 UI 포함, 2026-12-17)
 
 ### Phase 12: 피격 시 카메라 흔들림 (Camera Shake on Hit)
 
@@ -421,7 +421,7 @@ Plans:
 Plans:
 - [x] 14-01-PLAN.md — SaveLoadManager 슬롯화 (SlotCount/CurrentSlot/GetSavePath/SelectSlot/HasSaveFile(int) + PeekSlotData/NewGameInSlot/LoadSlot + Phase14 ContextMenu 훅)
 - [x] 14-02-PLAN.md — 슬롯 UI 스크립트 신규 (OverwriteConfirmPanel D-04/D-05 + SlotSelectPanel 3카드/의도 분기)
-- [ ] 14-03-PLAN.md — MainMenu 배선/정적 13종/비보스 핵심 Play 검증 통과; UI 일부·보스 회귀 보류
+- [x] 14-03-PLAN.md — MainMenu 배선/정적 13종/Play 검증 전 항목 통과 (체력 UI·보스 회귀 포함, 2026-12-17)
 
 ### Phase 15: 로드 시점 및 로드 범위 정의 - 사망 시 자동 로드, 로드 실패 폴백, 격파 보스 미등장, 체력 불변식 보정
 
@@ -466,7 +466,7 @@ Plans:
 - [x] 15-01-PLAN.md — D-01/D-02/D-08/D-09를 `PlayerStats`/`Player.prefab`에 구현 (사망 시 자동 로드, 체력 불변식 보정, 기본 체력값)
 - [x] 15-02-PLAN.md — D-04/D-05를 `SaveLoadManager`에 구현 (로드 실패 5개 분기 → 메인메뉴 복귀, 세이브 파일 무손상 보존)
 - [x] 15-03-PLAN.md — D-06/D-07을 보스 스크립트 3종에 구현 (자가 제거 가드, `SaveLoadManager` 무수정)
-- [ ] 15-04-PLAN.md — 정적 회귀 검사(16 PASS/2 FAIL, 원인 플랜 특정됨) + Check.md Play 모드 체크리스트 34건 작성 — **Play 모드 실측 미완료, BUG-007 미해결로 미종결**
+- [x] 15-04-PLAN.md — 정적 회귀 + Play 검증 완료, UAT 6/6 통과, BUG-007 재검증 통과 (2026-12-17)
 
 ### Phase 16: 일정 간격 자동저장 - 플레이 중 주기적으로 현재 진행 상황을 자동 저장해 세이브 부재/장시간 미저장 구간을 없앤다
 
