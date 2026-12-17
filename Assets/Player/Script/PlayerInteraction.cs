@@ -78,7 +78,7 @@ public class PlayerInteraction : MonoBehaviour
                 foreach (var component in components)
                 {
                     if (component == null || !(component is IPlayerInteractable candidate)) continue;
-                    int id = component.GetInstanceID();
+                    int id = component.GetEntityId().GetHashCode();
                     if (!visited.Add(id) || !component.isActiveAndEnabled) continue;
                     float distance = ((Vector2)component.transform.position - origin).sqrMagnitude;
                     if (distance > radius * radius || !candidate.CanInteract(this)) continue;
