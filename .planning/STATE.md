@@ -185,6 +185,7 @@ Progress: [█████████░] 88% (83/94 plans, 23/29 phases; 2026-
 | 260809-h9k | 경계 즉시 스냅 복귀 + 인접 구역 Exit/Enter 경쟁 상태 수정 + Y축 카메라 경계 추가 + Tutorial Map 구역 배치·실측 검증 | 2026-08-09 | 6afe518 | (문서 없음 - 채팅 세션에서 직접 진행) |
 | 260912-kih | 플레이어 최근접 상호작용 및 현재 키 UI (컴파일 통과, Play 미검증) | 2026-09-12 | 737216f | [260912-kih-centralize-interaction-detection-on-play](./quick/260912-kih-centralize-interaction-detection-on-play/) |
 | 260913-git | 세이브 포인트 및 ESC 저장 슬롯 선택 (컴파일 통과, Play 미검증) | 2026-09-13 | 53311c2 | [260913-git-save-point-esc-slot-selection](./quick/260913-git-save-point-esc-slot-selection/) |
+| 2026-12-17-stage2-layout | 2스테이지 배치를 도식화(`.planning/design/AquaEclipse_스테이지_도식화.md`) 기준으로 재칠, MapProgress 위치 이동, Phase 30 앵커 10개(`Anchors_Phase30`) 추가. 6000.6.11f1 로 저장, **미병합** (브랜치 `claude/stage2-layout-b57868`, 사용자 확인 완료) | 2026-12-17 | 712cf8cb | [2026-12-17-stage2-layout](./quick/2026-12-17-stage2-layout/) (브랜치에만 있음) |
 
 ### Roadmap Evolution
 
