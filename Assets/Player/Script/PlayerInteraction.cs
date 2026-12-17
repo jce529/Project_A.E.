@@ -8,7 +8,7 @@ public class PlayerInteraction : MonoBehaviour
     [SerializeField] private LayerMask interactionLayers = ~0;
     private readonly List<Collider2D> hits = new List<Collider2D>(32);
     private readonly List<MonoBehaviour> components = new List<MonoBehaviour>(8);
-    private readonly HashSet<int> visited = new HashSet<int>();
+    private readonly HashSet<EntityId> visited = new HashSet<EntityId>();
     private InputHandler subscribedInput;
     private PlayerInteractionPrompt prompt;
     public MonoBehaviour CurrentTarget { get; private set; }
@@ -69,7 +69,7 @@ public class PlayerInteraction : MonoBehaviour
         visited.Clear();
         MonoBehaviour nearest = null;
         float nearestDistance = float.PositiveInfinity;
-        int nearestId = int.MaxValue;
+        EntityId nearestId = EntityId.None;
         foreach (var hit in hits)
         {
             for (Transform current = hit.transform; current != null; current = current.parent)
@@ -78,7 +78,7 @@ public class PlayerInteraction : MonoBehaviour
                 foreach (var component in components)
                 {
                     if (component == null || !(component is IPlayerInteractable candidate)) continue;
-                    int id = component.GetInstanceID();
+                    EntityId id = component.GetEntityId();
                     if (!visited.Add(id) || !component.isActiveAndEnabled) continue;
                     float distance = ((Vector2)component.transform.position - origin).sqrMagnitude;
                     if (distance > radius * radius || !candidate.CanInteract(this)) continue;
