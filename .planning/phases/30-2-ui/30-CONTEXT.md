@@ -11,6 +11,7 @@ Phase 27 기믹 10종과 Phase 25/26 진행 상태 머신을 실제 `Assets/Scen
 **역할 분담(2026-12-17 총괄 지시):** 별도 세션 stage2-layout(브랜치 `claude/stage2-layout-*`)이 `2 stage.unity` 화이트박스 지형과 MapProgress 오브젝트의 위치·크기를 도식(`.planning/design/AquaEclipse_스테이지_도식화.md`)대로 다시 잡는다. Phase 30 은 스크립트·이벤트 연결·UI·적 연결만 맡는다.
 - **D-00a:** Phase 30 실행(execute)은 stage2-layout 작업이 병합된 뒤에 한다. 모든 씬/프리팹 수정 plan 의 선행 조건으로 적는다.
 - **D-00b:** Phase 30 plan 에 오브젝트 좌표·크기 지정을 넣지 않는다. 새로 필요한 오브젝트(스폰 포인트, 숨은 경로 차단체, 루프백 복귀 지점, 잡몹, 보물상자 수문·상자, 06 환경 토글 대상)는 레이아웃 세션이 잡은 구역 앵커의 자식으로 로컬 원점에 두거나, 레이아웃 쪽에 이미 있는 오브젝트를 참조해 연결한다. 위치가 없으면 실행 중 총괄에 요청한다.
+- **D-00c (앵커 이름, 총괄 확정):** 모두 `2 stage` 씬 루트 `Anchors_Phase30` 아래. 2-1: `A21_SpawnFromStage1`, `A21_HiddenPath06`(안개 차단벽 자리), `A21_LoopbackReturn`, `A21_TabletEnemyArea05`(자식 `Spawn1`·`Spawn2`·`Spawn3`), `A21_TreeMonster`. 2-2: `A22_Portal09`, `A22_Arrival01`, `A22_Zone06EnvChange`, `A22_TreasureFloodgate`, `A22_TreasureChest`. 좌표 목록은 stage2-layout SUMMARY 에 기록된다.
 
 </domain>
 
