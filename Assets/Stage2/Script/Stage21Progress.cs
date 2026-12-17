@@ -69,7 +69,7 @@ public static class Stage21Progress
     public static bool IsFogRemoved() { return Get(Stage21Keys.FogRemoved); }
     public static bool IsAreaVisited(int area) { return Get(Stage21Keys.AreaVisited(area)); }
     public static bool CanInvestigateTablet() { return Get(Stage21Keys.TabletUnlocked); }
-    public static bool CanEnterStage22() { return IsLanternSolved(); }
+    public static bool CanEnterStage22() { return IsLanternSolved() && IsFogRemoved(); } // Phase 30 D-03
 
     // Linear flow 1 -> 2 -> ... -> 6: area N is enterable once N-1 was visited (area 1 always).
     public static bool CanEnterArea(int area)

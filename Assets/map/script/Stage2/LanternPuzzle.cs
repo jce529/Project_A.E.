@@ -1,7 +1,7 @@
 using System;
 using UnityEngine;
 
-/// <summary>석등 3개의 ON/OFF 패턴이 정답과 일치하면 해결 플래그(s2.a.lantern.solved) 저장.</summary>
+/// <summary>석등 3개의 ON/OFF 패턴이 정답과 일치하면 해결 플래그(s2.a.lantern.solved) 저장. 해결 후에도 재조작 가능, 해결 상태·안개 제거는 유지(Phase 30 D-12).</summary>
 public class LanternPuzzle : MonoBehaviour
 {
     [SerializeField] private LanternSwitch[] lanterns = new LanternSwitch[3];
@@ -42,7 +42,6 @@ public class LanternPuzzle : MonoBehaviour
         {
             if (lanterns[i] == null) continue;
             lanterns[i].SetOnSilently(answer[i]);
-            lanterns[i].Locked = true;
         }
         if (!fire) return;
         Gimmick2Store.Set(Gimmick2Store.LanternSolved, true);
