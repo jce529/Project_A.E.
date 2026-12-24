@@ -1,0 +1,14 @@
+# MENU_main 2026-12-24 오후 5:32:05 scene=Assets/Scenes/MainMenu.unity
+5.186 RESULT MM1-no-save-skips-load PASS | :Start_B>:Option_B>:Exit_B>:Option_B>:Start_B>:Start_B
+5.629 RESULT MM2-new-game-empty PASS | scene=Tutorial Map slot=0
+5.849 RESULT MM3-load-one-save PASS | :Start_B>:LoadGame_B>slot:SlotCard1>slot:SlotCard1>slot:BackButton>slot:SlotCard1>:LoadGame_B
+5.929 RESULT MM4-back-button PASS | :LoadGame_B>slot:SlotCard1>slot:BackButton>:LoadGame_B
+6.665 RESULT MM5-load-game PASS | scene=Tutorial Map slot=1
+6.795 RESULT MM6-triple-enter-keeps-save PASS | :Start_B>slot:SlotCard0>slot+over:CancelButton>slot:SlotCard0
+6.795 RESULT MM6b-file-untouched PASS | slot0 same
+6.955 RESULT MM7-esc-one-level PASS | slot:SlotCard0>slot:SlotCard1>slot:SlotCard2>slot+over:CancelButton>slot:SlotCard2>:Start_B>:Start_B
+7.080 RESULT MM8-overwrite-focus PASS | :Start_B>slot:SlotCard0>slot:SlotCard1>slot:SlotCard2>slot+over:CancelButton>slot+over:ConfirmButton
+7.264 RESULT MM9-overwrite-confirm PASS | scene=Tutorial Map slot=2
+7.264 RESULT MM10-errors PASS | 0 
+7.406 RESULT MM11-all-corrupt PASS | :Start_B>:LoadGame_B>slot:BackButton>slot:BackButton>:LoadGame_B
+7.406 DONE
