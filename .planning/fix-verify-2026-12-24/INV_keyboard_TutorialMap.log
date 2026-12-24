@@ -1,0 +1,13 @@
+# INV_keyboard_TutorialMap 2026-12-24 오후 6:21:19 scene=Assets/Scenes/Tutorial Map.unity
+6.001 RESULT I1-open PASS | cur=0 frame=True detail=체력 물약 x3
+6.001 RESULT I2-visit-20 PASS | 0,1,2,3,4,9,8,7,6,5,10,11,12,13,14,19,18,17,16,15
+6.001 RESULT I2b-empty-detail PASS | sel=-1 detail=[]
+6.001 RESULT I2c-same-column PASS | 11,6,1,6
+6.001 RESULT I3-key-not-used PASS | count=2 detail=고대의 열쇠 x2
+6.001 RESULT I4-potion PASS | count 3>2>1 hp 40>60>80 detail=체력 물약 x1
+6.001 RESULT I5-last-one-empties PASS | count=0 cur=0 sel=-1
+6.001 RESULT I6-mouse-rules PASS | rclick other: count=3 sel=0/0; rclick again: 2; lclick: 2; lclick empty: sel=0/0; lclick key: sel=1/1 count=2
+7.075 RESULT I7-close-no-attack PASS | closed=True attacks inside=0 at close=0 after=0 J outside=1 items same=True
+8.110 RESULT I8-reopen-esc PASS | reopen at=1 pauseOpen=False sel=null
+8.110 RESULT I9-errors PASS | 0 
+8.110 DONE

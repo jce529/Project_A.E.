@@ -246,3 +246,158 @@ MM8-overwrite-focus PASS | :Start_B>slot:SlotCard0>slot:SlotCard1>slot:SlotCard2
 MM9-overwrite-confirm PASS | scene=Tutorial Map slot=2
 MM10-errors PASS | 0 
 MM11-all-corrupt PASS | :Start_B>:LoadGame_B>slot:BackButton>slot:BackButton>:LoadGame_B
+I1-open PASS | cur=0 frame=True detail=체력 물약 x3
+I2-visit-20 PASS | 0,1,2,3,4,9,8,7,6,5,10,11,12,13,14,19,18,17,16,15
+I2b-empty-detail PASS | sel=-1 detail=[]
+I2c-same-column PASS | 11,6,1,6
+I3-key-not-used PASS | count=2 detail=고대의 열쇠 x2
+I4-potion PASS | count 3>2>1 hp 40>60>80 detail=체력 물약 x1
+I5-last-one-empties PASS | count=0 cur=0 sel=-1
+I6-mouse-rules FAIL | rclick other: count=3 sel=1/1; rclick again: 3; lclick: 2; lclick empty: sel=0/0; lclick key: sel=0/0 count=2
+I7-close-no-attack FAIL | closed=True attacks inside=0 at close=0 after=0 J outside=0 items same=True
+I8-reopen-esc FAIL | reopen at=0 pauseOpen=False sel=null
+I9-errors PASS | 0 
+I1-open PASS | cur=0 frame=True detail=체력 물약 x3
+I2-visit-20 PASS | 0,1,2,3,4,9,8,7,6,5,10,11,12,13,14,19,18,17,16,15
+I2b-empty-detail PASS | sel=-1 detail=[]
+I2c-same-column PASS | 11,6,1,6
+I3-key-not-used PASS | count=2 detail=고대의 열쇠 x2
+I4-potion PASS | count 3>2>1 hp 40>60>80 detail=체력 물약 x1
+I5-last-one-empties PASS | count=0 cur=0 sel=-1
+I6-mouse-rules PASS | rclick other: count=3 sel=0/0; rclick again: 2; lclick: 2; lclick empty: sel=0/0; lclick key: sel=1/1 count=2
+I7-close-no-attack PASS | closed=True attacks inside=0 at close=0 after=0 J outside=1 items same=True
+I8-reopen-esc PASS | reopen at=1 pauseOpen=False sel=null
+I9-errors PASS | 0 
+I1-open FAIL | cur=-1 frame=False detail=
+I2-visit-20 FAIL | -1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-98
+I2b-empty-detail FAIL | sel=-1 detail=[]
+I2c-same-column FAIL | -1,-1,-1,-1
+I3-key-not-used FAIL | count=2 detail=
+I4-potion FAIL | count 3>3>3 hp 40>40>40 detail=
+I5-last-one-empties FAIL | count=3 cur=-1 sel=-1
+I6-mouse-rules FAIL | rclick other: count=6 sel=-1/-1; rclick again: 6; lclick: 6; lclick empty: sel=-1/-1; lclick key: sel=-1/-1 count=2
+I7-close-no-attack FAIL | closed=True attacks inside=0 at close=0 after=0 J outside=0 items same=True
+I8-reopen-esc FAIL | reopen at=-1 pauseOpen=False sel=null
+I9-errors PASS | 0 
+I1-open FAIL | cur=-1 frame=False detail=
+I2-visit-20 FAIL | -1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-98
+I2b-empty-detail FAIL | sel=-1 detail=[]
+I2c-same-column FAIL | -1,-1,-1,-1
+I3-key-not-used FAIL | count=2 detail=
+I4-potion FAIL | count 3>3>3 hp 40>40>40 detail=
+I5-last-one-empties FAIL | count=3 cur=-1 sel=-1
+I6-mouse-rules FAIL | rclick other: count=6 sel=-1/-1; rclick again: 6; lclick: 6; lclick empty: sel=-1/-1; lclick key: sel=-1/-1 count=2
+I7-close-no-attack FAIL | closed=True attacks inside=0 at close=0 after=0 J outside=0 items same=True
+I8-reopen-esc FAIL | reopen at=-1 pauseOpen=False sel=null
+I9-errors PASS | 0 
+M1-open FAIL | selected=null frame=False ts=1
+M1-open FAIL | selected=null frame=False ts=1
+MM1-no-save-skips-load FAIL | :Start_B>:Start_B>:Start_B>:Start_B>:Start_B>:Start_B  EXPECTED :Start_B>:Option_B>:Exit_B>:Option_B>:Start_B>:Start_B
+MM2-new-game-empty FAIL | scene=MainMenu slot=0
+MM3-load-one-save FAIL | :Start_B>:Start_B>:Start_B>:Start_B>:Start_B>:Start_B>:Start_B  EXPECTED :Start_B>:LoadGame_B>slot:SlotCard1>slot:SlotCard1>slot:BackButton>slot:SlotCard1>:LoadGame_B
+MM4-back-button FAIL | :Start_B>:Start_B>:Start_B>:Start_B  EXPECTED :LoadGame_B>slot:SlotCard1>slot:BackButton>:LoadGame_B
+MM5-load-game FAIL | scene=MainMenu slot=0
+MM6-triple-enter-keeps-save FAIL | :Start_B>:Start_B>:Start_B>:Start_B  EXPECTED :Start_B>slot:SlotCard0>slot+over:CancelButton>slot:SlotCard0
+MM6b-file-untouched PASS | slot0 same
+MM7-esc-one-level FAIL | :Start_B>:Start_B>:Start_B>:Start_B>:Start_B>:Start_B>:Start_B  EXPECTED slot:SlotCard0>slot:SlotCard1>slot:SlotCard2>slot+over:CancelButton>slot:SlotCard2>:Start_B>:Start_B
+MM8-overwrite-focus FAIL | :Start_B>:Start_B>:Start_B>:Start_B>:Start_B>:Start_B  EXPECTED :Start_B>slot:SlotCard0>slot:SlotCard1>slot:SlotCard2>slot+over:CancelButton>slot+over:ConfirmButton
+I1-open PASS | cur=0 frame=True detail=체력 물약 x3
+I2-visit-20 PASS | 0,1,2,3,4,9,8,7,6,5,10,11,12,13,14,19,18,17,16,15
+I2b-empty-detail PASS | sel=-1 detail=[]
+I2c-same-column PASS | 11,6,1,6
+I3-key-not-used PASS | count=2 detail=고대의 열쇠 x2
+I4-potion PASS | count 3>2>1 hp 40>60>80 detail=체력 물약 x1
+I5-last-one-empties PASS | count=0 cur=0 sel=-1
+I6-mouse-rules PASS | rclick other: count=3 sel=0/0; rclick again: 2; lclick: 2; lclick empty: sel=0/0; lclick key: sel=1/1 count=2
+I7-close-no-attack PASS | closed=True attacks inside=0 at close=0 after=0 J outside=1 items same=True
+I8-reopen-esc PASS | reopen at=1 pauseOpen=False sel=null
+I9-errors PASS | 0 
+I1-open PASS | cur=0 frame=True detail=체력 물약 x3
+I2-visit-20 PASS | 0,1,2,3,4,9,8,7,6,5,10,11,12,13,14,19,18,17,16,15
+I2b-empty-detail PASS | sel=-1 detail=[]
+I2c-same-column PASS | 11,6,1,6
+I3-key-not-used PASS | count=2 detail=고대의 열쇠 x2
+I4-potion PASS | count 3>2>1 hp 40>60>80 detail=체력 물약 x1
+I5-last-one-empties PASS | count=0 cur=0 sel=-1
+I6-mouse-rules PASS | rclick other: count=3 sel=0/0; rclick again: 2; lclick: 2; lclick empty: sel=0/0; lclick key: sel=1/1 count=2
+I7-close-no-attack PASS | closed=True attacks inside=0 at close=0 after=0 J outside=1 items same=True
+I8-reopen-esc PASS | reopen at=1 pauseOpen=False sel=null
+I9-errors PASS | 0 
+M1-open PASS | selected=TabGame frame=True ts=0
+M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+M3-lost-selection PASS | restored=TabGraphics
+M4-toggle PASS | True->False->True
+M5-slider PASS | 1->0.9
+M6-resume PASS | open=False ts=1 attacks=0 sel=null
+M7-reopen PASS | reopen=True afterClose=null
+M8-errors PASS | 0 
+M1-open PASS | selected=TabGame frame=True ts=0
+M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+M3-lost-selection PASS | restored=TabGraphics
+M4-toggle PASS | True->False->True
+M5-slider PASS | 1->0.9
+M6-resume PASS | open=False ts=1 attacks=0 sel=null
+M7-reopen PASS | reopen=True afterClose=null
+M8-errors PASS | 0 
+MM1-no-save-skips-load PASS | :Start_B>:Option_B>:Exit_B>:Option_B>:Start_B>:Start_B
+MM2-new-game-empty PASS | scene=Tutorial Map slot=0
+MM3-load-one-save PASS | :Start_B>:LoadGame_B>slot:SlotCard1>slot:SlotCard1>slot:BackButton>slot:SlotCard1>:LoadGame_B
+MM4-back-button PASS | :LoadGame_B>slot:SlotCard1>slot:BackButton>:LoadGame_B
+MM5-load-game PASS | scene=Tutorial Map slot=1
+MM6-triple-enter-keeps-save PASS | :Start_B>slot:SlotCard0>slot+over:CancelButton>slot:SlotCard0
+MM6b-file-untouched PASS | slot0 same
+MM7-esc-one-level PASS | slot:SlotCard0>slot:SlotCard1>slot:SlotCard2>slot+over:CancelButton>slot:SlotCard2>:Start_B>:Start_B
+MM8-overwrite-focus PASS | :Start_B>slot:SlotCard0>slot:SlotCard1>slot:SlotCard2>slot+over:CancelButton>slot+over:ConfirmButton
+MM9-overwrite-confirm PASS | scene=Tutorial Map slot=2
+MM10-errors PASS | 0 
+MM11-all-corrupt PASS | :Start_B>:LoadGame_B>slot:BackButton>slot:BackButton>:LoadGame_B
+I1-open PASS | cur=0 frame=True detail=체력 물약 x3
+I2-visit-20 PASS | 0,1,2,3,4,9,8,7,6,5,10,11,12,13,14,19,18,17,16,15
+I2b-empty-detail PASS | sel=-1 detail=[]
+I2c-same-column PASS | 11,6,1,6
+I3-key-not-used PASS | count=2 detail=고대의 열쇠 x2
+I4-potion PASS | count 3>2>1 hp 40>60>80 detail=체력 물약 x1
+I5-last-one-empties PASS | count=0 cur=0 sel=-1
+I6-mouse-rules PASS | rclick other: count=3 sel=0/0; rclick again: 2; lclick: 2; lclick empty: sel=0/0; lclick key: sel=1/1 count=2
+I7-close-no-attack PASS | closed=True attacks inside=0 at close=0 after=0 J outside=1 items same=True
+I8-reopen-esc PASS | reopen at=1 pauseOpen=False sel=null
+I9-errors PASS | 0 
+I1-open PASS | cur=0 frame=True detail=체력 물약 x3
+I2-visit-20 PASS | 0,1,2,3,4,9,8,7,6,5,10,11,12,13,14,19,18,17,16,15
+I2b-empty-detail PASS | sel=-1 detail=[]
+I2c-same-column PASS | 11,6,1,6
+I3-key-not-used PASS | count=2 detail=고대의 열쇠 x2
+I4-potion PASS | count 3>2>1 hp 40>60>80 detail=체력 물약 x1
+I5-last-one-empties PASS | count=0 cur=0 sel=-1
+I6-mouse-rules PASS | rclick other: count=3 sel=0/0; rclick again: 2; lclick: 2; lclick empty: sel=0/0; lclick key: sel=1/1 count=2
+I7-close-no-attack PASS | closed=True attacks inside=0 at close=0 after=0 J outside=1 items same=True
+I8-reopen-esc PASS | reopen at=1 pauseOpen=False sel=null
+I9-errors PASS | 0 
+I1-open FAIL | cur=1 frame=True detail=고대의 열쇠 x2
+I2-visit-20 FAIL | 1,2,3,4,4,9,8,7,6,5,10,11,12,13,14,19,18,17,16,15
+I2b-empty-detail PASS | sel=-1 detail=[]
+I2c-same-column PASS | 11,6,1,6
+I3-key-not-used PASS | count=2 detail=고대의 열쇠 x2
+I4-potion PASS | count 3>2>1 hp 40>60>80 detail=체력 물약 x1
+I5-last-one-empties PASS | count=0 cur=0 sel=-1
+I6-mouse-rules PASS | rclick other: count=3 sel=0/0; rclick again: 2; lclick: 2; lclick empty: sel=0/0; lclick key: sel=1/1 count=2
+I7-close-no-attack PASS | closed=True attacks inside=0 at close=0 after=0 J outside=1 items same=True
+I8-reopen-esc PASS | reopen at=1 pauseOpen=False sel=null
+I9-errors PASS | 0 
+I1-open PASS | cur=0 frame=True detail=체력 물약 x3
+I2-visit-20 PASS | 0,1,2,3,4,9,8,7,6,5,10,11,12,13,14,19,18,17,16,15
+I2b-empty-detail PASS | sel=-1 detail=[]
+I2c-same-column PASS | 11,6,1,6
+I3-key-not-used PASS | count=2 detail=고대의 열쇠 x2
+I4-potion PASS | count 3>2>1 hp 40>60>80 detail=체력 물약 x1
+I5-last-one-empties PASS | count=0 cur=0 sel=-1
+I6-mouse-rules PASS | rclick other: count=3 sel=0/0; rclick again: 2; lclick: 2; lclick empty: sel=0/0; lclick key: sel=1/1 count=2
+I7-close-no-attack PASS | closed=True attacks inside=0 at close=0 after=0 J outside=1 items same=True
+I8-reopen-esc PASS | reopen at=1 pauseOpen=False sel=null
+I9-errors PASS | 0 
