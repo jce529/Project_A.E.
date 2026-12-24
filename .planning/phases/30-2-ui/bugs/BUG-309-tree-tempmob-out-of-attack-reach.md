@@ -35,6 +35,39 @@ TempMob 을 지면 높이로 내린다(예: localPosition y 를 지면+0.5 가 �
 ## 관련 문서
 - `.planning/phases/30-2-ui/30-CONTEXT.md`, `30-02-PLAN.md`/`30-02-SUMMARY.md` (TempMob 배치), `30-05-PLAN.md`, `30-05-SUMMARY.md`
 
+## 수정 준비 (/gsd:debug, 2026-12-24, 에디터 없이)
+사용자 승인: "아트 적용 끝나면 BUG-309 고쳐줘" (총괄 경유). 2스테이지 아트 세션이 에디터를 반납하고 총괄이 차례를 알린 뒤 시작한다.
+
+### 가설
+- H1 (주원인): TempMob 이 지면보다 높이 떠서 공격 판정에 안 닿는다. 측정치로 뒷받침됨(0.39 모자람).
+- H2 (점프 공격 실패): 미확인. 후보는 (a) 점프가 실제로 안 됐거나(Jump 는 jumpCount<1 일 때만, ResetJumpCount 는 착지 때), (b) attackBox 가 생성 순간 위치에 고정되는데 점프 0.25초 뒤 높이가 모자라거나 이미 내려왔거나, (c) 두 번째 점프부터 jumpCount 가 리셋되지 않았을 수 있다. 수정 후 진단으로 확인만 하고 따로 고치지 않는다.
+
+### 원인 위치 (코드)
+- `Assets/Editor/Stage2/Phase30Wiring21.cs` 의 `EnsureMobInstance(parent, prefab, active)` 가 매번 `instance.transform.localPosition = Vector3.zero` 로 덮는다. 나무 몹은 `A21_TreeMonster` 앵커(423.04, -13.36 — stage2-layout 이 TreeMonster 트리거 중심과 같게 잡은 자리) 바로 아래에 놓인다.
+- 그래서 씬에서 몹만 내려도 Wiring21 을 다시 돌리면 되돌아간다.
+
+### 높이 계산
+- 석판 몹(맞음): 앵커 y 3.56, 지면 2.56 → 몹 중심 = 지면 + 1.0 (collider 1×1 → 아래 끝 지면+0.5).
+- 나무: 지면 -15.57 (30-05 에서 플레이어 collider 아래 끝, x≈422). 같은 기준이면 몹 중심 y = -14.57 → 앵커 기준 localPosition y = -1.21.
+- 확인: 몹 collider -15.07..-14.07 이 공격 판정 -15.45..-14.25 와 겹치고, 나무 트리거(-15.36..-11.36) 안에 남는다.
+- 에디터에서 x 423.04 지면을 Physics2D 레이캐스트(트리거 제외)로 다시 재고, -15.57 이 아니면 그 값 + 1.0 을 쓴다.
+
+### 수정안 (최소)
+1. Wiring21: `EnsureMobInstance` 에 `Vector3 localPosition` 인자를 더한다. 석판 몹 호출은 `Vector3.zero` 그대로, 나무 몹 호출만 `new Vector3(0f, -1.21f, 0f)` (측정값으로 확정, 이유 주석 1줄).
+   - 앵커를 옮기지 않는 이유: 앵커는 stage2-layout 이 정한 TreeMonster 자리이고, 아트 브랜치도 같은 씬을 고치므로 레이아웃 값은 건드리지 않는다.
+2. 에디터에서 Wiring21 을 실행해 씬을 저장한다.
+3. 씬 diff 확인: 나무 TempMob 프리팹 인스턴스의 `m_LocalPosition.y` override 한 곳만 바뀌어야 한다. 다른 줄이 섞이면 되돌리고 원인을 본다.
+4. Wiring21 두 번째 실행 → 씬 변경 없음(재실행 안전) 확인.
+5. 에디터 recompile 후 console error CS 0 확인.
+
+### 재확인 절차 (30-05 SC5 / SC5-attack 과 같게)
+1. 세이브 폴더 백업(이전과 같은 방식, 새 폴더).
+2. 2 stage Play, runInBackground=true, 2-1 키 13개 false → LoadScene("2 stage").
+3. SC5: 나무 트리거 중심에 2.5초 → Transformed=True, TempMob active.
+4. SC5-attack: `evidence/30-05-eval-sc5attack.cs` 와 같은 driver 로 OnBasicAttackEvent → health 30>20>10>destroyed 기대, PlayerAttackDamager 충돌 로그 확인.
+5. 진단(H2): SC5-attack 전에 점프 1회 후 0.1초 간격으로 플레이어 y·jumpCount·IsGrounded 를 찍어 점프가 실제로 되는지 기록.
+6. Play 종료, 세이브 복원, evidence 에 "SC5-attack PASS" 추가, 이 문서 상태 `수정됨 — 재검증 필요` → 통과 확인 후 `해결됨`, README 행·30-05 SUMMARY 갱신, 커밋.
+
 ## 해결
 - 해결일:
 - 수정 커밋:
