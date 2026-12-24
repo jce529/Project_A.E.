@@ -11,7 +11,7 @@ using System.Collections.Generic;
 //   0 = 컴포짓 헤더 (리바인딩 불가)
 //   1 = up (W), 2 = down (S), 3 = left (A), 4 = right (D)
 // 단일 버튼 액션은 bindingIndex = 0
-// BasicAttack은 0 = 마우스 좌클릭, 1 = 키보드 F
+// BasicAttack은 0 = 마우스 좌클릭, 1 = 키보드 J
 public class ControlsSettingsPanel : MonoBehaviour
 {
     [System.Serializable]
@@ -57,7 +57,7 @@ public class ControlsSettingsPanel : MonoBehaviour
     private void StartRebind(RebindEntry entry)
     {
         var action = GetAction(entry.actionName);
-        if (action == null) return;
+        if (action == null || entry.bindingIndex >= action.bindings.Count) return;
 
         action.Disable();
         listeningOverlay?.SetActive(true);
@@ -114,7 +114,7 @@ public class ControlsSettingsPanel : MonoBehaviour
     {
         if (entry.keyLabel == null) return;
         var action = GetAction(entry.actionName);
-        entry.keyLabel.text = action != null
+        entry.keyLabel.text = action != null && entry.bindingIndex < action.bindings.Count
             ? action.GetBindingDisplayString(entry.bindingIndex)
             : "?";
     }

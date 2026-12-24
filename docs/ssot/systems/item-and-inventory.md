@@ -32,7 +32,7 @@
 - 표시 메타데이터는 `icon`/`displayName`뿐이다(설명 필드 없음). `AncientKey`는 아이콘이 비어 있어 `displayName` 텍스트로 표시한다. `HealthPotion` 아이콘은 `Assets/Sprite/Water.png`의 서브 스프라이트(임시 placeholder)다.
 - 내부 자료구조는 `List<InventorySlot>`이며 `Dictionary<itemId, count>` 방식이 아니다 — 슬롯 위치가 의미를 가지므로(향후 드래그앤드롭 대비) 구조 변경 시 이 계약을 깨지 않아야 한다.
 - `Inventory`와 `ItemData`는 Phase 19(세이브 연동) 작업 동안 0줄 변경 — 세이브/로드는 순전히 `SaveLoadManager` 쪽에서 `TryAddItem`/`Id`를 재사용해 구현됐다. Phase 21 에서도 `Inventory`는 `OnChanged`와 `AddComponent` 1줄만 추가했고 반환 계약과 원자성은 그대로다. `ItemData`는 필드/접근자 추가만 했고 `Id`와 `UseEffect`는 바뀌지 않았다.
-- 컨트롤 탭의 Inventory 리바인딩 행은 `ControlsSettingsPanel.entries`에서 `BasicAttack` 엔트리(`bindingIndex 1`이 범위 밖인 기존 결함, BUG-011) 앞에 둔다. 뒤에 두면 라벨이 갱신되지 않는다.
+- 컨트롤 탭의 Inventory 리바인딩 행은 `ControlsSettingsPanel.entries`에서 `BasicAttack` 엔트리(`bindingIndex 1`) 앞에 둔다. BUG-011은 `BasicAttack`에 키보드 `J`를 추가해 해결했으므로 순서는 더 이상 라벨 갱신에 영향을 주지 않는다.
 
 ## 근거
 

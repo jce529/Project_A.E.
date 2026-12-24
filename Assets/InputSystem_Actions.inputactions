@@ -228,6 +228,17 @@
                 },
                 {
                     "name": "",
+                    "id": "5d0c7a1e-3b64-4f0a-9c1b-7e2f8a6d4b13",
+                    "path": "<Keyboard>/j",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "BasicAttack",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
                     "id": "a7b8c9d0-e1f2-4456-0123-333333333333",
                     "path": "<Keyboard>/f",
                     "interactions": "",

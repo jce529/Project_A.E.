@@ -1,7 +1,7 @@
 # BUG-011: ControlsSettingsPanel 의 BasicAttack 엔트리(bindingIndex 1) 범위 초과로 라벨 갱신이 중단됨
 
 - 심각도: 중간 (기존 결함, 컨트롤 탭 라벨 표시와 Reset 동작에 영향)
-- 상태: 확인됨 — 미해결 (Inventory 엔트리에 한해 우회 적용, 근본 수정은 범위 밖)
+- 상태: 해결됨 (2026-12-24) — `BasicAttack`에 키보드 `J` 바인딩을 추가해 인덱스 1이 실제로 존재하고, 없는 인덱스는 `ControlsSettingsPanel`이 건너뛴다. 두 씬에서 Reset 예외 0건, 모든 라벨 표시 확인 (`.planning/FIX-VERIFY-2026-12-24.md`)
 - 발견일: 2026-11-05
 - 발견 경로: Phase 21-05 Play 검증 (컨트롤 탭 Inventory 행 리바인딩/초기화)
 - 영향 범위: `Assets/Scenes/1 stage.unity`, `Assets/Scenes/Tutorial Map.unity` 의 `ControlsSettingsPanel.entries`, `Assets/Player/Script/Menu/ControlsSettingsPanel.cs`
