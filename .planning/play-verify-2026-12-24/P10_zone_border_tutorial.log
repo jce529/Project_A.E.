@@ -1,0 +1,8 @@
+# P10_zone_border 2026-12-24 오후 3:29:04 scene=Assets/Scenes/Tutorial Map.unity
+128.546 ENTER jump 18.201 player x=278.098 cam 269.168,-39.720 -> 287.370,-39.691 live x 278.43..316.43 zoom=5.029
+128.629 ENTER jump 0.914 player x=278.507 cam 287.421,-39.662 -> 288.218,-39.215 live x 278.43..316.43 zoom=5.506
+129.413 RESULT P10-border-enter FAIL | largest one-frame camera move=18.201
+132.787 EXIT jump 25.262 player x=278.487 cam 290.874,-38.211 -> 265.613,-38.217 live x 125..278.0573 zoom=7.000
+132.889 EXIT jump 1.158 player x=277.979 cam 265.613,-38.343 -> 265.660,-39.500 live x 125..278.0573 zoom=6.974
+133.600 RESULT P10-border-exit FAIL | largest one-frame camera move=25.262
+136.103 DONE

@@ -1,0 +1,9 @@
+# P10_boss_lerp 2026-12-24 오후 3:34:44 scene=Assets/Scenes/1 stage.unity
+13.984 smoothing=5 target=Player boss=True cam=600.000 tgt=600.000 comps=Transform,Camera,AudioListener,UniversalAdditionalCameraData,CameraController parent=
+13.991 f0 dt=0.007 cam=0.068,0.068 tgt=3.000
+13.996 f1 dt=0.006 cam=0.167,0.167 tgt=3.000
+14.002 f2 dt=0.006 cam=0.246,0.246 tgt=3.000
+14.008 f3 dt=0.006 cam=0.325,0.325 tgt=3.000
+14.013 f4 dt=0.005 cam=0.405,0.405 tgt=3.000
+16.484 RESULT P10-D15-lerp PASS | 3u step: 50% at 0.139s 95% at 0.593s (exp follow with smoothing 5 expects 0.139 / 0.599) final=3.000,3.000
+16.484 DONE

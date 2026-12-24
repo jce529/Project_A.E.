@@ -1,0 +1,11 @@
+# P29_rhythm_p1 2026-12-24 오후 3:18:46
+125.799 select WaterBurst active=1 state=WaterMonsterCombatState
+131.320 select WaterJumpLand active=1 state=WaterMonsterCombatState
+136.779 select WaterJumpLand active=1 state=WaterMonsterCombatState
+142.241 select WaterPrisonAttack active=1 state=WaterMonsterCombatState
+148.449 select WaterJumpLand active=1 state=WaterMonsterCombatState
+153.910 select WaterGeyser active=1 state=WaterMonsterCombatState
+157.615 select WaterJumpLand active=1 state=WaterMonsterCombatState
+163.081 select WaterBurst active=1 state=WaterMonsterCombatState
+169.087 select WaterGeyser active=1 state=WaterMonsterCombatState
+170.803 RESULT P29-rhythm-p1 PASS | dur=45.003 n=9 maxConcurrent=1 idle%=77.756 overlap%=0.000 gapAvg=3.776 gapMin=0.000 gapMax=4.999 dmgTaken=210.000 seq=Burst,JumpLand,JumpLand,PrisonAttack,JumpLand,Geyser,JumpLand,Burst,Geyser

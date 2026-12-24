@@ -1,0 +1,7 @@
+# P10_zone_border 2026-12-24 오후 3:34:53 scene=Assets/Scenes/1 stage.unity
+21.786 ENTER jump 17.827 player x=555.148 cam 546.631,-12.900 -> 564.458,-12.923 live x 555.52..600.32 zoom=5.028
+21.880 ENTER jump 1.007 player x=555.616 cam 564.514,-12.949 -> 565.430,-13.370 live x 555.52..600.32 zoom=5.574
+22.662 RESULT P10-border-enter FAIL | largest one-frame camera move=17.827
+25.966 EXIT jump 24.889 player x=555.947 cam 567.964,-13.900 -> 543.076,-13.900 live x 125.44..555.52 zoom=7.000
+26.855 RESULT P10-border-exit FAIL | largest one-frame camera move=24.889
+29.356 DONE
