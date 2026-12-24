@@ -1,0 +1,9 @@
+# SIZE_combat_p1  2026-12-24 오후 4:20:03
+29.427 select WaterGeyser active=1 state=WaterMonsterCombatState
+32.647 select WaterJumpLand active=1 state=WaterMonsterCombatState
+38.108 select WaterPrisonAttack active=1 state=WaterMonsterCombatState
+44.317 select WaterGeyser active=1 state=WaterMonsterCombatState
+48.022 select WaterBurst active=1 state=WaterMonsterCombatState
+54.028 select WaterGeyser active=1 state=WaterMonsterCombatState
+57.730 select WaterJumpLand active=1 state=WaterMonsterCombatState
+59.428 RESULT P29-rhythm-p1 PASS | dur=30.002 n=7 maxConcurrent=1 idle%=77.382 overlap%=0.000 gapAvg=3.283 gapMin=0.000 gapMax=4.998 idleStateSec=0.000 dmgTaken=145.000 seq=Geyser,JumpLand,PrisonAttack,Geyser,Burst,Geyser,JumpLand

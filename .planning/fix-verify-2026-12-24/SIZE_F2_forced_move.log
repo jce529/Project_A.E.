@@ -1,0 +1,6 @@
+# SIZE_F2_forced_move  2026-12-24 오후 4:21:40
+125.311 trial 0 exit only 9.192u, skipped
+138.731 exit 15.976u idle=0.000s nextPattern=4.712s [ChaseState@0.000 WaterMonsterCombatState@4.708 ]
+145.113 trial 2 exit only 9.521u, skipped
+151.989 trial 3 exit only 9.162u, skipped
+161.890 exit 10.086u idle=0.000s nextPattern=2.769s [ChaseState@0.000 WaterMonsterCombatState@2.764 ]
