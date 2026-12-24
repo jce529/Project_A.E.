@@ -1,14 +1,14 @@
 ---
 phase: 30-2-ui
 plan: 05
-status: open — BUG-309
+status: complete
 date: 2026-12-24
 editor: 6000.6.11f1
 ---
 
 # 30-05 SUMMARY — 2-1 과 진입 경로 실측
 
-10개 항목 중 9개 PASS, 1개 FAIL (SC5-attack → BUG-309). FAIL 이 남아 있어 이 plan 은 **완료 아님**. 코드·씬은 이 plan 에서 고치지 않았다.
+10개 항목 모두 최종 PASS. 처음 실행에서 SC5-attack 이 FAIL(BUG-309)이었고, plan 밖에서 /gsd:debug 로 고친 뒤(3a36e97b) 같은 절차로 다시 돌려 PASS. 이 plan 자체는 코드·씬을 고치지 않았다.
 
 ## 확인 (Task 1)
 - 사용자 답: "포탈을 09 최종 구간으로 옮기고 30-05 진행해줘" (2026-12-24, 총괄 /gsd:manager 경유). 기록: `evidence/30-05-editor-confirm.txt`.
@@ -28,7 +28,7 @@ editor: 6000.6.11f1
 | SC3-c | PASS | 씬 다시 로드 후 안개·HiddenPath06 꺼진 채, 루프백 없음 |
 | SC4 | PASS | ViewPanel 열림 ts=0, `evidence/30-05-view.png`, 닫기 ts=1, telescope.viewed=True |
 | SC5 | PASS | 나무 트리거 2초 → Transformed=True, TempMob 활성 |
-| SC5-attack | **OPEN — [BUG-309](bugs/BUG-309-tree-tempmob-out-of-attack-reach.md)** | 공격 10회에도 HP 30. TempMob 이 지면 위 1.71 에 떠 있어 공격 판정(위 끝)보다 0.39 높음 |
+| SC5-attack | PASS (재실행) — [BUG-309](bugs/BUG-309-tree-tempmob-out-of-attack-reach.md) 해결 | 처음: 10타에도 HP 30 (몹이 지면 위 1.71 에 떠 공격 판정보다 0.39 높음). 수정 후: 3타 30>20>10>destroyed |
 
 상세: `evidence/30-05-sc2-5.txt`. eval 스크립트 `evidence/30-05-eval-sc2b.cs`, `30-05-eval-sc5attack.cs` 에 `TakeDamage(` 없음.
 
@@ -43,4 +43,4 @@ editor: 6000.6.11f1
 - 3스테이지 포탈(후보 A, (1000, 20.77)): 2-2 를 진행해 09 에 걸어서 닿는지, 상호작용하면 `3 stage main` / `3 stage start` 로 가는지.
 
 ## Defects
-- [BUG-309](bugs/BUG-309-tree-tempmob-out-of-attack-reach.md) — 2-1 나무 몬스터 TempMob 이 공격 범위 위에 떠 있음. 확인됨 — 미해결. 수정은 /gsd:debug 로(이 plan 밖), 수정 뒤 SC5-attack 재실행.
+- [BUG-309](bugs/BUG-309-tree-tempmob-out-of-attack-reach.md) — 2-1 나무 몬스터 TempMob 이 공격 범위 위에 떠 있음. 해결됨: 3a36e97b, SC5-attack 재실행 PASS. 점프 공격이 안 맞은 이유는 점프 꼭대기 근처에서 판정이 생겨 예전 몹보다 높았던 것(코드 결함 아님).

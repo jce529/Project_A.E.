@@ -1,0 +1,105 @@
+{
+  "success": true,
+  "command": "command console",
+  "data": {
+    "command": "console",
+    "parameters": {
+      "tail": "100"
+    },
+    "result": {
+      "entries": [
+        {
+          "seq": 31,
+          "timestampUtc": "2026-12-24T12:48:50.4978357Z",
+          "level": "log",
+          "logType": "Log",
+          "message": "[PlayerAttackDamager] 충돌 감지: TempMob (layer: Enemy)",
+          "stackTrace": "UnityEngine.Debug:Log (object)\nPlayerAttackDamager:OnTriggerEnter2D (UnityEngine.Collider2D) (at Assets/Player/Script/PlayerAttackDamager.cs:15)\n",
+          "seeded": false
+        },
+        {
+          "seq": 32,
+          "timestampUtc": "2026-12-24T12:48:50.4978357Z",
+          "level": "log",
+          "logType": "Log",
+          "message": "[PlayerAttackDamager] HP 컴포넌트 발견 → TempMob에 10 데미지",
+          "stackTrace": "UnityEngine.Debug:Log (object)\nPlayerAttackDamager:OnTriggerEnter2D (UnityEngine.Collider2D) (at Assets/Player/Script/PlayerAttackDamager.cs:38)\n",
+          "seeded": false
+        },
+        {
+          "seq": 33,
+          "timestampUtc": "2026-12-24T12:48:52.8115579Z",
+          "level": "log",
+          "logType": "Log",
+          "message": "[PlayerAttackDamager] 충돌 감지: TempMob (layer: Enemy)",
+          "stackTrace": "UnityEngine.Debug:Log (object)\nPlayerAttackDamager:OnTriggerEnter2D (UnityEngine.Collider2D) (at Assets/Player/Script/PlayerAttackDamager.cs:15)\n",
+          "seeded": false
+        },
+        {
+          "seq": 34,
+          "timestampUtc": "2026-12-24T12:48:52.8115579Z",
+          "level": "log",
+          "logType": "Log",
+          "message": "[PlayerAttackDamager] HP 컴포넌트 발견 → TempMob에 10 데미지",
+          "stackTrace": "UnityEngine.Debug:Log (object)\nPlayerAttackDamager:OnTriggerEnter2D (UnityEngine.Collider2D) (at Assets/Player/Script/PlayerAttackDamager.cs:38)\n",
+          "seeded": false
+        },
+        {
+          "seq": 35,
+          "timestampUtc": "2026-12-24T12:48:55.0613492Z",
+          "level": "log",
+          "logType": "Log",
+          "message": "[PlayerAttackDamager] 충돌 감지: TempMob (layer: Enemy)",
+          "stackTrace": "UnityEngine.Debug:Log (object)\nPlayerAttackDamager:OnTriggerEnter2D (UnityEngine.Collider2D) (at Assets/Player/Script/PlayerAttackDamager.cs:15)\n",
+          "seeded": false
+        },
+        {
+          "seq": 36,
+          "timestampUtc": "2026-12-24T12:48:55.0613492Z",
+          "level": "log",
+          "logType": "Log",
+          "message": "[PlayerAttackDamager] HP 컴포넌트 발견 → TempMob에 10 데미지",
+          "stackTrace": "UnityEngine.Debug:Log (object)\nPlayerAttackDamager:OnTriggerEnter2D (UnityEngine.Collider2D) (at Assets/Player/Script/PlayerAttackDamager.cs:38)\n",
+          "seeded": false
+        },
+        {
+          "seq": 37,
+          "timestampUtc": "2026-12-24T12:48:55.0613492Z",
+          "level": "log",
+          "logType": "Log",
+          "message": "TempMob has been destroyed.",
+          "stackTrace": "UnityEngine.Debug:Log (object)\nHP:Die () (at Assets/Script/HP.cs:83)\nenemy:Die () (at Assets/Enemy/Monster_Alpha/Script/enemy.cs:73)\nHP:TakeDamage (single) (at Assets/Script/HP.cs:63)\nPlayerAttackDamager:OnTriggerEnter2D (UnityEngine.Collider2D) (at Assets/Player/Script/PlayerAttackDamager.cs:39)\n",
+          "seeded": false
+        }
+      ],
+      "cursor": 37,
+      "session": "83da028b7dc54d77ad7ff706959e0e8c",
+      "returned": 7,
+      "dropped": false,
+      "reset": false,
+      "counts": {
+        "error": 0,
+        "warn": 0,
+        "log": 7
+      },
+      "groundTruth": {
+        "sampledUtc": "2026-12-24T12:49:06.1691643Z",
+        "ageMs": 177,
+        "compilationFailed": false,
+        "compiling": false,
+        "consoleErrors": 0,
+        "consoleWarnings": 0,
+        "consoleLogs": 7,
+        "seeded": true
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Users\\chang\\Downloads\\Projeect_A.E (2) (1)\\Projeect_A.E\\.claude\\worktrees\\phase-27-gimmicks-6e4fe7"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}

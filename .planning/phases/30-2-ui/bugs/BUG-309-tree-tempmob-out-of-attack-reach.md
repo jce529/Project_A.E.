@@ -1,7 +1,7 @@
 # BUG-309 2-1 나무 몬스터 TempMob 이 플레이어 공격 범위 위에 떠 있어 맞지 않음
 
 - 심각도: 높음 (SC5 미완 — 나무 몬스터 처치 불가)
-- 상태: 확인됨 — 미해결
+- 상태: 해결됨
 - 발견일: 2026-12-24
 - 발견 경로: 30-05 Task 3, SC5-attack (Real-attack procedure)
 - 영향 범위: `Assets/Scenes/2 stage/2 stage.unity` 의 `Anchors_Phase30/A21_TreeMonster/TempMob` (30-02 Phase30Wiring21 이 배치). 석판 TempMob 3마리는 영향 없음.
@@ -69,6 +69,6 @@ TempMob 을 지면 높이로 내린다(예: localPosition y 를 지면+0.5 가 �
 6. Play 종료, 세이브 복원, evidence 에 "SC5-attack PASS" 추가, 이 문서 상태 `수정됨 — 재검증 필요` → 통과 확인 후 `해결됨`, README 행·30-05 SUMMARY 갱신, 커밋.
 
 ## 해결
-- 해결일:
-- 수정 커밋:
-- 검증 증거:
+- 해결일: 2026-12-24
+- 수정 커밋: 3a36e97b (Phase30Wiring21 에 위치 인자 추가, 나무 몹 localPosition y -1.21; 씬 diff 는 그 몹의 m_LocalPosition.y override 한 줄, Wiring21 재실행 시 추가 변경 없음)
+- 검증 증거: `evidence/30-05-sc2-5.txt` 의 "BUG-309 재확인" 절 — SC5-attack PASS (30>20>10>destroyed, 3타), `evidence/30-05-console-bug309.json`. 점프 공격 실패 원인(H2)도 같은 절에 기록: 점프는 정상, 판정이 점프 꼭대기 근처에서 생겨 예전 몹보다 높았음.

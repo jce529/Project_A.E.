@@ -22,3 +22,12 @@ SC5-attack FAIL — bugs/BUG-309-tree-tempmob-out-of-attack-reach.md
   비교: 석판 TempMob(같은 prefab, Kinematic)은 지면+1.0 높이(Spawn y 3.56, 지면 2.56)라 3타에 죽음.
   diag: 점프(OnJumpEvent)+공격 6회도 health 30 유지.
 console: evidence/30-05-console.json 은 Play 종료 뒤 받아 entries 0 (중간에 clear_console 사용). 핵심 로그 줄은 위에 옮겨 적음. BUG-008 예외 없음, error 0.
+
+# BUG-309 재확인 (2026-12-24, 수정 커밋 3a36e97b, 같은 절차)
+setup: 세이브 백업(phase30-savebackup-bug309-2026-12-24) → Play, 2-1 키 13개 false → LoadScene("2 stage") ×2
+ground: Physics2D 레이캐스트(트리거 제외) x 422~424 모두 Surface@-15.570 → 몹 중심 -14.57 (앵커 -13.36, localPosition y -1.21)
+SC5 PASS transformed=True timer=2.00 TempMob active=True enemy=True hp=30, collider y -15.07..-14.07, s2.a.tree.transformed=True
+SC5-attack PASS via OnBasicAttackEvent presses=3 health=30>20>10>destroyed (evidence/30-05-eval-sc5attack.cs 와 같은 driver, TakeDamage( 0건)
+  console: "[PlayerAttackDamager] 충돌 감지: TempMob" 3회, "HP 컴포넌트 발견 → TempMob에 10 데미지" 3회 (evidence/30-05-console-bug309.json)
+diag(점프): OnJumpEvent 1회 → 0.32s 에 최고점, 상승 3.06 (jumpPower 20, gravityScale 5). 점프는 정상 동작.
+  → 30-05 의 점프 공격(점프 0.25s 뒤 공격)이 맞지 않은 이유: attackBox 는 공격 애니메이션 이벤트(SpawnAttackBox) 순간 플레이어 높이에 생기는데, 그때 플레이어가 꼭대기 근처(지면 위 약 3)라 판정이 예전 몹(지면 위 1.71~2.71)보다 위였다. 코드 결함 아님.
