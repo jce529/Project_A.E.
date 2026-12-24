@@ -23,6 +23,8 @@ public class MenuFocus : MonoBehaviour
     public Selectable first;
     // Esc 로 한 단계 뒤로 갈 때의 동작. 비워 두면 Esc 를 처리하지 않는다.
     public Action onCancel;
+    // 위아래로 줄을 옮길 때 그 줄에서 마지막으로 골랐던 칸으로 간다(탭). 격자에서는 꺼서 같은 열로 간다.
+    public bool returnToLastUsed = true;
 
     private GameObject previous;
     private GameObject current;
@@ -135,7 +137,7 @@ public class MenuFocus : MonoBehaviour
         float x = Center((RectTransform)from.transform).x;
         foreach (var item in row)
         {
-            int use = lastUse.TryGetValue(item, out int frameUsed) ? frameUsed : -1;
+            int use = returnToLastUsed && lastUse.TryGetValue(item, out int frameUsed) ? frameUsed : -1;
             float distance = Mathf.Abs(Center((RectTransform)item.transform).x - x);
             if (use < bestUse || (use == bestUse && distance >= bestDistance)) continue;
             best = item;
