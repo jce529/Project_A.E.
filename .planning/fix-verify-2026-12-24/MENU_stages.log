@@ -1,0 +1,98 @@
+# MENU_stages 2026-12-24 오후 5:40:22 scene=Assets/Scenes/MainMenu.unity
+5.607 SCENE Assets/Scenes/2 stage/2 stage.unity pauseMenus=2 input=True
+5.633 RESULT M1-open PASS | selected=TabGame frame=True ts=0
+5.633 RESULT M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+5.633 RESULT M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+5.633 RESULT M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+5.633 RESULT M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+5.633 RESULT M3-lost-selection PASS | restored=TabGraphics
+5.633 RESULT M4-toggle PASS | True->False->True
+5.633 RESULT M5-slider PASS | 1->0.9
+5.657 RESULT M6-resume PASS | open=False ts=1 attacks=0 sel=null
+5.690 RESULT M7-reopen PASS | reopen=True afterClose=null
+5.690 RESULT M8-errors PASS | 0 
+6.731 SCENE Assets/Scenes/3stage/3 stage main.unity pauseMenus=2 input=True
+6.747 RESULT M1-open PASS | selected=TabGame frame=True ts=0
+6.747 RESULT M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+6.747 RESULT M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+6.747 RESULT M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+6.747 RESULT M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+6.747 RESULT M3-lost-selection PASS | restored=TabGraphics
+6.747 RESULT M4-toggle PASS | True->False->True
+6.747 RESULT M5-slider PASS | 1->0.9
+6.770 RESULT M6-resume PASS | open=False ts=1 attacks=0 sel=null
+6.801 RESULT M7-reopen PASS | reopen=True afterClose=null
+6.801 RESULT M8-errors PASS | 0 
+7.817 SCENE Assets/Scenes/3stage/3 stage extra/3 stage boss.unity pauseMenus=2 input=True
+7.833 RESULT M1-open PASS | selected=TabGame frame=True ts=0
+7.833 RESULT M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+7.833 RESULT M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+7.833 RESULT M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+7.833 RESULT M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+7.833 RESULT M3-lost-selection PASS | restored=TabGraphics
+7.833 RESULT M4-toggle PASS | True->False->True
+7.833 RESULT M5-slider PASS | 1->0.9
+7.855 RESULT M6-resume PASS | open=False ts=1 attacks=0 sel=null
+7.885 RESULT M7-reopen PASS | reopen=True afterClose=null
+7.885 RESULT M8-errors PASS | 0 
+8.901 SCENE Assets/Scenes/3stage/3 stage extra/3 stage final test.unity pauseMenus=2 input=True
+8.917 RESULT M1-open PASS | selected=TabGame frame=True ts=0
+8.917 RESULT M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+8.917 RESULT M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+8.917 RESULT M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+8.917 RESULT M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+8.917 RESULT M3-lost-selection PASS | restored=TabGraphics
+8.917 RESULT M4-toggle PASS | True->False->True
+8.917 RESULT M5-slider PASS | 1->0.9
+8.938 RESULT M6-resume PASS | open=False ts=1 attacks=0 sel=null
+8.968 RESULT M7-reopen PASS | reopen=True afterClose=null
+8.968 RESULT M8-errors PASS | 0 
+9.983 SCENE Assets/Scenes/3stage/3 stage extra/3 stage lake.unity pauseMenus=2 input=True
+9.999 RESULT M1-open PASS | selected=TabGame frame=True ts=0
+9.999 RESULT M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+9.999 RESULT M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+9.999 RESULT M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+9.999 RESULT M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+9.999 RESULT M3-lost-selection PASS | restored=TabGraphics
+9.999 RESULT M4-toggle PASS | True->False->True
+9.999 RESULT M5-slider PASS | 1->0.9
+10.020 RESULT M6-resume PASS | open=False ts=1 attacks=0 sel=null
+10.048 RESULT M7-reopen PASS | reopen=True afterClose=null
+10.048 RESULT M8-errors PASS | 0 
+11.070 SCENE Assets/Scenes/3stage/3 stage extra/3 stage pump.unity pauseMenus=2 input=True
+11.087 RESULT M1-open PASS | selected=TabGame frame=True ts=0
+11.087 RESULT M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+11.087 RESULT M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+11.087 RESULT M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+11.087 RESULT M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+11.087 RESULT M3-lost-selection PASS | restored=TabGraphics
+11.087 RESULT M4-toggle PASS | True->False->True
+11.087 RESULT M5-slider PASS | 1->0.9
+11.114 RESULT M6-resume PASS | open=False ts=1 attacks=0 sel=null
+11.149 RESULT M7-reopen PASS | reopen=True afterClose=null
+11.149 RESULT M8-errors PASS | 0 
+12.167 SCENE Assets/Scenes/3stage/3 stage extra/3 stage shrine.unity pauseMenus=2 input=True
+12.183 RESULT M1-open PASS | selected=TabGame frame=True ts=0
+12.183 RESULT M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+12.183 RESULT M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+12.183 RESULT M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+12.183 RESULT M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+12.183 RESULT M3-lost-selection PASS | restored=TabGraphics
+12.183 RESULT M4-toggle PASS | True->False->True
+12.183 RESULT M5-slider PASS | 1->0.9
+12.204 RESULT M6-resume PASS | open=False ts=1 attacks=0 sel=null
+12.234 RESULT M7-reopen PASS | reopen=True afterClose=null
+12.234 RESULT M8-errors PASS | 0 
+13.254 SCENE Assets/Scenes/3stage/3 stage extra/3 stage tower.unity pauseMenus=2 input=True
+13.270 RESULT M1-open PASS | selected=TabGame frame=True ts=0
+13.270 RESULT M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+13.270 RESULT M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+13.270 RESULT M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+13.270 RESULT M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+13.270 RESULT M3-lost-selection PASS | restored=TabGraphics
+13.270 RESULT M4-toggle PASS | True->False->True
+13.270 RESULT M5-slider PASS | 1->0.9
+13.292 RESULT M6-resume PASS | open=False ts=1 attacks=0 sel=null
+13.321 RESULT M7-reopen PASS | reopen=True afterClose=null
+13.321 RESULT M8-errors PASS | 0 
+13.321 DONE

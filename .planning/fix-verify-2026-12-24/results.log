@@ -146,3 +146,103 @@ M5-slider PASS | 1->0.9
 M6-resume PASS | open=False ts=1 attacks=0 sel=null
 M7-reopen PASS | reopen=True afterClose=null
 M8-errors PASS | 0 
+M1-open PASS | selected=TabGame frame=True ts=0
+M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+M3-lost-selection PASS | restored=TabGraphics
+M4-toggle PASS | True->False->True
+M5-slider PASS | 1->0.9
+M6-resume PASS | open=False ts=1 attacks=0 sel=null
+M7-reopen PASS | reopen=True afterClose=null
+M8-errors PASS | 0 
+M1-open PASS | selected=TabGame frame=True ts=0
+M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+M3-lost-selection PASS | restored=TabGraphics
+M4-toggle PASS | True->False->True
+M5-slider PASS | 1->0.9
+M6-resume PASS | open=False ts=1 attacks=0 sel=null
+M7-reopen PASS | reopen=True afterClose=null
+M8-errors PASS | 0 
+M1-open PASS | selected=TabGame frame=True ts=0
+M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+M3-lost-selection PASS | restored=TabGraphics
+M4-toggle PASS | True->False->True
+M5-slider PASS | 1->0.9
+M6-resume PASS | open=False ts=1 attacks=0 sel=null
+M7-reopen PASS | reopen=True afterClose=null
+M8-errors PASS | 0 
+M1-open PASS | selected=TabGame frame=True ts=0
+M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+M3-lost-selection PASS | restored=TabGraphics
+M4-toggle PASS | True->False->True
+M5-slider PASS | 1->0.9
+M6-resume PASS | open=False ts=1 attacks=0 sel=null
+M7-reopen PASS | reopen=True afterClose=null
+M8-errors PASS | 0 
+M1-open PASS | selected=TabGame frame=True ts=0
+M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+M3-lost-selection PASS | restored=TabGraphics
+M4-toggle PASS | True->False->True
+M5-slider PASS | 1->0.9
+M6-resume PASS | open=False ts=1 attacks=0 sel=null
+M7-reopen PASS | reopen=True afterClose=null
+M8-errors PASS | 0 
+M1-open PASS | selected=TabGame frame=True ts=0
+M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+M3-lost-selection PASS | restored=TabGraphics
+M4-toggle PASS | True->False->True
+M5-slider PASS | 1->0.9
+M6-resume PASS | open=False ts=1 attacks=0 sel=null
+M7-reopen PASS | reopen=True afterClose=null
+M8-errors PASS | 0 
+M1-open PASS | selected=TabGame frame=True ts=0
+M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+M3-lost-selection PASS | restored=TabGraphics
+M4-toggle PASS | True->False->True
+M5-slider PASS | 1->0.9
+M6-resume PASS | open=False ts=1 attacks=0 sel=null
+M7-reopen PASS | reopen=True afterClose=null
+M8-errors PASS | 0 
+M1-open PASS | selected=TabGame frame=True ts=0
+M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+M3-lost-selection PASS | restored=TabGraphics
+M4-toggle PASS | True->False->True
+M5-slider PASS | 1->0.9
+M6-resume PASS | open=False ts=1 attacks=0 sel=null
+M7-reopen PASS | reopen=True afterClose=null
+M8-errors PASS | 0 
+MM1-no-save-skips-load PASS | :Start_B>:Option_B>:Exit_B>:Option_B>:Start_B>:Start_B
+MM2-new-game-empty PASS | scene=Tutorial Map slot=0
+MM3-load-one-save PASS | :Start_B>:LoadGame_B>slot:SlotCard1>slot:SlotCard1>slot:BackButton>slot:SlotCard1>:LoadGame_B
+MM4-back-button PASS | :LoadGame_B>slot:SlotCard1>slot:BackButton>:LoadGame_B
+MM5-load-game PASS | scene=Tutorial Map slot=1
+MM6-triple-enter-keeps-save PASS | :Start_B>slot:SlotCard0>slot+over:CancelButton>slot:SlotCard0
+MM6b-file-untouched PASS | slot0 same
+MM7-esc-one-level PASS | slot:SlotCard0>slot:SlotCard1>slot:SlotCard2>slot+over:CancelButton>slot:SlotCard2>:Start_B>:Start_B
+MM8-overwrite-focus PASS | :Start_B>slot:SlotCard0>slot:SlotCard1>slot:SlotCard2>slot+over:CancelButton>slot+over:ConfirmButton
+MM9-overwrite-confirm PASS | scene=Tutorial Map slot=2
+MM10-errors PASS | 0 
+MM11-all-corrupt PASS | :Start_B>:LoadGame_B>slot:BackButton>slot:BackButton>:LoadGame_B
