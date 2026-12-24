@@ -30,12 +30,16 @@ public class SpiritController : BossController
     [Header("Detection")]
     public LayerMask PlayerLayer; // 에디터에서 설정 가능하도록 노출
 
+    // SpiritFarProjectile 이 VisionRange 밖(12유닛)으로 이동해도 전투를 유지한다.
+    protected override float LoseRange => 25f;
+
     public bool IsCharging { get; private set; }
     private bool _hasHitPlayerThisCharge;
     private bool _dying;
 
     public bool IsStage2 { get; private set; } = false;
     public PatternHistory PatternHistory { get; } = new PatternHistory(); // Phase 7-03
+    public int Stage2PatternCount { get; set; } // 헤비콤보까지 센 일반 패턴 횟수
     public bool IsDummy => (Stats as SpiritStats)?.IsDummy ?? false;
     public bool IsHeavyComboInProgress { get; private set; }
 

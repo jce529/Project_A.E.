@@ -27,6 +27,8 @@ public class BossController : MonoBehaviour
     public IBossState CurrentState => _currentState;
     public bool CanUseHeavyAttack { get; private set; } = true;
     public bool TargetFound { get; private set; }
+    // 한 번 발견한 플레이어를 놓치는 거리. 기본은 인식 거리와 같고, 멀리 이동하는 패턴이 있는 보스만 override 한다.
+    protected virtual float LoseRange => VisionRange;
 
     protected virtual void Awake()
     {
@@ -62,7 +64,7 @@ public class BossController : MonoBehaviour
         {
             // Unity 6에서도 2D 거리는 Vector2로 계산하는 것이 정확합니다.
             float dist = Vector2.Distance(transform.position, Target.position);
-            TargetFound = dist <= VisionRange;
+            TargetFound = dist <= (TargetFound ? LoseRange : VisionRange);
         }
 
         // 현재 상태의 로직 실행 (매 프레임)
