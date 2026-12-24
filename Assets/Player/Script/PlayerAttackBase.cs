@@ -69,11 +69,11 @@ public abstract class PlayerAttackBase : MonoBehaviour
             if ((actions & 16) != 0 && CanAct()) OnHeal();
             return;
         }
-        if (Input.GetMouseButtonDown(0)) OnBasicAttack();
-        if (Input.GetKeyDown(KeyCode.E)) OnSkillE();
-        if (Input.GetKeyDown(KeyCode.R)) OnSkillR();
-        if (Input.GetKeyDown(KeyCode.Alpha1)) OnHeal();
-        if (Input.GetKeyDown(KeyCode.Q)) OnSkillQ();
+        if (Input.GetMouseButtonDown(0) || Input.GetKeyDown(KeyCode.J)) OnBasicAttack();
+        if (Input.GetKeyDown(KeyCode.K)) OnSkillE();
+        if (Input.GetKeyDown(KeyCode.U)) OnSkillR();
+        if (Input.GetKeyDown(KeyCode.O)) OnHeal();
+        if (Input.GetKeyDown(KeyCode.I)) OnSkillQ();
     }
     protected abstract void OnBasicAttack();
     protected abstract void OnSkillE();
