@@ -74,3 +74,7 @@ P29-rhythm-p1 PASS | dur=30.002 n=7 maxConcurrent=1 idle%=77.382 overlap%=0.000 
 P29-rhythm-p3 PASS | dur=39.999 n=11 maxConcurrent=1 idle%=62.064 overlap%=0.000 gapAvg=2.482 gapMin=0.008 gapMax=3.994 idleStateSec=0.000 dmgTaken=296.000 seq=Geyser,JumpLand,Geyser,PuddleSpawn,ColorPrison,Burst,PuddleSpawn,PrisonMapAoe,Burst,JumpLand,ColorPrison
 P8-ColorPrison-normal PASS | during=8 after=0
 P8-ColorPrison-die PASS | during=4 after=0
+KEYS FAIL | J=BasicAttack, K=Skill1, U=Skill2, I=SkillQ, O=Heal, L=-(BAD), LeftShift=DASH+RUN(BAD), E=-, R=-, Q=-, Digit1=-, X=-, F=Interact
+P21-BUG011-reset PASS | errors on open=0 on reset=0 
+KEYS PASS | J=BasicAttack, K=Skill1, U=Skill2, I=SkillQ, O=Heal, L=DASH, LeftShift=RUN, E=-, R=-, Q=-, Digit1=-, X=-, F=Interact
+P21-BUG011-reset PASS | errors on open=0 on reset=0 
