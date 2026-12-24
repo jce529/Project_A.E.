@@ -1,0 +1,7 @@
+D-00a anchors=1
+NOTICE shown: worktree≠main (6000.3.10f1 vs 6000.6.11f1, 1 stage.unity / Tutorial Map.unity); 2 stage.unity saved by stage2-layout in 6000.6.11f1; GetInstanceID CS0619 x3 risk; 54MB png import crash risk; main editor (6000.6.11f1, PID 23088) left open, commands target this worktree via --project-path
+USER: proceed — "6000.6.11f1 (추천)" / "11f1버전으로 실행해줘 그리고 전부 끝나면 총괄에 보고해" (2026-12-17)
+EDITOR: 6000.6.11f1
+RESUME 2026-12-24: user approved via manager ("열고 진행"), then granted the exact `unity open` command in this session; editor 6000.6.11f1 port 7801 PID 34892
+dataPath: C:/Users/chang/Downloads/Projeect_A.E (2) (1)/Projeect_A.E/.claude/worktrees/phase-27-gimmicks-6e4fe7/Assets
+compile: compilationFailed=false after 41f39905 + 1bb99232 (GetInstanceID → GetEntityId, user-approved); com.unity.ai.assistant removed locally (uncommitted)
