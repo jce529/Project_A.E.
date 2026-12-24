@@ -160,7 +160,7 @@ public static class Phase30Wiring21
         Transform[] spawns = { spawn1, spawn2, spawn3 };
         for (int i = 0; i < spawns.Length; i++)
         {
-            var instance = EnsureMobInstance(spawns[i], tempMobPrefab, true);
+            var instance = EnsureMobInstance(spawns[i], tempMobPrefab, true, Vector3.zero);
             if (instance == null) return false;
             enemies[i] = instance.GetComponent<HP>();
             if (enemies[i] == null) return Fail($"TempMob under Spawn{i + 1} has no HP component");
@@ -177,7 +177,8 @@ public static class Phase30Wiring21
         tabletData.ApplyModifiedProperties();
         PrefabUtility.RecordPrefabInstancePropertyModifications(tablet);
 
-        var treeMob = EnsureMobInstance(treeAnchor, tempMobPrefab, false);
+        // BUG-309: anchor is the tree trigger centre (ground + 2.21); drop the mob to ground + 1.0 like the tablet mobs so attacks reach it.
+        var treeMob = EnsureMobInstance(treeAnchor, tempMobPrefab, false, new Vector3(0f, -1.21f, 0f));
         if (treeMob == null) return false;
         var treeData = new SerializedObject(treeTransform);
         var monsterObject = treeData.FindProperty("monsterObject");
@@ -261,7 +262,7 @@ public static class Phase30Wiring21
         return true;
     }
 
-    private static GameObject EnsureMobInstance(Transform parent, GameObject prefab, bool active)
+    private static GameObject EnsureMobInstance(Transform parent, GameObject prefab, bool active, Vector3 localPosition)
     {
         var child = parent.Find("TempMob");
         GameObject instance;
@@ -280,7 +281,7 @@ public static class Phase30Wiring21
             instance = child.gameObject;
         }
 
-        instance.transform.localPosition = Vector3.zero;
+        instance.transform.localPosition = localPosition;
         instance.SetActive(active);
         PrefabUtility.RecordPrefabInstancePropertyModifications(instance.transform);
         PrefabUtility.RecordPrefabInstancePropertyModifications(instance);
