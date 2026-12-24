@@ -1,0 +1,9 @@
+# P12_shake 2026-12-24 오후 3:27:30 scene=Assets/Scenes/Tutorial Map.unity
+37.108 RESULT P12-edge-left PASS | beyond edge max=0.244 maxOffset=0.288 residual=0.000
+40.213 RESULT P12-edge-right PASS | beyond edge max=0.268 maxOffset=0.288 residual=0.000
+43.320 RESULT P12-edge-bottom FAIL | beyond edge max=0.281 maxOffset=0.311 residual=0.085
+46.424 RESULT P12-edge-top PASS | beyond edge max=0.222 maxOffset=0.286 residual=0.000
+51.240 RESULT P10-D17-clamp PASS | max view overrun past maxX=0.000
+51.240 INFO walking back from right edge: camera first moved after -1.000u (camera pinned 8.389u behind player, box half=2.250)
+51.240 RESULT P10-edge-return FAIL | moved after -1.000u, geometric limit 10.639
+51.240 DONE

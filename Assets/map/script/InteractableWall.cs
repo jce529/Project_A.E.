@@ -3,6 +3,7 @@ using UnityEngine;
 public class InteractableWall : MonoBehaviour, IPlayerInteractable
 {
     public GameObject wallTilemap;
+    public bool allowPlayerInteraction = false;
 
     [Header("Save Data Unlock")]
     [Tooltip("Unlock condition key, for example BossProgress.TutorialBoss")]
@@ -10,12 +11,16 @@ public class InteractableWall : MonoBehaviour, IPlayerInteractable
 
     public bool CanInteract(PlayerInteraction player)
     {
+        if (allowPlayerInteraction) return true;
         if (SaveLoadManager.Instance == null || string.IsNullOrWhiteSpace(unlockDataKey))
             return false;
         return bool.TryParse(SaveLoadManager.Instance.LoadData(unlockDataKey), out bool unlocked) && unlocked;
     }
 
-    public void Interact(PlayerInteraction player) => TryUnlockFromSaveData();
+    public void Interact(PlayerInteraction player)
+    {
+        if (player != null && CanInteract(player)) UnlockWall();
+    }
 
     public bool TryUnlockFromSaveData()
     {

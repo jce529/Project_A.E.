@@ -1,0 +1,15 @@
+# P21_controls_reset 2026-12-24 오후 3:31:11 scene=Assets/Scenes/Tutorial Map.unity
+232.520 panel=PanelControls entries=Move#1/5,Move#2/5,Move#3/5,Move#4/5,Jump#0/1,Dash#0/1,Run#0/1,Inventory#0/1,BasicAttack#1/1,Skill_1#0/1,Skill_2#0/1,Heal#0/1,Action#0/1
+232.520 labels=Move:W,Move:S,Move:A,Move:D,Jump:Space,Dash:X,Run:Shift,Inventory:Tab,BasicAttack:...,Skill_1:...,Skill_2:...,Heal:...,Action:...
+232.520 EXC System.ArgumentOutOfRangeException: bindingIndex
+Parameter name: Binding index 1 is out of range on action 'Player/BasicAttack[/Mouse/leftButton]' with 1 bindings
+  at UnityEngine.InputSystem.InputActionRebindingExtensions.GetBindingDisplayString (UnityEngine.InputSystem.InputAction action, System.Int32 bindingIndex, System.String& deviceLayoutName, System.String& controlPath, UnityEngine.InputSystem.InputBinding+DisplayStringOptions options) [0x0004e] in .\Library\PackageCache\com.unity.inputsystem@2436e68c60c4\InputSystem\Runtime\Actions\InputActionRebindingExtensions.cs:451 
+  at UnityEngine.InputSystem.InputActionRebindingExtensions.GetBindingDisplayString (UnityEngine.InputSystem.InputAction action, System.Int32 bindingIndex, UnityEngine.InputSystem.InputBinding+DisplayStringOptions options) [0x00014] in .\Library\PackageCache\com.unity.inputsystem@2436e68c60c4\InputSystem\Runtime\Actions\InputActionRebindingExtensions.cs:391 
+  at ControlsSettingsPanel.RefreshLabel (ControlsSettingsPanel+RebindEntry entry) [0x00020] in C:\Users\chang\Downloads\Projeect_A.E (2) (1)\Projeect_A.E\.claude\worktrees\play-verify-e638ec\Assets\Player\Script\Menu\ControlsSettingsPanel.cs:117 
+  at ControlsSettingsPanel.RefreshAllLabels () [0x00018] in C:\Users\chang\Downloads\Projeect_A.E (2) (1)\Projeect_A.E\.claude\worktrees\play-verify-e638ec\Assets\Player\Script\Menu\ControlsSettingsPanel.cs:110 
+  at ControlsSettingsPanel.ResetAllBindings () [0x0005b] in C:\Users\chang\Downloads\Projeect_A.E (2) (1)\Projeect_A.E\.claude\worktrees\play-verify-e638ec\Assets\Player\Script\Menu\ControlsSettingsPanel.cs:103 
+  at UnityEngine.Events.InvokableCall.Invoke () [0x0000d] in <a4392fe6560c419c818a8429c9180b57>:0 
+  at UnityEngine.Events.UnityEvent.Invoke () [0x0001b] in <a4392fe6560c419c818a8429c9180b57>:0 
+  at V+<RstR>d__84.MoveNext () [0x00276] in C:\Users\chang\AppData\Local\Temp\claude\s\283562546300\scratchpad\V.cs:256 
+  at V+<Safe>d__18.MoveNext () [0x0004e] in C:\Users\chang\AppData\Local\Temp\claude\s\283562546300\scratchpad\V.cs:22 
+232.520 DONE

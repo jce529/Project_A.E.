@@ -5,90 +5,97 @@ using UnityEngine.InputSystem;
 [DisallowMultipleComponent]
 public class PlayerInteractionPrompt : MonoBehaviour
 {
-    [SerializeField] private Vector3 worldOffset = new Vector3(0f, 1.5f, 0f);
-    [SerializeField, Min(0.001f)] private float worldScale = 0.02f;
-    private GameObject canvasObject;
-    private TextMeshProUGUI label;
-    private InputAction cachedAction;
-    private string bindingText;
-    private string formattedText;
+    public Vector3 worldOffset = new Vector3(0f, 1.5f, 0f);
+    [Min(0.001f)] public float worldScale = 0.02f;
+    private Canvas _canvas;
+    private TMP_Text _text;
+    private MonoBehaviour _target;
+    private InputAction _action;
     private bool bindingDirty = true;
+    private string bindingLabel;
 
-    private void OnEnable()
-    {
-        InputSystem.onActionChange += OnActionChange;
-    }
-    private void OnDisable()
-    {
-        InputSystem.onActionChange -= OnActionChange;
-        Hide();
-    }
-    private void OnDestroy()
-    {
-        // The canvas may belong to a target rather than the player hierarchy.
-        if (canvasObject != null) Destroy(canvasObject);
-    }
-    private void OnActionChange(object changed, InputActionChange change)
+    private void OnEnable() => InputSystem.onActionChange += OnActionChange;
+    private void OnActionChange(object source, InputActionChange change)
     {
         if (change == InputActionChange.BoundControlsChanged) bindingDirty = true;
     }
 
-    public void Show(MonoBehaviour target, InputHandler input)
+    public static string GetBindingText(InputAction action) =>
+        action != null ? action.GetBindingDisplayString() : string.Empty;
+
+    public void Show(MonoBehaviour target, InputAction action)
     {
-        var action = input != null && input.inputActions != null
-            ? input.inputActions.FindAction("Player/Interact") : null;
-        if (action != cachedAction || bindingDirty)
+        _target = target;
+        if (_action != action || bindingDirty)
         {
-            cachedAction = action;
-            bindingText = GetBindingText(action);
-            formattedText = "[" + bindingText + "]";
+            string key = action != null ? action.GetBindingDisplayString() : "F";
+            bindingLabel = string.IsNullOrEmpty(key) ? "[?]" : "[" + key + "]";
+            _action = action;
             bindingDirty = false;
         }
-        if (!isActiveAndEnabled || target == null || !target.isActiveAndEnabled
-            || string.IsNullOrEmpty(bindingText))
+        if (_target == null || !_target.isActiveAndEnabled)
         {
-            Hide();
+            if (_canvas != null) _canvas.gameObject.SetActive(false);
             return;
         }
-        if (canvasObject == null)
+        EnsureCanvas();
+        _canvas.gameObject.SetActive(true);
+        if (_text.text != bindingLabel) _text.text = bindingLabel;
+        FollowTarget();
+    }
+
+    private void EnsureCanvas()
+    {
+        if (_canvas != null) return;
+        var root = new GameObject("Interaction Prompt", typeof(RectTransform), typeof(Canvas));
+        // Owned by the player: destroying/pooling a target must not destroy the shared prompt.
+        root.transform.SetParent(transform, false);
+        _canvas = root.GetComponent<Canvas>();
+        _canvas.renderMode = RenderMode.WorldSpace;
+        _canvas.sortingOrder = 1000;
+        ((RectTransform)root.transform).sizeDelta = new Vector2(160f, 40f);
+        var label = new GameObject("Key", typeof(RectTransform), typeof(TextMeshProUGUI));
+        label.transform.SetParent(root.transform, false);
+        var rect = (RectTransform)label.transform;
+        rect.anchorMin = Vector2.zero;
+        rect.anchorMax = Vector2.one;
+        rect.offsetMin = rect.offsetMax = Vector2.zero;
+        _text = label.GetComponent<TextMeshProUGUI>();
+        _text.fontSize = 24f;
+        _text.alignment = TextAlignmentOptions.Center;
+        _text.color = Color.white;
+        _text.raycastTarget = false;
+    }
+
+    private void LateUpdate()
+    {
+        if (_target == null || !_target.isActiveAndEnabled)
         {
-            canvasObject = new GameObject("Interaction Key Prompt", typeof(Canvas));
-            canvasObject.transform.SetParent(transform, false);
-            var canvas = canvasObject.GetComponent<Canvas>();
-            canvas.renderMode = RenderMode.WorldSpace;
-            canvas.sortingOrder = 100;
-            ((RectTransform)canvas.transform).sizeDelta = new Vector2(240f, 60f);
-            var textObject = new GameObject("Key", typeof(RectTransform));
-            textObject.transform.SetParent(canvasObject.transform, false);
-            label = textObject.AddComponent<TextMeshProUGUI>();
-            label.fontSize = 28;
-            label.alignment = TextAlignmentOptions.Center;
-            label.color = Color.white;
-            label.outlineWidth = 0.2f;
-            label.raycastTarget = false;
-            label.rectTransform.sizeDelta = new Vector2(240f, 60f);
+            if (_canvas != null) _canvas.gameObject.SetActive(false);
+            return;
         }
-        // World-space geometry follows the target and camera naturally, including zoom.
-        Transform canvasTransform = canvasObject.transform;
-        if (canvasTransform.parent != target.transform)
-            canvasTransform.SetParent(target.transform, false);
-        canvasTransform.localPosition = worldOffset;
-        canvasTransform.localRotation = Quaternion.identity;
-        canvasTransform.localScale = Vector3.one * Mathf.Max(0.001f, worldScale);
-        canvasObject.SetActive(true);
-        if (label.text != formattedText) label.text = formattedText;
+        FollowTarget();
     }
 
-    public static string GetBindingText(InputAction action)
+    private void FollowTarget()
     {
-        return action == null ? string.Empty : action.GetBindingDisplayString();
+        if (_canvas == null || _target == null) return;
+        var prompt = _canvas.transform;
+        prompt.position = _target.transform.position + worldOffset;
+        var camera = Camera.main;
+        prompt.rotation = camera != null ? camera.transform.rotation : Quaternion.identity;
+        // Counter player flip/scale so the text remains readable.
+        Vector3 scale = transform.lossyScale;
+        prompt.localScale = new Vector3(SafeScale(scale.x), SafeScale(scale.y), SafeScale(scale.z));
     }
 
-    public void Hide()
+    private float SafeScale(float value) => Mathf.Abs(value) < 0.0001f ? worldScale : worldScale / value;
+
+    private void OnDisable()
     {
-        if (canvasObject == null) return;
-        canvasObject.SetActive(false);
-        // Keep the hidden canvas available when the previous target is removed or pooled.
-        canvasObject.transform.SetParent(transform, false);
+        InputSystem.onActionChange -= OnActionChange;
+        bindingDirty = true;
+        _target = null;
+        if (_canvas != null) _canvas.gameObject.SetActive(false);
     }
 }

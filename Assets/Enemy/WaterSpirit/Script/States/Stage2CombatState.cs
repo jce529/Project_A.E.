@@ -9,7 +9,7 @@ public class Stage2CombatState : SpiritCombatState
     private readonly List<SpiritController> _clones = new List<SpiritController>();
 
     // 사이클 카운터 (Discretion: N=3 회 일반 패턴 후 헤비콤보)
-    private int _patternsExecuted = 0;
+    // 횟수는 보스(SpiritController.Stage2PatternCount)가 보관한다 — 추적으로 상태가 새로 만들어져도 이어진다.
     private const int PatternsBeforeHeavyCombo = 3;
 
     // 헤비콤보 상태 추적 (Execute 가 중복 트리거하지 않도록)
@@ -39,8 +39,6 @@ public class Stage2CombatState : SpiritCombatState
         _decisionTimer = spirit.GetClipLength("WaterSpirit_Clone");
         SpawnClones(spirit);
 
-        // 사이클 카운터 초기화
-        _patternsExecuted = 0;
         _heavyComboInProgress = false;
         _heavyComboElapsed = 0f;
     }
@@ -96,7 +94,8 @@ public class Stage2CombatState : SpiritCombatState
     protected override IAttackStrategy SelectAttackStrategy(BossController boss, float dist)
     {
         // 헤비콤보 임계 도달 → 부모 호출 대신 헤비콤보 트리거
-        if (_patternsExecuted >= PatternsBeforeHeavyCombo)
+        var spirit = boss as SpiritController;
+        if (spirit != null && spirit.Stage2PatternCount >= PatternsBeforeHeavyCombo)
         {
             TriggerHeavyComboCycle(boss);
             return null;  // 부모 Execute 의 _isAttacking=true 진입을 막음 (null 반환 시 다음 프레임 재시도)
@@ -104,9 +103,9 @@ public class Stage2CombatState : SpiritCombatState
 
         // 일반 패턴 — 부모 SpiritCombatState 의 거리 기반 분기 그대로
         var strategy = base.SelectAttackStrategy(boss, dist);
-        if (strategy != null)
+        if (strategy != null && spirit != null)
         {
-            _patternsExecuted++;
+            spirit.Stage2PatternCount++;
         }
         return strategy;
     }
@@ -121,6 +120,7 @@ public class Stage2CombatState : SpiritCombatState
 
         if (boss is SpiritController realBoss)
         {
+            realBoss.Stage2PatternCount = 0;
             realBoss.TriggerHeavyCombo();
         }
 

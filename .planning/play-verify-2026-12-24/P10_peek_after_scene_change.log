@@ -1,0 +1,7 @@
+# P10_peek 2026-12-24 오후 3:33:03 scene=Assets/Scenes/Tutorial Map.unity
+286.077 grounded=True pos=(269.62, -40.50, 0.00)
+287.679 RESULT P10-DY04-peek PASS | peek=2.960/3 boxCenter -41.500->-41.500
+288.681 RESULT P10-peek-return PASS | camY -41.500 -> -41.500
+290.782 RESULT P10-peek-cancel-move PASS | peek 2.934 -> 0.002 after 0.6s walking, playerX=272.315
+291.284 RESULT P10-subscribers PASS | CameraController subscribers on OnMoveEvent=1 scene=Tutorial Map
+291.284 DONE

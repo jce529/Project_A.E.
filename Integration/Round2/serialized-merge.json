@@ -1,0 +1,63 @@
+[
+  {
+    "path": "Assets/Player.prefab",
+    "objects_current": 19,
+    "objects_incoming": 18,
+    "result": 20,
+    "deduplicated_components": {
+      "1800000000000000101": "900000000000000000"
+    },
+    "decisions": {
+      "current": 16,
+      "object-resolved": 1,
+      "retain-current": 2,
+      "incoming-object": 1
+    }
+  },
+  {
+    "path": "Assets/Scenes/1 stage.unity",
+    "objects_current": 727,
+    "objects_incoming": 743,
+    "result": 745,
+    "deduplicated_components": {},
+    "decisions": {
+      "current": 709,
+      "incoming": 14,
+      "retain-current": 2,
+      "object-resolved": 1,
+      "incoming-tilemap": 1,
+      "incoming-object": 18
+    }
+  },
+  {
+    "path": "Assets/Scenes/2 stage/2 stage.unity",
+    "objects_current": 468,
+    "objects_incoming": 470,
+    "result": 471,
+    "deduplicated_components": {},
+    "decisions": {
+      "current": 434,
+      "incoming": 28,
+      "incoming-tilemap": 4,
+      "object-resolved": 1,
+      "retain-current": 1,
+      "incoming-object": 3
+    }
+  },
+  {
+    "path": "Assets/Scenes/Tutorial Map.unity",
+    "objects_current": 652,
+    "objects_incoming": 844,
+    "deduplicated_components": {},
+    "decisions": {
+      "current": 213,
+      "retain-current": 436,
+      "incoming": 2,
+      "object-resolved": 1,
+      "incoming-object": 628
+    },
+    "discarded_union_object_count": 1280,
+    "result": 844,
+    "final_resolution": "Keep incoming tutorial intact as canonical; preserve previous integration tutorial in IntegrationVariants. Object union discarded to avoid duplicate cameras/UI."
+  }
+]

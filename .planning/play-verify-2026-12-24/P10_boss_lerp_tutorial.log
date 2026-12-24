@@ -1,0 +1,9 @@
+# P10_boss_lerp 2026-12-24 오후 3:30:35 scene=Assets/Scenes/Tutorial Map.unity
+214.650 smoothing=5 target=Player boss=True cam=600.001 tgt=600.000 comps=Transform,Camera,AudioListener,UniversalAdditionalCameraData,CameraController parent=Player (UnityEngine.Transform)
+214.659 f0 dt=0.008 cam=3.000,3.000 tgt=3.000
+214.665 f1 dt=0.006 cam=3.000,3.000 tgt=3.000
+214.670 f2 dt=0.006 cam=3.000,3.000 tgt=3.000
+214.676 f3 dt=0.006 cam=3.000,3.000 tgt=3.000
+214.688 f4 dt=0.012 cam=3.000,3.000 tgt=3.000
+217.154 RESULT P10-D15-lerp FAIL | 3u step: 50% at 0.008s 95% at 0.008s (exp follow with smoothing 5 expects 0.139 / 0.599) final=3.000,3.000
+217.154 DONE

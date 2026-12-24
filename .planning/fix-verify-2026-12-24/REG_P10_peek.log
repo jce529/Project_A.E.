@@ -1,0 +1,6 @@
+# REG_P10_peek Tutorial Map 2026-12-24 오후 4:11:42
+59.477 grounded=True pos=(269.62, -40.50, 0.00)
+61.083 RESULT P10-DY04-peek PASS | peek=2.960/3 boxCenter -39.500->-39.500
+62.086 RESULT P10-peek-return PASS | camY -39.500 -> -39.500
+64.188 RESULT P10-peek-cancel-move PASS | peek 2.935 -> 0.002 after 0.6s walking, playerX=272.315
+64.691 RESULT P10-subscribers PASS | CameraController subscribers on OnMoveEvent=1 scene=Tutorial Map

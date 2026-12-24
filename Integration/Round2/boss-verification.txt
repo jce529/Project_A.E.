@@ -1,0 +1,1 @@
+PASS WaterMonster 70/50% groggy-before-transition, 30% empowerment without HP cost; initial puddles, double-return, reuse/age reset, detached BattleArea, disable cleanup, phase2 reactivation and idempotent Bind.

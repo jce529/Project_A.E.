@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class PlayerSpawner : MonoBehaviour
 {
-    // ¾ÀÀÌ ¹Ù²î¾îµµ À¯ÁöµÇµµ·Ï static À¯Áö
+    // ì”¬ì´ ë°”ë€Œì–´ë„ ìœ ì§€ë˜ë„ë¡ static ìœ ì§€
     public static string targetSpawnPointName = "";
 
     void Start()
@@ -14,7 +14,7 @@ public class PlayerSpawner : MonoBehaviour
     {
         if (!string.IsNullOrEmpty(targetSpawnPointName))
         {
-            // Find¸¸À¸·Î ¸ø Ã£´Â °æ¿ì°¡ ¸¹À¸¹Ç·Î, ¸ğµç °ÔÀÓ ¿ÀºêÁ§Æ® Áß ÀÌ¸§À» ´ëÁ¶ÇÕ´Ï´Ù.
+            // Findë§Œìœ¼ë¡œ ëª» ì°¾ëŠ” ê²½ìš°ê°€ ë§ìœ¼ë¯€ë¡œ, ëª¨ë“  ê²Œì„ ì˜¤ë¸Œì íŠ¸ ì¤‘ ì´ë¦„ì„ ëŒ€ì¡°í•©ë‹ˆë‹¤.
             GameObject[] allObjects = GameObject.FindObjectsByType<GameObject>(FindObjectsSortMode.None);
             GameObject targetPoint = null;
 
@@ -29,10 +29,10 @@ public class PlayerSpawner : MonoBehaviour
 
             if (targetPoint != null)
             {
-                // 1. ÇÃ·¹ÀÌ¾î À§Ä¡¸¦ Æ÷Å» ½ºÆù À§Ä¡·Î °­Á¦ ÀÌµ¿
+                // 1. í”Œë ˆì´ì–´ ìœ„ì¹˜ë¥¼ í¬íƒˆ ìŠ¤í° ìœ„ì¹˜ë¡œ ê°•ì œ ì´ë™
                 transform.position = targetPoint.transform.position;
 
-                // 2. PlayerRespawn ÄÄÆ÷³ÍÆ®¿Í ¿¬µ¿ÇÏ¿© Ã¼Å©Æ÷ÀÎÆ® °»½Å
+                // 2. PlayerRespawn ì»´í¬ë„ŒíŠ¸ì™€ ì—°ë™í•˜ì—¬ ì²´í¬í¬ì¸íŠ¸ ê°±ì‹ 
                 PlayerRespawn respawn = GetComponent<PlayerRespawn>();
                 if (respawn != null)
                 {
@@ -40,12 +40,12 @@ public class PlayerSpawner : MonoBehaviour
                 }
 
 
-                // ÀÌµ¿ ÈÄ ÀÌ¸§ ÃÊ±âÈ­ (´ÙÀ½ ¹ø¿£ ±âº» À§Ä¡¿¡¼­ ½ÃÀÛÇÒ ¼ö ÀÖµµ·Ï)
+                // ì´ë™ í›„ ì´ë¦„ ì´ˆê¸°í™” (ë‹¤ìŒ ë²ˆì—” ê¸°ë³¸ ìœ„ì¹˜ì—ì„œ ì‹œì‘í•  ìˆ˜ ìˆë„ë¡)
                 targetSpawnPointName = "";
             }
             else
             {
-                Debug.LogWarning($"½ºÆù ½ÇÆĞ: '{targetSpawnPointName}' ÀÌ¸§À» °¡Áø ¿ÀºêÁ§Æ®¸¦ ¾À¿¡¼­ Ã£À» ¼ö ¾ø½À´Ï´Ù.");
+                Debug.LogWarning($"ìŠ¤í° ì‹¤íŒ¨: '{targetSpawnPointName}' ì´ë¦„ì„ ê°€ì§„ ì˜¤ë¸Œì íŠ¸ë¥¼ ì”¬ì—ì„œ ì°¾ì„ ìˆ˜ ì—†ìŠµë‹ˆë‹¤.");
             }
         }
     }

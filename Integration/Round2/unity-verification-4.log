@@ -1,0 +1,2149 @@
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 14068)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 15368)
+VBCSCompiler prewarm took 34.08 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/staging' branch; Version is '6000.6.9f1 (8c45277fb9c5) revision 9192743'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-jgj10" at "2026-11-20T22:52:28.163728Z"
+OS: 'Windows 11  (10.0.26200) Core' Language: 'ko' Physical Memory: 15690 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-11-20T22:52:28Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 16824, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.1.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              1f7cbfc3ec1f4e0a949184082722fdf1
+  Correlation Id:          89ba517d1123bde3d534f6c59a9d2df7
+  External correlation Id: 177906370139258358
+  Machine Id:              hccgRewrxReoenJq3e6bRa3J27o=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-jgj10" (connect: 0.00s, validation: 0.00s, handshake: 0.12s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-jgj10-notifications" at "2026-11-20T22:52:28.2839266Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 14568583496722-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.13s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Unity.exe
+-batchmode
+-acceptSoftwareTermsForThisRunOnly
+-skipUpgradeDialogs
+-projectPath
+D:/Projeect_A.E_Merged_20261121
+-executeMethod
+Round2Verification.Run
+-logFile
+D:/Projeect_A.E_Merged_20261121/Integration/Round2/unity-verification-4.log
+Successfully changed project path to: D:/Projeect_A.E_Merged_20261121
+D:/Projeect_A.E_Merged_20261121
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Logging is directed to a specific file, skipping project log.
+Player connection [8488]  Target information:
+
+Player connection [8488]  * "[IP] 192.168.56.1 [Port] 55504 [Flags] 2 [Guid] 502491331 [EditorId] 502491331 [Version] 1048832 [Id] WindowsEditor(7,Geumjae) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8488]  * "[IP] 192.168.7.1 [Port] 55504 [Flags] 2 [Guid] 502491331 [EditorId] 502491331 [Version] 1048832 [Id] WindowsEditor(7,Geumjae) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8488]  * "[IP] 192.168.28.1 [Port] 55504 [Flags] 2 [Guid] 502491331 [EditorId] 502491331 [Version] 1048832 [Id] WindowsEditor(7,Geumjae) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8488]  * "[IP] 192.168.219.43 [Port] 55504 [Flags] 2 [Guid] 502491331 [EditorId] 502491331 [Version] 1048832 [Id] WindowsEditor(7,Geumjae) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [8488] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [8488] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-9428" after 0.5 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: a4318ee3cb1c95ea26d51d89d1ad1d2e
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = D:/Projeect_A.E_Merged_20261121Unity Data Store running and initialised
+Refreshing native plugins compatible for Editor in 792.80 ms, found 5 plugins.
+[Physics::Module] Selected backend (deferred post-plugins).
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Initialize engine version: 6000.6.9f1 (8c45277fb9c5)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=262144, entitiesPerBlock=1024, blocksPerSlotPage=0, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Projeect_A.E_Merged_20261121/Assets
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: AMD Radeon(TM) Graphics (ID=0x1681)
+    Vendor:   ATI
+    VRAM:     7845 MB
+    Driver:   32.0.21036.4001
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56428
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.9f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.006158 seconds.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:False
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.631 seconds
+Domain Reload Profiling: 2808ms
+	BeginReloadAssembly (287ms)
+		CreateAndSetChildDomain (23ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (34ms)
+	initialDomainReloadingComplete (146ms)
+	LoadAllAssembliesAndSetupDomain (697ms)
+		LoadAssemblies (257ms)
+		TypeCache.Refresh (444ms)
+			TypeCache.ScanAssembly (418ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (1633ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (8ms)
+			BeforeProcessingInitializeOnLoad (239ms)
+			ProcessInitializeOnLoadAttributes (252ms)
+			ProcessInitializeOnLoadMethodAttributes (666ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 72 packages:
+  Built-in packages:
+    com.unity.modules.accessibility@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: D:\Projeect_A.E_Merged_20261121\Library\PackageCache\com.unity.modules.hierarchycore)
+  Embedded packages:
+    com.unity.collab-proxy@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.collab-proxy (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.collab-proxy)
+    com.unity.feature.2d@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.feature.2d (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.feature.2d)
+    com.unity.ide.rider@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ide.rider (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ide.rider)
+    com.unity.ide.visualstudio@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ide.visualstudio (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ide.visualstudio)
+    com.unity.inputsystem@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.inputsystem (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.inputsystem)
+    com.unity.multiplayer.center@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.multiplayer.center (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.multiplayer.center)
+    com.unity.render-pipelines.universal@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.render-pipelines.universal (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.render-pipelines.universal)
+    com.unity.test-framework@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.test-framework (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.test-framework)
+    com.unity.timeline@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.timeline (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.timeline)
+    com.unity.ugui@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ugui (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ugui)
+    com.unity.visualscripting@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.visualscripting (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.visualscripting)
+    com.unity.nuget.newtonsoft-json@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.nuget.newtonsoft-json (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.nuget.newtonsoft-json)
+    com.unity.2d.animation@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.animation (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.animation)
+    com.unity.2d.aseprite@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.aseprite (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.aseprite)
+    com.unity.2d.common@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.common (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.common)
+    com.unity.2d.pixel-perfect@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.pixel-perfect (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.pixel-perfect)
+    com.unity.2d.psdimporter@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.psdimporter (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.psdimporter)
+    com.unity.2d.sprite@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.sprite (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.sprite)
+    com.unity.2d.spriteshape@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.spriteshape (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.spriteshape)
+    com.unity.2d.tilemap@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.tilemap (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.tilemap)
+    com.unity.2d.tilemap.extras@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.tilemap.extras (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.tilemap.extras)
+    com.unity.2d.tooling@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.tooling (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.2d.tooling)
+    com.unity.burst@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.burst (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.burst)
+    com.unity.collections@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.collections (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.collections)
+    com.unity.ext.nunit@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ext.nunit (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.ext.nunit)
+    com.unity.graph-authoring@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.graph-authoring (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.graph-authoring)
+    com.unity.mathematics@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.mathematics (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.mathematics)
+    com.unity.nuget.mono-cecil@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.nuget.mono-cecil (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.nuget.mono-cecil)
+    com.unity.profiling.core@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.profiling.core (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.profiling.core)
+    com.unity.render-pipelines.core@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.render-pipelines.core (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.render-pipelines.core)
+    com.unity.render-pipelines.universal-config@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.render-pipelines.universal-config (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.render-pipelines.universal-config)
+    com.unity.searcher@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.searcher (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.searcher)
+    com.unity.shadergraph@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.shadergraph (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.shadergraph)
+    com.unity.test-framework.performance@file:D:\Projeect_A.E_Merged_20261121\Packages\com.unity.test-framework.performance (location: D:\Projeect_A.E_Merged_20261121\Packages\com.unity.test-framework.performance)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.06 seconds
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.9f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/Projeect_A.E_Merged_20261121
+DisplayProgressbar: Compiling Scripts
+ExitCode: 0 Duration: 16s
+[1187/1577  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[BUSY       6s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[1569/1577  8s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+Assets\Enemy\WaterMonster\Script\WaterMonsterStats.cs(17,18): warning CS0108: 'WaterMonsterStats.CurrentHealth' hides inherited member 'BossStatsSystem.CurrentHealth'. Use the new keyword if hiding was intended.
+
+Assets\Enemy\Tutorial\WoodBoss\BossController\WoodBossController.cs(34,18): warning CS0114: 'WoodBossController.Start()' hides inherited member 'BossController.Start()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+
+Assets\Enemy\Tutorial\TutorialBoss\TutorialBossController.cs(160,22): warning CS0114: 'TutorialBossController.Start()' hides inherited member 'BossController.Start()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+
+Assets\Enemy\Tutorial\TutorialBoss\TutorialBossController.cs(325,22): warning CS0114: 'TutorialBossController.OnDestroy()' hides inherited member 'BossController.OnDestroy()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+
+Assets\Camera\Script\CameraBoundsTrigger.cs(60,24): warning CS0618: 'Object.FindObjectsOfType<T>()' is obsolete: 'Object.FindObjectsOfType has been deprecated. Use Object.FindObjectsByType instead which lets you decide whether you need the results sorted or not.  FindObjectsOfType sorts the results by InstanceID but if you do not need this using FindObjectSortMode.None is considerably faster.'
+
+Assets\DialogueSystem\DialogueView.cs(59,21): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+
+Assets\Enemy\WaterSpirit\Script\SpiritController.cs(199,69): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Enemy\WaterSpirit\Script\SpiritController.cs(199,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\map\script\Checkpoint.cs(23,70): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\map\script\Checkpoint.cs(23,40): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\map\script\PlayerSpawner.cs(18,80): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\map\script\PlayerSpawner.cs(18,39): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Enemy\WaterSpirit\Script\States\Stage2CombatState.cs(17,19): warning CS0414: The field 'Stage2CombatState._heavyComboElapsed' is assigned but its value is never used
+[1570/1577  1s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll, with 151 defines and 374 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1571/1577  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[1572/1577  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+[1573/1577  1s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll (+2 others)
+Assets\Editor\BuildPhase2Assets.cs(113,20): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\Editor\BuildPhase2Assets.cs(133,29): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+
+Assets\Editor\Round2Verification.cs(95,88): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\Round2Verification.cs(95,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\Round2Verification.cs(97,102): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\Round2Verification.cs(97,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\Round2Verification.cs(102,101): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\Round2Verification.cs(102,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\Round2Verification.cs(108,105): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\Round2Verification.cs(108,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\MergeVerification.cs(93,88): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\MergeVerification.cs(93,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\MergeVerification.cs(95,102): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\MergeVerification.cs(95,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\MergeVerification.cs(100,101): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\MergeVerification.cs(100,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\MergeVerification.cs(106,105): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\MergeVerification.cs(106,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\MergeVerification.cs(291,52): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\MergeVerification.cs(291,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\MergeVerification.cs(292,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\MergeVerification.cs(292,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\Round2Verification.cs(288,69): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\Round2Verification.cs(288,30): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\Round2Verification.cs(431,52): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\Round2Verification.cs(431,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+Assets\Editor\Round2Verification.cs(432,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+Assets\Editor\Round2Verification.cs(432,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+[1574/1577  0s] ILPostProcess Library/Bee/artifacts/1900b0aE.dag/post-processed/Assembly-CSharp-Editor.dll (+pdb)
+Processing assembly Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp-Editor.dll, with 149 defines and 397 references
+
+processors: Unity.Jobs.CodeGen.JobsILPostProcessor, zzzUnity.Burst.CodeGen.BurstILPostProcessor
+
+1 processor(s) skipped this assembly
+
+running Unity.Jobs.CodeGen.JobsILPostProcessor
+[1575/1577  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.dll
+[1576/1577  0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp-Editor.pdb
+*** Tundra build success (15.97 seconds), 9 items updated, 1577 evaluated
+Assets\Enemy\WaterMonster\Script\WaterMonsterStats.cs(17,18): warning CS0108: 'WaterMonsterStats.CurrentHealth' hides inherited member 'BossStatsSystem.CurrentHealth'. Use the new keyword if hiding was intended.
+Assets\Enemy\Tutorial\WoodBoss\BossController\WoodBossController.cs(34,18): warning CS0114: 'WoodBossController.Start()' hides inherited member 'BossController.Start()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+Assets\Enemy\Tutorial\TutorialBoss\TutorialBossController.cs(160,22): warning CS0114: 'TutorialBossController.Start()' hides inherited member 'BossController.Start()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+Assets\Enemy\Tutorial\TutorialBoss\TutorialBossController.cs(325,22): warning CS0114: 'TutorialBossController.OnDestroy()' hides inherited member 'BossController.OnDestroy()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+Assets\Camera\Script\CameraBoundsTrigger.cs(60,24): warning CS0618: 'Object.FindObjectsOfType<T>()' is obsolete: 'Object.FindObjectsOfType has been deprecated. Use Object.FindObjectsByType instead which lets you decide whether you need the results sorted or not.  FindObjectsOfType sorts the results by InstanceID but if you do not need this using FindObjectSortMode.None is considerably faster.'
+Assets\DialogueSystem\DialogueView.cs(59,21): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+Assets\Enemy\WaterSpirit\Script\SpiritController.cs(199,69): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Enemy\WaterSpirit\Script\SpiritController.cs(199,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\map\script\Checkpoint.cs(23,70): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\map\script\Checkpoint.cs(23,40): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\map\script\PlayerSpawner.cs(18,80): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\map\script\PlayerSpawner.cs(18,39): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Enemy\WaterSpirit\Script\States\Stage2CombatState.cs(17,19): warning CS0414: The field 'Stage2CombatState._heavyComboElapsed' is assigned but its value is never used
+Assets\Editor\BuildPhase2Assets.cs(113,20): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Editor\BuildPhase2Assets.cs(133,29): warning CS0618: 'Object.FindFirstObjectByType<T>()' is obsolete: 'FindFirstObjectByType has been deprecated because it relies on instance ID ordering. Use FindAnyObjectByType instead, which does not depend on ordering.'
+Assets\Editor\Round2Verification.cs(95,88): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\Round2Verification.cs(95,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\Round2Verification.cs(97,102): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\Round2Verification.cs(97,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\Round2Verification.cs(102,101): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\Round2Verification.cs(102,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\Round2Verification.cs(108,105): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\Round2Verification.cs(108,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\MergeVerification.cs(93,88): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\MergeVerification.cs(93,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\MergeVerification.cs(95,102): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\MergeVerification.cs(95,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\MergeVerification.cs(100,101): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\MergeVerification.cs(100,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\MergeVerification.cs(106,105): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\MergeVerification.cs(106,32): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsInactive, FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\MergeVerification.cs(291,52): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\MergeVerification.cs(291,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\MergeVerification.cs(292,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\MergeVerification.cs(292,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\Round2Verification.cs(288,69): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\Round2Verification.cs(288,30): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\Round2Verification.cs(431,52): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\Round2Verification.cs(431,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Assets\Editor\Round2Verification.cs(432,56): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+Assets\Editor\Round2Verification.cs(432,13): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+Total cache size 111475532
+Total cache size after purge 111475532, took 00:00:00.3723799
+AssetDatabase: script compilation time: 17.999821s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 7.43 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  3.226 seconds
+Domain Reload Profiling: 6368ms
+	BeginReloadAssembly (874ms)
+		DisableScriptedObjects (329ms)
+		CreateAndSetChildDomain (95ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (36ms)
+	initialDomainReloadingComplete (168ms)
+	LoadAllAssembliesAndSetupDomain (2038ms)
+		LoadAssemblies (1135ms)
+		TypeCache.Refresh (512ms)
+			TypeCache.ScanAssembly (477ms)
+		AnalyzeDomain (211ms)
+			BuildScriptInfoCaches (182ms)
+			ResolveRequiredComponents (25ms)
+	FinalizeReload (3228ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (9ms)
+			InitializePlatformSupportModulesInManaged (7ms)
+			BeforeProcessingInitializeOnLoad (398ms)
+			ProcessInitializeOnLoadAttributes (1007ms)
+			ProcessInitializeOnLoadMethodAttributes (967ms)
+			AfterProcessingInitializeOnLoad (25ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (50ms)
+Starting new worker id: 0 with log in D:/Projeect_A.E_Merged_20261121/Logs/AssetImportWorkerHW0.log
+Refreshing native plugins compatible for Editor in 9.54 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=ffc7c3bb6b495bb408f558fc1d159a87): Total: 34.149 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=11940 ms
+		Asset DB Callback time: managed=550 ms, native=134 ms
+		Scripting: domain reloads=1, domain reload time=3327 ms, compile time=18010 ms, other=186 ms
+		Project Asset Count: scripts=1859, non-scripts=4141
+		Asset File Changes: new=0, changed=2, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 154.759ms
+	ApplyChangesToAssetFolders: 6.250ms
+	Scan: 2497.794ms
+	Collect global state as custom dependencies: 152.730ms
+	OnSourceAssetsModified: 1.170ms
+	CategorizeScriptCompilationAssets: 338.161ms
+	ProcessAssetsWithTransientArtifactChanges: 295.265ms
+	CategorizeAssets: 181.769ms
+	CompileScripts: 18009.887ms
+	ImportOutOfDateAssets: 3280.905ms (3253.128ms without children)
+		ReloadNativeAssets: 0.066ms
+		UnloadImportedAssets: 4.300ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.709ms
+		ImportSchedulerStart: 20.690ms
+	PostProcessAllAssets: 556.758ms
+		XRBuildSystem.XRAssetImported 3.029ms
+		VCAutoAddAssetPostprocess 2.500ms
+		PostProcessCallbackCreateDeferredMaterials 0.115ms
+		MonoPostProcessAllAssets: 549.194ms
+			AssetPostprocessor.OnPostprocessAllAssets 357.574ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 40.514ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 37.506ms
+			SyncVS.PostprocessSyncProject 21.250ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 11.378ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 5.462ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 3.732ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 3.503ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 3.210ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.203ms
+			AssetChangedListener.OnPostprocessAllAssets 3.087ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.958ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.935ms
+			MaterialPostprocessor.OnPostprocessAllAssets 1.924ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.154ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.012ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 1.008ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.946ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.934ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.931ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 0.889ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 0.832ms
+			AssetProcessor.OnPostprocessAllAssets 0.795ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.781ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.670ms
+			PostProcessor.OnPostprocessAllAssets 0.552ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.540ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.510ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.508ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.507ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.467ms
+			AssetEvents.OnPostprocessAllAssets 0.445ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.439ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.436ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.324ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.307ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.286ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.277ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.219ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.205ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.179ms
+	PostAssetChangesProfiler: 11.742ms
+	UnloadStreamsBegin: 1.962ms
+	PersistCurrentRevisions: 0.344ms
+	GenerateScriptTypeHashes: 10.985ms
+	GenerateScriptTypeSerializationHashes: 17.490ms
+	Untracked: 8557.718ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Scanning for USB devices : 2.088ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-AQUA ECLIPSE
+Unloading 86 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7767 unused Assets / (14.1 MB). Loaded Objects now: 8673.
+Memory consumption went from 457.3 MB to 443.1 MB.
+Total: 49.331800 ms (FindLiveObjects: 0.894300 ms CreateObjectMapping: 1.726800 ms MarkObjects: 19.568600 ms  DeleteObjects: 26.791100 ms)
+
+Worker ready: AssetImportWorkerHW0 0
+Loaded scene 'Library/Unused/f44bc7ee6d626fa43876d62a1cb92caf'
+	Deserialize:            1.750 ms
+	Integration:            2.031 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       42.616 ms
+	Total Operation Time:   46.401 ms
+
+Asset Pipeline Refresh (id=2dd1380d44534a142990c8a2b07fa1f8): Total: 0.354 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=354 ms
+		Asset DB Callback time: managed=0 ms, native=0 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1859, non-scripts=4141
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 2
+	ApplyChangesToAssetFolders: 0.261ms
+	Scan: 189.826ms
+	Collect global state as custom dependencies: 1.102ms
+	ProcessAssetsWithTransientArtifactChanges: 0.287ms
+	CategorizeAssets: 86.843ms
+	ImportOutOfDateAssets: 2.490ms (0.399ms without children)
+		ReloadNativeAssets: 0.142ms
+		UnloadImportedAssets: 0.241ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.365ms
+		ImportSchedulerStart: 0.338ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.334ms
+	UnloadStreamsBegin: 1.345ms
+	PersistCurrentRevisions: 0.255ms
+	Untracked: 10.744ms
+
+Opening scene 'Assets/Scenes/MainMenu.unity'
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MainMenu.unity'
+	Deserialize:            332.020 ms
+	Integration:            101.361 ms
+	Integration of assets:  2.796 ms
+	Thread Wait Time:       -0.066 ms
+	Total Operation Time:   436.111 ms
+Unloading 1226 unused Assets / (39.8 MB). Loaded Objects now: 8909.
+Memory consumption went from 501.5 MB to 461.6 MB.
+Total: 23.063200 ms (FindLiveObjects: 0.785500 ms CreateObjectMapping: 0.265700 ms MarkObjects: 19.034200 ms  DeleteObjects: 2.496800 ms)
+
+Importing 'GUID: 5c856c19dd3dbe34fa20ef5a66f7e72d - Path: Assets/Scenes/MainMenu.unity' with importer (DefaultImporter)
+Imported 'GUID: 5c856c19dd3dbe34fa20ef5a66f7e72d' -> (Import Result ID: '4322779b2233b2ba2931391145310b11') in 0.011 seconds [static dependencies only]. Details - ImportResultOutputID=02a9ad0da52ae00c3f8be0b952f064b0 DependenciesID=8ecf27c3de8be464f3cfed6f7c64c45f StaticDependenciesID=ff519a41d9d53dc765fc65715f7ccb88 
+Refreshing native plugins compatible for Editor in 3.13 ms, found 5 plugins.
+Asset Pipeline Refresh (id=120325bba8cdb32459638cf33382b144): Total: 0.287 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/Tutorial Map.unity'
+Unloading 36 Unused Serialized files (Serialized files now loaded: 0)
+Lighting data asset ‘LightingData’ is incompatible with the current Unity version because the scene it was baked for was not serialized. Please use Generate Lighting to rebuild the lighting data, or assign the target scene to the Lighting Data Asset in the inspector.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.SceneManagement.EditorSceneManager:OpenScene (string,UnityEditor.SceneManagement.OpenSceneMode)
+Round2Verification:PrepareScenes () (at Assets/Editor/Round2Verification.cs:66)
+Round2Verification:Run () (at Assets/Editor/Round2Verification.cs:32)
+
+[Assets/Editor/Round2Verification.cs line 66]
+
+Loaded scene 'Assets/Scenes/Tutorial Map.unity'
+	Deserialize:            310.927 ms
+	Integration:            157.117 ms
+	Integration of assets:  1.772 ms
+	Thread Wait Time:       0.404 ms
+	Total Operation Time:   470.221 ms
+Unloading 169 unused Assets / (3.5 MB). Loaded Objects now: 9808.
+Memory consumption went from 0.52 GB to 0.52 GB.
+Total: 23.547500 ms (FindLiveObjects: 0.853800 ms CreateObjectMapping: 0.249800 ms MarkObjects: 21.409500 ms  DeleteObjects: 0.531500 ms)
+
+Importing 'GUID: b1c29b9ed9e52ad4ea1fe0cad07febb3 - Path: Assets/Scenes/Tutorial Map.unity' with importer (DefaultImporter)
+Imported 'GUID: b1c29b9ed9e52ad4ea1fe0cad07febb3' -> (Import Result ID: '69df9ba6f5dcce446da02c3e125d93b6') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=20f3d81083628440c0f853b8a3a84bce DependenciesID=6c7d590b69a959be6aec6726a9b73c66 StaticDependenciesID=f4c3095fb5868f2fe3d65827cfc0cbc7 
+Refreshing native plugins compatible for Editor in 3.21 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=a11c45a0d0b43d54987cde8e0d92f5eb): Total: 0.422 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=408 ms
+		Asset DB Callback time: managed=3 ms, native=9 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1859, non-scripts=4141
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.160ms
+	Scan: 388.416ms
+	Collect global state as custom dependencies: 0.594ms
+	ProcessAssetsWithTransientArtifactChanges: 0.097ms
+	CategorizeAssets: 5.065ms
+	ImportOutOfDateAssets: 8.730ms (0.569ms without children)
+		ImportManagerImport: 5.603ms (0.806ms without children)
+		ReloadNativeAssets: 0.156ms
+		UnloadImportedAssets: 0.275ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.581ms
+		ImportSchedulerStart: 0.530ms
+	PostProcessAllAssets: 9.168ms
+		XRBuildSystem.XRAssetImported 5.858ms
+		MonoPostProcessAllAssets: 3.038ms
+			SyncVS.PostprocessSyncProject 1.276ms
+			AssetChangedListener.OnPostprocessAllAssets 0.426ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.365ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.236ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.093ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.092ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.078ms
+	PostAssetChangesProfiler: 3.689ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.436ms
+	UnloadStreamsBegin: 0.491ms
+	PersistCurrentRevisions: 0.319ms
+	Untracked: 4.484ms
+
+Opening scene 'Assets/Scenes/1 stage.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/1 stage.unity'
+	Deserialize:            116.302 ms
+	Integration:            49.046 ms
+	Integration of assets:  0.044 ms
+	Thread Wait Time:       0.001 ms
+	Total Operation Time:   165.393 ms
+Unloading 238 unused Assets / (4.6 MB). Loaded Objects now: 9756.
+Memory consumption went from 0.52 GB to 0.52 GB.
+Total: 21.557200 ms (FindLiveObjects: 0.876500 ms CreateObjectMapping: 0.262600 ms MarkObjects: 19.298300 ms  DeleteObjects: 0.724300 ms)
+
+Importing 'GUID: b8a59c11545f624449af557d5257217c - Path: Assets/Scenes/1 stage.unity' with importer (DefaultImporter)
+Imported 'GUID: b8a59c11545f624449af557d5257217c' -> (Import Result ID: '3225c6a551a7a9eaf93b97f428464998') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=5a28422a123d1f949785bf61e67718fc DependenciesID=9f7e66b8abda8d4b16da89aa147c8da8 StaticDependenciesID=fc03be0e7bc481c95c3af793553f9959 
+Refreshing native plugins compatible for Editor in 9.96 ms, found 5 plugins.
+Asset Pipeline Refresh (id=d81fe9f346362514daba51781788996a): Total: 0.221 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/2 stage/2 stage.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/2 stage/2 stage.unity'
+	Deserialize:            59.505 ms
+	Integration:            50.586 ms
+	Integration of assets:  0.019 ms
+	Thread Wait Time:       0.024 ms
+	Total Operation Time:   110.134 ms
+Unloading 272 unused Assets / (3.6 MB). Loaded Objects now: 10093.
+Memory consumption went from 0.51 GB to 0.51 GB.
+Total: 22.626300 ms (FindLiveObjects: 0.867500 ms CreateObjectMapping: 0.278700 ms MarkObjects: 20.448100 ms  DeleteObjects: 0.612800 ms)
+
+Importing 'GUID: 85644ae239b40324b9d1336ea19955ef - Path: Assets/Scenes/2 stage/2 stage.unity' with importer (DefaultImporter)
+Imported 'GUID: 85644ae239b40324b9d1336ea19955ef' -> (Import Result ID: 'bb38b601b3f13fba0759f6617d62fe8a') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=dcacf20f9ff8f5150de0a882fdbccc23 DependenciesID=a5c3d2c827ef1933ab4b0daae39d0dff StaticDependenciesID=e37234fe6c7cc01b8444d4416880f404 
+Refreshing native plugins compatible for Editor in 4.35 ms, found 5 plugins.
+Asset Pipeline Refresh (id=c3ced16ed4e48b1479dccb40036dbf2c): Total: 0.094 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/3stage/3 stage extra/3 stage boss.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage boss.unity'
+	Deserialize:            26.554 ms
+	Integration:            28.351 ms
+	Integration of assets:  0.009 ms
+	Thread Wait Time:       0.126 ms
+	Total Operation Time:   55.040 ms
+Unloading 670 unused Assets / (19.9 MB). Loaded Objects now: 9338.
+Memory consumption went from 0.50 GB to 495.0 MB.
+Total: 23.641300 ms (FindLiveObjects: 1.225500 ms CreateObjectMapping: 0.608600 ms MarkObjects: 19.544000 ms  DeleteObjects: 1.806000 ms)
+
+Importing 'GUID: 1c9a7e5450bb0964c82b4f884df7f866 - Path: Assets/Scenes/3stage/3 stage extra/3 stage boss.unity' with importer (DefaultImporter)
+Imported 'GUID: 1c9a7e5450bb0964c82b4f884df7f866' -> (Import Result ID: '1d358accfeed10ba273c84f8864dc0ca') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=55357f8e77b3e6e6c7b87b70d30c1558 DependenciesID=3edd65a7ca6d8b35bab4d146e7a98299 StaticDependenciesID=b0552391895ebbb9f4e8ca74d44690a5 
+Refreshing native plugins compatible for Editor in 4.29 ms, found 5 plugins.
+Asset Pipeline Refresh (id=a742a3517b7ed154bb49d821a9f8f1af): Total: 0.126 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/3stage/3 stage extra/3 stage final test.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage final test.unity'
+	Deserialize:            30.447 ms
+	Integration:            29.818 ms
+	Integration of assets:  0.009 ms
+	Thread Wait Time:       0.058 ms
+	Total Operation Time:   60.333 ms
+Unloading 168 unused Assets / (4.5 MB). Loaded Objects now: 9341.
+Memory consumption went from 504.1 MB to 499.6 MB.
+Total: 22.932700 ms (FindLiveObjects: 0.964400 ms CreateObjectMapping: 0.279800 ms MarkObjects: 20.813100 ms  DeleteObjects: 0.424700 ms)
+
+Importing 'GUID: 1e5e0623ecebbba4bb007bd67becced9 - Path: Assets/Scenes/3stage/3 stage extra/3 stage final test.unity' with importer (DefaultImporter)
+Imported 'GUID: 1e5e0623ecebbba4bb007bd67becced9' -> (Import Result ID: '53f0c312d8d61c9102e9d61bb5a085ea') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=1a8440a0ea47f887d710160afee86fdf DependenciesID=6115c461f658de92124b1ec51145e1a6 StaticDependenciesID=eb9ad04b67d7db191523f2a91bda8195 
+Refreshing native plugins compatible for Editor in 3.76 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=595e4430b2e8e9042830597b1e41dea9): Total: 0.413 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=397 ms
+		Asset DB Callback time: managed=2 ms, native=13 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1859, non-scripts=4141
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 5
+	ApplyChangesToAssetFolders: 0.199ms
+	Scan: 375.513ms
+	Collect global state as custom dependencies: 0.528ms
+	ProcessAssetsWithTransientArtifactChanges: 0.103ms
+	CategorizeAssets: 5.062ms
+	ImportOutOfDateAssets: 10.402ms (0.468ms without children)
+		ImportManagerImport: 5.332ms (0.852ms without children)
+		ReloadNativeAssets: 0.141ms
+		UnloadImportedAssets: 0.305ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.423ms
+		ImportSchedulerStart: 2.719ms
+	PostProcessAllAssets: 11.384ms
+		XRBuildSystem.XRAssetImported 8.777ms
+		MonoPostProcessAllAssets: 2.409ms
+			SyncVS.PostprocessSyncProject 1.307ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.182ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.139ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.134ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.092ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.079ms
+	PostAssetChangesProfiler: 4.059ms
+	GatherAllCurrentPrimaryImportResultRevisions: 1.040ms
+	UnloadStreamsBegin: 0.091ms
+	PersistCurrentRevisions: 0.389ms
+	Untracked: 4.354ms
+
+Opening scene 'Assets/Scenes/3stage/3 stage extra/3 stage lake.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage lake.unity'
+	Deserialize:            25.946 ms
+	Integration:            16.314 ms
+	Integration of assets:  0.010 ms
+	Thread Wait Time:       0.086 ms
+	Total Operation Time:   42.355 ms
+Unloading 170 unused Assets / (4.6 MB). Loaded Objects now: 9339.
+Memory consumption went from 502.6 MB to 498.1 MB.
+Total: 21.250900 ms (FindLiveObjects: 1.013900 ms CreateObjectMapping: 0.285300 ms MarkObjects: 18.911700 ms  DeleteObjects: 0.482100 ms)
+
+Importing 'GUID: 47f2e9c0c629f69458debe753ea61941 - Path: Assets/Scenes/3stage/3 stage extra/3 stage lake.unity' with importer (DefaultImporter)
+Imported 'GUID: 47f2e9c0c629f69458debe753ea61941' -> (Import Result ID: 'a2318f96be91f082b2ed4aa992c9d18e') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=9985767dfc2f8b43391d4247ff35dd25 DependenciesID=23fa76ea10f9f7628900e7a0f30602af StaticDependenciesID=6694248ad32264b9b226008a2ee81501 
+Refreshing native plugins compatible for Editor in 3.94 ms, found 5 plugins.
+Asset Pipeline Refresh (id=0538d968715307f468696c5bda757a09): Total: 0.069 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/3stage/3 stage extra/3 stage pump.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage pump.unity'
+	Deserialize:            33.751 ms
+	Integration:            31.154 ms
+	Integration of assets:  0.009 ms
+	Thread Wait Time:       0.045 ms
+	Total Operation Time:   64.959 ms
+Unloading 168 unused Assets / (1.6 MB). Loaded Objects now: 9341.
+Memory consumption went from 504.1 MB to 502.5 MB.
+Total: 24.901900 ms (FindLiveObjects: 1.138000 ms CreateObjectMapping: 0.297700 ms MarkObjects: 22.529400 ms  DeleteObjects: 0.437400 ms)
+
+Importing 'GUID: 01cffa1e9ba337c489e40214054594be - Path: Assets/Scenes/3stage/3 stage extra/3 stage pump.unity' with importer (DefaultImporter)
+Imported 'GUID: 01cffa1e9ba337c489e40214054594be' -> (Import Result ID: '0147854807c31cc3564a5700afdb5543') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=62c3aa5830f4f288d62c4eaff80255f5 DependenciesID=9f3ecc1d8e474ca29bc0f139ce946193 StaticDependenciesID=b9e6c717a2fbc3ce15821785c2c6b9e7 
+Refreshing native plugins compatible for Editor in 3.66 ms, found 5 plugins.
+Asset Pipeline Refresh (id=91deebb6aa6c5bc4baa590f4ca74a888): Total: 0.239 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/3stage/3 stage extra/3 stage shrine.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage shrine.unity'
+	Deserialize:            49.783 ms
+	Integration:            30.854 ms
+	Integration of assets:  0.010 ms
+	Thread Wait Time:       0.087 ms
+	Total Operation Time:   80.734 ms
+Unloading 168 unused Assets / (5.6 MB). Loaded Objects now: 9341.
+Memory consumption went from 505.2 MB to 499.6 MB.
+Total: 26.055300 ms (FindLiveObjects: 1.128300 ms CreateObjectMapping: 0.310500 ms MarkObjects: 23.020200 ms  DeleteObjects: 0.867900 ms)
+
+Importing 'GUID: e0d44c942ec82be4f864082e6e492d5d - Path: Assets/Scenes/3stage/3 stage extra/3 stage shrine.unity' with importer (DefaultImporter)
+Imported 'GUID: e0d44c942ec82be4f864082e6e492d5d' -> (Import Result ID: 'b36ced1c595dabfdeb6c5401e053d9cf') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=c8b13cf512ffaa76d1bd8dd783078214 DependenciesID=abf55faa2f1f8e7ed5c1f068228265c9 StaticDependenciesID=4569735616da0b764eb327b6877285de 
+Refreshing native plugins compatible for Editor in 3.99 ms, found 5 plugins.
+Asset Pipeline Refresh (id=a5a3ce4dde84fa143b430e7f707b0a80): Total: 0.195 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/3stage/3 stage extra/3 stage tower.unity'
+Unloading 33 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage tower.unity'
+	Deserialize:            37.114 ms
+	Integration:            22.541 ms
+	Integration of assets:  0.664 ms
+	Thread Wait Time:       0.043 ms
+	Total Operation Time:   60.362 ms
+Unloading 168 unused Assets / (5.6 MB). Loaded Objects now: 9436.
+Memory consumption went from 503.0 MB to 497.4 MB.
+Total: 24.583700 ms (FindLiveObjects: 0.992400 ms CreateObjectMapping: 0.360900 ms MarkObjects: 21.948900 ms  DeleteObjects: 0.586200 ms)
+
+Importing 'GUID: fa3696e8de1078545ad9ea127162e828 - Path: Assets/Scenes/3stage/3 stage extra/3 stage tower.unity' with importer (DefaultImporter)
+Imported 'GUID: fa3696e8de1078545ad9ea127162e828' -> (Import Result ID: '861a2f732664fb82f514c572b78226e0') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=55dcad439593ec75ddb7d591ec2f44a6 DependenciesID=d564bbe2818885ccd66131293f7941a9 StaticDependenciesID=1bb2923b3da094a3176ee6614042001b 
+Refreshing native plugins compatible for Editor in 4.54 ms, found 5 plugins.
+Asset Pipeline Refresh (id=d07cf48f5ccad094bbb0e87459999435): Total: 0.095 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/3stage/3 stage main.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/3stage/3 stage main.unity'
+	Deserialize:            32.609 ms
+	Integration:            22.490 ms
+	Integration of assets:  0.033 ms
+	Thread Wait Time:       0.015 ms
+	Total Operation Time:   55.148 ms
+Unloading 177 unused Assets / (4.5 MB). Loaded Objects now: 9361.
+Memory consumption went from 503.8 MB to 499.2 MB.
+Total: 21.637700 ms (FindLiveObjects: 0.796100 ms CreateObjectMapping: 0.256400 ms MarkObjects: 19.658000 ms  DeleteObjects: 0.478800 ms)
+
+Importing 'GUID: 6c785ee50f1f3234cb14ed88b03c374c - Path: Assets/Scenes/3stage/3 stage main.unity' with importer (DefaultImporter)
+Imported 'GUID: 6c785ee50f1f3234cb14ed88b03c374c' -> (Import Result ID: '6ad07805c74f407d002fbd1797b5bdbb') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=8fc5ebdade432257052d1530be92a184 DependenciesID=7018cc615c01f8654d71a2a422f46384 StaticDependenciesID=96f3580e46556e64df46bdeb9557e729 
+Refreshing native plugins compatible for Editor in 4.04 ms, found 5 plugins.
+Asset Pipeline Refresh (id=d0a7c6f8a3d88ee4fa9cb8fe8c9425ee): Total: 0.272 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/IntegrationVariants/Tutorial Map - Previous Integration.unity'
+Unloading 31 Unused Serialized files (Serialized files now loaded: 0)
+Script 'InteractableWaterGate' on GameObject WaterGate has possibly missing Required Components!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.SceneManagement.EditorSceneManager:OpenScene (string,UnityEditor.SceneManagement.OpenSceneMode)
+Round2Verification:PrepareScenes () (at Assets/Editor/Round2Verification.cs:66)
+Round2Verification:Run () (at Assets/Editor/Round2Verification.cs:32)
+
+[Assets/Editor/Round2Verification.cs line 66]
+
+Loaded scene 'Assets/Scenes/IntegrationVariants/Tutorial Map - Previous Integration.unity'
+	Deserialize:            33.750 ms
+	Integration:            52.947 ms
+	Integration of assets:  1.049 ms
+	Thread Wait Time:       0.080 ms
+	Total Operation Time:   87.827 ms
+Unloading 200 unused Assets / (3.5 MB). Loaded Objects now: 9650.
+Memory consumption went from 0.52 GB to 0.52 GB.
+Total: 22.701800 ms (FindLiveObjects: 0.825300 ms CreateObjectMapping: 0.253400 ms MarkObjects: 20.184500 ms  DeleteObjects: 0.886600 ms)
+
+Importing 'GUID: ac7662ddbcf65f2194dcff2cec5fc1f1 - Path: Assets/Scenes/IntegrationVariants/Tutorial Map - Previous Integration.unity' with importer (DefaultImporter)
+Imported 'GUID: ac7662ddbcf65f2194dcff2cec5fc1f1' -> (Import Result ID: 'a0fb75f114b4b6d2a7c1ecb0c143cf1b') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=8a7185d2fe72379ee86c3d77f17ecd41 DependenciesID=0b313e20bb2faf646d2fad8dd00a941f StaticDependenciesID=2ca7f283cf2cb6c15196094c9ef6b773 
+Refreshing native plugins compatible for Editor in 4.88 ms, found 5 plugins.
+Asset Pipeline Refresh (id=6d289f9dbafc94f47bc10becbffc48bb): Total: 0.132 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/IntegrationVariants/1 stage - Partner A.unity'
+Unloading 33 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/IntegrationVariants/1 stage - Partner A.unity'
+	Deserialize:            19.568 ms
+	Integration:            43.260 ms
+	Integration of assets:  0.595 ms
+	Thread Wait Time:       0.119 ms
+	Total Operation Time:   63.543 ms
+Unloading 317 unused Assets / (18.4 MB). Loaded Objects now: 9241.
+Memory consumption went from 0.52 GB to 0.50 GB.
+Total: 22.319100 ms (FindLiveObjects: 1.338400 ms CreateObjectMapping: 0.339400 ms MarkObjects: 18.241900 ms  DeleteObjects: 1.772600 ms)
+
+Importing 'GUID: 8bab78a9a3a34b64bc8ba841c20bedf9 - Path: Assets/Scenes/IntegrationVariants/1 stage - Partner A.unity' with importer (DefaultImporter)
+Imported 'GUID: 8bab78a9a3a34b64bc8ba841c20bedf9' -> (Import Result ID: 'fef68996258c5a2b6ec80a075c1998e0') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=10c81beddc2cd39ad712d072191b62cd DependenciesID=ab10c36b201c17b54219a5248d14d7f2 StaticDependenciesID=ebf58ba3eb7c4c35b44d38015e9deb3f 
+Refreshing native plugins compatible for Editor in 3.18 ms, found 5 plugins.
+Asset Pipeline Refresh (id=7476ace408dbfd2479f0eda3e3bd8962): Total: 0.063 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/MapProgress_Stage1Progress.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MapProgress_Stage1Progress.unity'
+	Deserialize:            0.920 ms
+	Integration:            14.367 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.029 ms
+	Total Operation Time:   15.318 ms
+Unloading 331 unused Assets / (12.2 MB). Loaded Objects now: 8831.
+Memory consumption went from 508.8 MB to 496.6 MB.
+Total: 24.136800 ms (FindLiveObjects: 0.959600 ms CreateObjectMapping: 0.295600 ms MarkObjects: 21.526800 ms  DeleteObjects: 0.894000 ms)
+
+Importing 'GUID: 76ea2197cd3bea943948c0ed9c29ef64 - Path: Assets/Scenes/MapProgress_Stage1Progress.unity' with importer (DefaultImporter)
+Imported 'GUID: 76ea2197cd3bea943948c0ed9c29ef64' -> (Import Result ID: '7ce40f7840a961ac56867b1e12672593') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=9b226d9c8a4591388217e95262eb39fa DependenciesID=aa3dca6740aa6ce3a82666185b073d64 StaticDependenciesID=ec61d5449091b93d6f1a16f04137818c 
+Refreshing native plugins compatible for Editor in 4.11 ms, found 5 plugins.
+Asset Pipeline Refresh (id=2de12d87b7a3795448de654a593f3f56): Total: 0.089 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Opening scene 'Assets/Scenes/MapProgress_Stage21Progress.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MapProgress_Stage21Progress.unity'
+	Deserialize:            0.675 ms
+	Integration:            15.081 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.078 ms
+	Total Operation Time:   15.836 ms
+Unloading 227 unused Assets / (4.1 MB). Loaded Objects now: 8951.
+Memory consumption went from 492.3 MB to 488.2 MB.
+Total: 27.015800 ms (FindLiveObjects: 0.844000 ms CreateObjectMapping: 0.344500 ms MarkObjects: 24.482800 ms  DeleteObjects: 0.707000 ms)
+
+Importing 'GUID: 42ad826babe281f48a59b8ce4a6b06e2 - Path: Assets/Scenes/MapProgress_Stage21Progress.unity' with importer (DefaultImporter)
+Imported 'GUID: 42ad826babe281f48a59b8ce4a6b06e2' -> (Import Result ID: '36548ea8f36eae5c20192339378f2e62') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=7618609035821167d10787dd97c1332c DependenciesID=03a21e671858f9a044a473dc64077233 StaticDependenciesID=718973cb60cf2bf46e78cbc2e4a3e9f6 
+Refreshing native plugins compatible for Editor in 3.84 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=5ea771bb525c26f4a8742c002ff46b21): Total: 0.459 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=1 (actual=1, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=440 ms
+		Asset DB Callback time: managed=4 ms, native=14 ms
+		Scripting: domain reloads=0, domain reload time=0 ms, compile time=0 ms, other=0 ms
+		Project Asset Count: scripts=1859, non-scripts=4141
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 3
+	ApplyChangesToAssetFolders: 0.198ms
+	Scan: 421.949ms
+	Collect global state as custom dependencies: 0.492ms
+	ProcessAssetsWithTransientArtifactChanges: 0.102ms
+	CategorizeAssets: 4.354ms
+	ImportOutOfDateAssets: 6.233ms (0.533ms without children)
+		ImportManagerImport: 3.286ms (0.590ms without children)
+		ReloadNativeAssets: 0.097ms
+		UnloadImportedAssets: 0.426ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.435ms
+		ImportSchedulerStart: 0.441ms
+	PostProcessAllAssets: 14.470ms
+		XRBuildSystem.XRAssetImported 10.105ms
+		MonoPostProcessAllAssets: 4.130ms
+			SyncVS.PostprocessSyncProject 2.884ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.159ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 0.127ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.109ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.104ms
+			AssetPostprocessor.OnPostprocessAllAssets 0.102ms
+	PostAssetChangesProfiler: 4.012ms
+	GatherAllCurrentPrimaryImportResultRevisions: 1.376ms
+	UnloadStreamsBegin: 0.078ms
+	PersistCurrentRevisions: 1.236ms
+	Untracked: 4.496ms
+
+Opening scene 'Assets/Scenes/MapProgress_Stage22Progress.unity'
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/MapProgress_Stage22Progress.unity'
+	Deserialize:            0.592 ms
+	Integration:            16.597 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.063 ms
+	Total Operation Time:   17.254 ms
+Unloading 287 unused Assets / (5.5 MB). Loaded Objects now: 9019.
+Memory consumption went from 492.5 MB to 487.0 MB.
+Total: 28.904300 ms (FindLiveObjects: 1.060000 ms CreateObjectMapping: 0.312900 ms MarkObjects: 26.092300 ms  DeleteObjects: 0.693000 ms)
+
+Importing 'GUID: edcabaa1383cfa447ad15c6b55e464ee - Path: Assets/Scenes/MapProgress_Stage22Progress.unity' with importer (DefaultImporter)
+Imported 'GUID: edcabaa1383cfa447ad15c6b55e464ee' -> (Import Result ID: 'a82289cd06a8c5f070b675d897053ba5') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=7942d97c2214828b2aec507827854bbc DependenciesID=6de92b3e6e9c64988f8afe0ae79a35a5 StaticDependenciesID=9c52ebbecfe492609d6aa8554a34179c 
+Refreshing native plugins compatible for Editor in 3.85 ms, found 5 plugins.
+Asset Pipeline Refresh (id=a68ef46d1c2eb124fb7686820a91c4ab): Total: 0.114 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+PlayerInteractionVerification PASSED
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+PlayerInteractionVerification:Run () (at Assets/Editor/PlayerInteractionVerification.cs:73)
+Round2Verification:Run () (at Assets/Editor/Round2Verification.cs:33)
+
+(Filename: Assets/Editor/PlayerInteractionVerification.cs Line: 73)
+
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 321 unused Assets / (5.2 MB). Loaded Objects now: 8707.
+Memory consumption went from 501.6 MB to 496.4 MB.
+Total: 30.384900 ms (FindLiveObjects: 1.432600 ms CreateObjectMapping: 0.342600 ms MarkObjects: 27.412900 ms  DeleteObjects: 0.606900 ms)
+
+D3D11 device created for Microsoft Media Foundation video decoding.
+[Project] Loading completed in 60.016 seconds
+	Project init time: 				44.508 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.535 seconds
+		Asset Database init time: 		3.162 seconds
+		Global illumination init time: 	0.015 seconds
+		Assemblies load time: 			2.902 seconds
+		Unity extensions init time: 	0.043 seconds
+		Asset Database refresh time: 	34.150 seconds
+	Scene opening time: 			15.045 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1795215208130,"processId":9428,"projectLoad":60.0163393,"projectInit":44.5079849,"templateInit":0.0,"packageManagerInit":0.5350354,"assetDatabaseInit":3.162317,"globalIlluminationInit":0.0153304,"assembliesLoad":2.9016199,"unityExtensionsInit":0.0430378,"assetDatabaseRefresh":34.1498087,"sceneOpening":15.044665}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1795215208130,"processId":9428,"editorVersion":"6000.6.9f1 (8c45277fb9c5)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+SpriteAtlasPacking completed in 0.009819 sec
+Reloading assemblies for play mode.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 4.49 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.350 seconds
+Domain Reload Profiling: 3721ms
+	BeginReloadAssembly (615ms)
+		DisableScriptedObjects (121ms)
+		CreateAndSetChildDomain (163ms)
+	RebuildCommonClasses (19ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (138ms)
+	LoadAllAssembliesAndSetupDomain (567ms)
+		LoadAssemblies (319ms)
+		TypeCache.Refresh (14ms)
+		AnalyzeDomain (57ms)
+			ResolveRequiredComponents (51ms)
+	FinalizeReload (2352ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (262ms)
+			ProcessInitializeOnLoadAttributes (689ms)
+			ProcessInitializeOnLoadMethodAttributes (439ms)
+			AfterProcessingInitializeOnLoad (17ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (93ms)
+No restricted APIs configured; Validation skipped.
+Checking 19 assemblies for restricted APIs found 0 usage(s) in 8 ms
+Refreshing native plugins compatible for Editor in 4.51 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=123ba285343cf5445bb52e6427bf2f31): Total: 9.492 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=3188 ms
+		Asset DB Callback time: managed=3494 ms, native=1310 ms
+		Scripting: domain reloads=1, domain reload time=1493 ms, compile time=5 ms, other=0 ms
+		Project Asset Count: scripts=1859, non-scripts=4141
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 31.086ms
+	ApplyChangesToAssetFolders: 0.552ms
+	Collect global state as custom dependencies: 6.527ms
+	ProcessAssetsWithTransientArtifactChanges: 473.793ms
+	CategorizeAssets: 167.191ms
+	CompileScripts: 5.292ms
+	ImportOutOfDateAssets: 2378.096ms (2369.564ms without children)
+		CollectScriptTypesHashes: 2.950ms
+		ReloadNativeAssets: 2.008ms
+		UnloadImportedAssets: 3.216ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.603ms
+		ImportSchedulerStart: 0.645ms
+	PostProcessAllAssets: 4791.300ms
+		PostProcessCallbackCreateDeferredMaterials 120.579ms
+		AssemblyValidation.PostprocessAllAssets 74.207ms
+		ShaderAssetModifiedCallback 62.608ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 49.995ms
+		RaytracingShaderImportPostprocess 32.021ms
+		SpeedTreeImporter.PostprocessAllAssets 29.098ms
+		ComputeShaderImportPostprocess 28.984ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 12.746ms
+		BlockShaderImporter.PostprocessAllAssets 12.675ms
+		XRBuildSystem.XRAssetImported 2.532ms
+		MonoPostProcessAllAssets: 3491.799ms
+			SyncVS.PostprocessSyncProject 2196.448ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 435.748ms
+			AssetPostprocessor.OnPostprocessAllAssets 129.315ms
+			PostProcessor.OnPostprocessAllAssets 89.408ms
+			MaterialPostprocessor.OnPostprocessAllAssets 75.393ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 74.054ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 72.224ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 56.559ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 55.432ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 46.541ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 42.483ms
+			AssetChangedListener.OnPostprocessAllAssets 38.335ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 15.640ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 11.868ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 11.073ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 5.429ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 3.865ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.877ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 1.165ms
+			ThemePostprocessor.OnPostprocessAllAssets 1.110ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 1.078ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 1.011ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.955ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.939ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.937ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.673ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.616ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.564ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.527ms
+			AssetEvents.OnPostprocessAllAssets 0.483ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.460ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.425ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.379ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.349ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.334ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.323ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.316ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.292ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.269ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.239ms
+			AssetProcessor.OnPostprocessAllAssets 0.159ms
+	PostAssetChangesProfiler: 7.918ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.450ms
+	UnloadStreamsBegin: 0.093ms
+	PersistCurrentRevisions: 0.353ms
+	GenerateScriptTypeHashes: 12.634ms
+	GenerateScriptTypeSerializationHashes: 20.477ms
+	Untracked: 1558.410ms
+
+Refreshing native plugins compatible for Editor in 5.13 ms, found 5 plugins.
+[SaveLoadManager] No settings file - using defaults.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+SaveLoadManager:LoadSettings () (at Assets/SaveSystem/Script/SaveLoadManager.cs:344)
+SaveLoadManager:Awake () (at Assets/SaveSystem/Script/SaveLoadManager.cs:43)
+UnityEngine.GameObject:Internal_AddComponentWithType (System.Type)
+UnityEngine.GameObject:AddComponent (System.Type)
+UnityEngine.GameObject:AddComponent<SaveLoadManager> ()
+SaveLoadManager:Bootstrap () (at Assets/SaveSystem/Script/SaveLoadManager.cs:34)
+
+(Filename: Assets/SaveSystem/Script/SaveLoadManager.cs Line: 344)
+
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.748 ms
+	Integration:            1463.498 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       0.026 ms
+	Total Operation Time:   1464.275 ms
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+Only custom filters can be played. Please add a custom filter or an audioclip to the audiosource (BGMSource).
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[시스템] 대화 데이터 로드 완료! 총 1개의 대사
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DialogueManager:LoadDialogueData () (at Assets/DialogueSystem/DialogueManager.cs:59)
+DialogueManager:Awake () (at Assets/DialogueSystem/DialogueManager.cs:37)
+UnityEngine.GameObject:SetActive (bool)
+Round2Verification:VerifyIntegratedServices () (at Assets/Editor/Round2Verification.cs:208)
+Round2Verification:Begin () (at Assets/Editor/Round2Verification.cs:158)
+Round2Verification:BeginOnNextUpdate () (at Assets/Editor/Round2Verification.cs:153)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/DialogueSystem/DialogueManager.cs Line: 59)
+
+[시스템] 대화 종료
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DialogueManager:EndDialogue () (at Assets/DialogueSystem/DialogueManager.cs:129)
+Round2Verification:VerifyIntegratedServices () (at Assets/Editor/Round2Verification.cs:212)
+Round2Verification:Begin () (at Assets/Editor/Round2Verification.cs:158)
+Round2Verification:BeginOnNextUpdate () (at Assets/Editor/Round2Verification.cs:153)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/DialogueSystem/DialogueManager.cs Line: 129)
+
+Unloading 18 Unused Serialized files (Serialized files now loaded: 0)
+Start Indexing on Editor startup
+ArgumentOutOfRangeException: Index was out of range. Must be non-negative and less than the size of the collection.
+Parameter name: index
+  at System.Collections.Generic.List`1[T].get_Item (System.Int32 index) [0x00009] in <2bdc0b2cb99347f4b2a172256836a5e9>:0 
+  at UnityEditor.Search.SearchDatabase+<EnumerateAll>d__78.MoveNext () [0x00089] in <13a2bf6b84f543b08462b048fe1a6788>:0 
+  at System.Linq.Enumerable.TryGetFirst[TSource] (System.Collections.Generic.IEnumerable`1[T] source, System.Boolean& found) [0x00045] in <6bde52aea2b5439b9db9b3d84de5cc1b>:0 
+  at System.Linq.Enumerable.First[TSource] (System.Collections.Generic.IEnumerable`1[T] source) [0x00000] in <6bde52aea2b5439b9db9b3d84de5cc1b>:0 
+  at UnityEditor.Search.SearchDatabase.GetDefaultSearchDatabase () [0x00005] in <13a2bf6b84f543b08462b048fe1a6788>:0 
+  at UnityEditor.Search.SearchInit.IndexationOnStartup () [0x0000a] in <13a2bf6b84f543b08462b048fe1a6788>:0 
+  at UnityEditor.EditorApplication.Internal_CallDelayFunctions () [0x00029] in <053efca9ef2c41f6a2d0584e35765f52>:0 
+UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+
+UnloadTime: 4.250800 ms
+Loaded scene 'Assets/Scenes/MainMenu.unity'
+	Deserialize:            22.637 ms
+	Integration:            41.153 ms
+	Integration of assets:  0.005 ms
+	Thread Wait Time:       357.001 ms
+	Total Operation Time:   420.796 ms
+Unloading 7436 unused Assets / (3.6 MB). Loaded Objects now: 9154.
+Memory consumption went from 509.5 MB to 505.9 MB.
+Total: 46.760100 ms (FindLiveObjects: 2.973100 ms CreateObjectMapping: 1.561600 ms MarkObjects: 38.780500 ms  DeleteObjects: 2.904400 ms)
+
+Created GICache directory at C:/Users/jgj10/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.069s, timestamps: [71.429 - 71.498]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+MERGE_SCENE PASS Assets/Scenes/MainMenu.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+Unloading 99 Unused Serialized files (Serialized files now loaded: 0)
+Lighting data asset ‘LightingData’ is incompatible with the current Unity version because the scene it was baked for was not serialized. Please use Generate Lighting to rebuild the lighting data, or assign the target scene to the Lighting Data Asset in the inspector.
+UnloadTime: 7.733300 ms
+ [환경 변화] None -> Withered 로 변경됩니다!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnvironmentManager:UpdateEnvironmentState () (at Assets/Script/EnvironmentManager.cs:63)
+EnvironmentManager:Subscribe () (at Assets/Script/EnvironmentManager.cs:41)
+EnvironmentManager:OnEnable () (at Assets/Script/EnvironmentManager.cs:22)
+
+(Filename: Assets/Script/EnvironmentManager.cs Line: 63)
+
+Loaded scene 'Assets/Scenes/Tutorial Map.unity'
+	Deserialize:            883.834 ms
+	Integration:            198.415 ms
+	Integration of assets:  171.610 ms
+	Thread Wait Time:       4.162 ms
+	Total Operation Time:   1258.022 ms
+Unloading 44 unused Assets / (40.2 KB). Loaded Objects now: 10732.
+Memory consumption went from 0.67 GB to 0.67 GB.
+Total: 50.091100 ms (FindLiveObjects: 1.953000 ms CreateObjectMapping: 0.705400 ms MarkObjects: 45.829800 ms  DeleteObjects: 1.088300 ms)
+
+ [환경 변화] Withered -> Alive 로 변경됩니다!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnvironmentManager:UpdateEnvironmentState () (at Assets/Script/EnvironmentManager.cs:63)
+WaterController:NotifyChanged () (at Assets/Player/Script/WaterController.cs:47)
+WaterController:AddBottle (int) (at Assets/Player/Script/WaterController.cs:54)
+WaterController:Start () (at Assets/Player/Script/WaterController.cs:20)
+
+(Filename: Assets/Script/EnvironmentManager.cs Line: 63)
+
+MERGE_SCENE PASS Assets/Scenes/Tutorial Map.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 30.957500 ms
+Tutorial Boss�� SpriteRenderer�� �����ϴ�. Flash ȿ���� �۵����� �ʽ��ϴ�.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:LogWarning (object)
+HP:Awake () (at Assets/Script/HP.cs:47)
+
+(Filename: Assets/Script/HP.cs Line: 47)
+
+Loaded scene 'Assets/Scenes/1 stage.unity'
+	Deserialize:            132.740 ms
+	Integration:            104.363 ms
+	Integration of assets:  2.682 ms
+	Thread Wait Time:       0.511 ms
+	Total Operation Time:   240.296 ms
+Unloading 196 unused Assets / (36.9 MB). Loaded Objects now: 10579.
+Memory consumption went from 0.67 GB to 0.64 GB.
+Total: 42.437200 ms (FindLiveObjects: 1.879100 ms CreateObjectMapping: 0.573400 ms MarkObjects: 38.760100 ms  DeleteObjects: 0.581700 ms)
+
+MERGE_SCENE PASS Assets/Scenes/1 stage.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+Unloading 72 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 7.147100 ms
+Loaded scene 'Assets/Scenes/2 stage/2 stage.unity'
+	Deserialize:            233.416 ms
+	Integration:            65.763 ms
+	Integration of assets:  175.334 ms
+	Thread Wait Time:       0.996 ms
+	Total Operation Time:   475.509 ms
+Unloading 410 unused Assets / (34.8 MB). Loaded Objects now: 10657.
+Memory consumption went from 0.77 GB to 0.74 GB.
+Total: 55.987700 ms (FindLiveObjects: 2.113100 ms CreateObjectMapping: 0.647700 ms MarkObjects: 51.630300 ms  DeleteObjects: 0.872500 ms)
+
+MERGE_SCENE PASS Assets/Scenes/2 stage/2 stage.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+Unloading 19 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 5.812100 ms
+OpentrigerManger: DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DontDestroyOnLoad (UnityEngine.Object)
+OpengameManager:Awake () (at Assets/map/script/3 stage/OpengameManger.cs:19)
+
+[Assets/map/script/3 stage/OpengameManger.cs line 19]
+
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage boss.unity'
+	Deserialize:            25.841 ms
+	Integration:            42.047 ms
+	Integration of assets:  3.501 ms
+	Thread Wait Time:       0.628 ms
+	Total Operation Time:   72.017 ms
+Unloading 272 unused Assets / (137.5 MB). Loaded Objects now: 10162.
+Memory consumption went from 0.74 GB to 0.61 GB.
+Total: 46.185100 ms (FindLiveObjects: 1.845100 ms CreateObjectMapping: 0.504900 ms MarkObjects: 42.545400 ms  DeleteObjects: 0.771900 ms)
+
+MERGE_SCENE PASS Assets/Scenes/3stage/3 stage extra/3 stage boss.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 3.707900 ms
+OpentrigerManger: DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DontDestroyOnLoad (UnityEngine.Object)
+OpengameManager:Awake () (at Assets/map/script/3 stage/OpengameManger.cs:19)
+
+[Assets/map/script/3 stage/OpengameManger.cs line 19]
+
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage final test.unity'
+	Deserialize:            33.281 ms
+	Integration:            48.443 ms
+	Integration of assets:  0.437 ms
+	Thread Wait Time:       0.552 ms
+	Total Operation Time:   82.713 ms
+Unloading 24 unused Assets / (23.9 KB). Loaded Objects now: 10165.
+Memory consumption went from 0.60 GB to 0.60 GB.
+Total: 43.428300 ms (FindLiveObjects: 1.725500 ms CreateObjectMapping: 0.457400 ms MarkObjects: 40.635300 ms  DeleteObjects: 0.111100 ms)
+
+MERGE_SCENE PASS Assets/Scenes/3stage/3 stage extra/3 stage final test.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 5.413600 ms
+OpentrigerManger: DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DontDestroyOnLoad (UnityEngine.Object)
+OpengameManager:Awake () (at Assets/map/script/3 stage/OpengameManger.cs:19)
+
+[Assets/map/script/3 stage/OpengameManger.cs line 19]
+
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage lake.unity'
+	Deserialize:            19.991 ms
+	Integration:            40.176 ms
+	Integration of assets:  0.183 ms
+	Thread Wait Time:       0.423 ms
+	Total Operation Time:   60.773 ms
+Unloading 27 unused Assets / (30.2 KB). Loaded Objects now: 10162.
+Memory consumption went from 0.60 GB to 0.60 GB.
+Total: 42.724000 ms (FindLiveObjects: 1.692100 ms CreateObjectMapping: 0.623300 ms MarkObjects: 39.744900 ms  DeleteObjects: 0.180300 ms)
+
+MERGE_SCENE PASS Assets/Scenes/3stage/3 stage extra/3 stage lake.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 3.253200 ms
+OpentrigerManger: DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DontDestroyOnLoad (UnityEngine.Object)
+OpengameManager:Awake () (at Assets/map/script/3 stage/OpengameManger.cs:19)
+
+[Assets/map/script/3 stage/OpengameManger.cs line 19]
+
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage pump.unity'
+	Deserialize:            28.497 ms
+	Integration:            48.174 ms
+	Integration of assets:  0.396 ms
+	Thread Wait Time:       0.361 ms
+	Total Operation Time:   77.427 ms
+Unloading 24 unused Assets / (24.0 KB). Loaded Objects now: 10165.
+Memory consumption went from 0.60 GB to 0.60 GB.
+Total: 44.838700 ms (FindLiveObjects: 1.776600 ms CreateObjectMapping: 0.381300 ms MarkObjects: 42.082300 ms  DeleteObjects: 0.106700 ms)
+
+MERGE_SCENE PASS Assets/Scenes/3stage/3 stage extra/3 stage pump.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 5.270800 ms
+OpentrigerManger: DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DontDestroyOnLoad (UnityEngine.Object)
+OpengameManager:Awake () (at Assets/map/script/3 stage/OpengameManger.cs:19)
+
+[Assets/map/script/3 stage/OpengameManger.cs line 19]
+
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage shrine.unity'
+	Deserialize:            41.012 ms
+	Integration:            58.308 ms
+	Integration of assets:  0.190 ms
+	Thread Wait Time:       0.413 ms
+	Total Operation Time:   99.923 ms
+Unloading 24 unused Assets / (24.0 KB). Loaded Objects now: 10165.
+Memory consumption went from 0.60 GB to 0.60 GB.
+Total: 41.256800 ms (FindLiveObjects: 2.226900 ms CreateObjectMapping: 0.710000 ms MarkObjects: 37.571500 ms  DeleteObjects: 0.110500 ms)
+
+MERGE_SCENE PASS Assets/Scenes/3stage/3 stage extra/3 stage shrine.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+Unloading 11 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 6.072100 ms
+OpentrigerManger: DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.Object:DontDestroyOnLoad (UnityEngine.Object)
+OpengameManager:Awake () (at Assets/map/script/3 stage/OpengameManger.cs:19)
+
+[Assets/map/script/3 stage/OpengameManger.cs line 19]
+
+Loaded scene 'Assets/Scenes/3stage/3 stage extra/3 stage tower.unity'
+	Deserialize:            28.459 ms
+	Integration:            49.338 ms
+	Integration of assets:  1.169 ms
+	Thread Wait Time:       0.435 ms
+	Total Operation Time:   79.401 ms
+Unloading 24 unused Assets / (24.0 KB). Loaded Objects now: 10269.
+Memory consumption went from 0.60 GB to 0.60 GB.
+Total: 42.143100 ms (FindLiveObjects: 1.812100 ms CreateObjectMapping: 0.550200 ms MarkObjects: 39.104800 ms  DeleteObjects: 0.130600 ms)
+
+MERGE_SCENE PASS Assets/Scenes/3stage/3 stage extra/3 stage tower.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+Unloading 2 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 3.652000 ms
+Loaded scene 'Assets/Scenes/3stage/3 stage main.unity'
+	Deserialize:            26.855 ms
+	Integration:            49.350 ms
+	Integration of assets:  0.134 ms
+	Thread Wait Time:       0.355 ms
+	Total Operation Time:   76.695 ms
+Unloading 42 unused Assets / (0.6 MB). Loaded Objects now: 10185.
+Memory consumption went from 0.60 GB to 0.60 GB.
+Total: 43.423100 ms (FindLiveObjects: 1.721700 ms CreateObjectMapping: 0.390500 ms MarkObjects: 40.592600 ms  DeleteObjects: 0.235400 ms)
+
+MERGE_SCENE PASS Assets/Scenes/3stage/3 stage main.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+Unloading 68 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 5.663900 ms
+Script 'InteractableWaterGate' on GameObject WaterGate has possibly missing Required Components!
+[시스템] 대화 데이터 로드 완료! 총 3개의 대사
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+DialogueManager:LoadDialogueData () (at Assets/DialogueSystem/DialogueManager.cs:59)
+DialogueManager:Awake () (at Assets/DialogueSystem/DialogueManager.cs:37)
+
+(Filename: Assets/DialogueSystem/DialogueManager.cs Line: 59)
+
+ [환경 변화] None -> Withered 로 변경됩니다!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnvironmentManager:UpdateEnvironmentState () (at Assets/Script/EnvironmentManager.cs:63)
+EnvironmentManager:Subscribe () (at Assets/Script/EnvironmentManager.cs:41)
+EnvironmentManager:OnEnable () (at Assets/Script/EnvironmentManager.cs:22)
+
+(Filename: Assets/Script/EnvironmentManager.cs Line: 63)
+
+Loaded scene 'Assets/Scenes/IntegrationVariants/Tutorial Map - Previous Integration.unity'
+	Deserialize:            386.806 ms
+	Integration:            64.092 ms
+	Integration of assets:  57.593 ms
+	Thread Wait Time:       2.223 ms
+	Total Operation Time:   510.713 ms
+Unloading 62 unused Assets / (7.5 MB). Loaded Objects now: 10586.
+Memory consumption went from 0.69 GB to 0.68 GB.
+Total: 52.486000 ms (FindLiveObjects: 2.139000 ms CreateObjectMapping: 0.709700 ms MarkObjects: 48.759300 ms  DeleteObjects: 0.334600 ms)
+
+ [환경 변화] Withered -> Alive 로 변경됩니다!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnvironmentManager:UpdateEnvironmentState () (at Assets/Script/EnvironmentManager.cs:63)
+WaterController:NotifyChanged () (at Assets/Player/Script/WaterController.cs:47)
+WaterController:AddBottle (int) (at Assets/Player/Script/WaterController.cs:54)
+WaterController:Start () (at Assets/Player/Script/WaterController.cs:20)
+
+(Filename: Assets/Script/EnvironmentManager.cs Line: 63)
+
+MERGE_SCENE PASS Assets/Scenes/IntegrationVariants/Tutorial Map - Previous Integration.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+Unloading 19 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 4.765700 ms
+ [환경 변화] None -> Withered 로 변경됩니다!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnvironmentManager:UpdateEnvironmentState () (at Assets/Script/EnvironmentManager.cs:63)
+EnvironmentManager:Subscribe () (at Assets/Script/EnvironmentManager.cs:41)
+EnvironmentManager:OnEnable () (at Assets/Script/EnvironmentManager.cs:22)
+
+(Filename: Assets/Script/EnvironmentManager.cs Line: 63)
+
+Loaded scene 'Assets/Scenes/IntegrationVariants/1 stage - Partner A.unity'
+	Deserialize:            26.667 ms
+	Integration:            53.698 ms
+	Integration of assets:  5.483 ms
+	Thread Wait Time:       0.549 ms
+	Total Operation Time:   86.397 ms
+Unloading 197 unused Assets / (12.9 MB). Loaded Objects now: 10132.
+Memory consumption went from 0.69 GB to 0.68 GB.
+Total: 48.052600 ms (FindLiveObjects: 1.718800 ms CreateObjectMapping: 0.637100 ms MarkObjects: 44.615400 ms  DeleteObjects: 0.582200 ms)
+
+ [환경 변화] Withered -> Alive 로 변경됩니다!
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+EnvironmentManager:UpdateEnvironmentState () (at Assets/Script/EnvironmentManager.cs:63)
+WaterController:NotifyChanged () (at Assets/Player/Script/WaterController.cs:47)
+WaterController:AddBottle (int) (at Assets/Player/Script/WaterController.cs:54)
+WaterController:Start () (at Assets/Player/Script/WaterController.cs:20)
+
+(Filename: Assets/Script/EnvironmentManager.cs Line: 63)
+
+MERGE_SCENE PASS Assets/Scenes/IntegrationVariants/1 stage - Partner A.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 4.485600 ms
+Loaded scene 'Assets/Scenes/MapProgress_Stage1Progress.unity'
+	Deserialize:            1.847 ms
+	Integration:            24.475 ms
+	Integration of assets:  0.377 ms
+	Thread Wait Time:       0.283 ms
+	Total Operation Time:   26.982 ms
+Unloading 464 unused Assets / (5.2 MB). Loaded Objects now: 9018.
+Memory consumption went from 0.64 GB to 0.63 GB.
+Total: 44.102900 ms (FindLiveObjects: 1.557200 ms CreateObjectMapping: 0.470500 ms MarkObjects: 40.185000 ms  DeleteObjects: 1.347700 ms)
+
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+MERGE_SCENE PASS Assets/Scenes/MapProgress_Stage1Progress.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 0.422000 ms
+Loaded scene 'Assets/Scenes/MapProgress_Stage21Progress.unity'
+	Deserialize:            1.795 ms
+	Integration:            19.838 ms
+	Integration of assets:  0.544 ms
+	Thread Wait Time:       0.349 ms
+	Total Operation Time:   22.526 ms
+Unloading 123 unused Assets / (140.8 KB). Loaded Objects now: 9078.
+Memory consumption went from 0.50 GB to 0.50 GB.
+Total: 48.070200 ms (FindLiveObjects: 1.556300 ms CreateObjectMapping: 0.482600 ms MarkObjects: 45.207000 ms  DeleteObjects: 0.180500 ms)
+
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+MERGE_SCENE PASS Assets/Scenes/MapProgress_Stage21Progress.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 0.433900 ms
+Loaded scene 'Assets/Scenes/MapProgress_Stage22Progress.unity'
+	Deserialize:            2.153 ms
+	Integration:            19.810 ms
+	Integration of assets:  0.441 ms
+	Thread Wait Time:       0.317 ms
+	Total Operation Time:   22.720 ms
+Unloading 157 unused Assets / (173.2 KB). Loaded Objects now: 9112.
+Memory consumption went from 0.50 GB to 0.50 GB.
+Total: 49.881400 ms (FindLiveObjects: 1.614200 ms CreateObjectMapping: 0.384900 ms MarkObjects: 47.162900 ms  DeleteObjects: 0.202100 ms)
+
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+MERGE_SCENE PASS Assets/Scenes/MapProgress_Stage22Progress.unity: 120 frames; 0 errors
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:436)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 436)
+
+MERGE_VERIFICATION_COMPLETE
+PASS Assets/Scenes/MainMenu.unity: 120 frames; 0 errors
+PASS Assets/Scenes/Tutorial Map.unity: 120 frames; 0 errors
+PASS Assets/Scenes/1 stage.unity: 120 frames; 0 errors
+PASS Assets/Scenes/2 stage/2 stage.unity: 120 frames; 0 errors
+PASS Assets/Scenes/3stage/3 stage extra/3 stage boss.unity: 120 frames; 0 errors
+PASS Assets/Scenes/3stage/3 stage extra/3 stage final test.unity: 120 frames; 0 errors
+PASS Assets/Scenes/3stage/3 stage extra/3 stage lake.unity: 120 frames; 0 errors
+PASS Assets/Scenes/3stage/3 stage extra/3 stage pump.unity: 120 frames; 0 errors
+PASS Assets/Scenes/3stage/3 stage extra/3 stage shrine.unity: 120 frames; 0 errors
+PASS Assets/Scenes/3stage/3 stage extra/3 stage tower.unity: 120 frames; 0 errors
+PASS Assets/Scenes/3stage/3 stage main.unity: 120 frames; 0 errors
+PASS Assets/Scenes/IntegrationVariants/Tutorial Map - Previous Integration.unity: 120 frames; 0 errors
+PASS Assets/Scenes/IntegrationVariants/1 stage - Partner A.unity: 120 frames; 0 errors
+PASS Assets/Scenes/MapProgress_Stage1Progress.unity: 120 frames; 0 errors
+PASS Assets/Scenes/MapProgress_Stage21Progress.unity: 120 frames; 0 errors
+PASS Assets/Scenes/MapProgress_Stage22Progress.unity: 120 frames; 0 errors
+Failures: 0
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+Round2Verification:Finish () (at Assets/Editor/Round2Verification.cs:448)
+Round2Verification:NextScene () (at Assets/Editor/Round2Verification.cs:398)
+Round2Verification:CompleteScene () (at Assets/Editor/Round2Verification.cs:437)
+Round2Verification:Tick () (at Assets/Editor/Round2Verification.cs:415)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+(Filename: Assets/Editor/Round2Verification.cs Line: 448)
+
+MonoPathRemapper: Attempts to remap: 23346; Successful remaps: 10462
+Serialized file version minimum: 22, current 23
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Licensing::IpcConnector] LicenseClient-jgj10-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-jgj10 channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1795215230770,"processId":9428,"allocatedMemory":19784549,"memoryLabels":[{"Default":207507},{"Permanent":15516},{"NewDelete":70175},{"Thread":4198024},{"Manager":36477},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":849493},{"Material":132},{"GfxDevice":55968},{"Animation":9384},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":65792},{"Input":42840},{"JobScheduler":264},{"TextLib":336},{"Mono":48},{"MonoCode":1600},{"ScriptingNativeRuntime":1307568},{"BaseObject":70672},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":63964},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":552992},{"StaticString":3808},{"Utility":2674806},{"Curl":2559},{"PoolAlloc":2600},{"AI":80},{"TypeTree":17165},{"ScriptManager":19032},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"CloudService":7440},{"WebRequest":4646},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"Camera":729},{"Secure":2377},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14536},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":128},{"EditorUtility":116336},{"VersionControl":8},{"Undo":931},{"AssetDatabase":8871955},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":40465},{"Upm":1912},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12901},{"AssetReference":32},{"IPCStream":32}]}

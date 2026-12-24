@@ -1,0 +1,21 @@
+9316ca3c46563f44ca7ada869ee0a52d UNRESOLVED; active dependency=False; refs=Assets/Rarm_solver_Target.controller
+2f80245836c188844968920bd50c6407 UNRESOLVED; active dependency=False; refs=Assets/Targets.controller
+f641d972592a1a943bef1c6f1ecbd754 UNRESOLVED; active dependency=True; refs=Assets/Scenes/Tutorial Map.unity, Assets/Scenes/1 stage.unity, Assets/_Recovery/0 (2).unity, Assets/_Recovery/0.unity, Assets/Scenes/2 stage/2 stage.unity, Assets/Scenes/3stage/3 stage main.unity, Assets/Scenes/IntegrationVariants/Tutorial Map - Previous Integration.unity, Assets/Scenes/IntegrationVariants/1 stage - Partner A.unity, Assets/Scenes/3stage/3 stage extra/3 stage boss.unity, Assets/Scenes/3stage/3 stage extra/3 stage final test.unity, Assets/Scenes/3stage/3 stage extra/3 stage lake.unity, Assets/Scenes/3stage/3 stage extra/3 stage pump.unity, Assets/Scenes/3stage/3 stage extra/3 stage shrine.unity, Assets/Scenes/3stage/3 stage extra/3 stage tower.unity
+03cfc4915c15d504a9ed85ecc404e607 UNRESOLVED; active dependency=False; refs=Assets/Settings/Renderer2D.asset
+8f96cd657dc40064aa21efcc7e50a2e7 UNRESOLVED; active dependency=False; refs=Assets/Settings/Renderer2D.asset
+5688ab254e4c0634f8d6c8e0792331ca UNRESOLVED; active dependency=False; refs=Assets/Settings/Renderer2D.asset
+57d7c4c16e2765b47a4d2069b311bffe UNRESOLVED; active dependency=False; refs=Assets/Settings/Renderer2D.asset
+53a11f4ebaebf4049b3638ef78dc9664 UNRESOLVED; active dependency=False; refs=Assets/Settings/Renderer2D.asset
+24ec0e140fb444a44ab96ee80844e18e UNRESOLVED; active dependency=False; refs=Assets/Settings/Renderer2D.asset
+e5c6678ed2aaa91408dd3df699057aae UNRESOLVED; active dependency=False; refs=Assets/Settings/Renderer2D.asset
+b2e16bcf98cee8f41b1ad366e8bd0d2b UNRESOLVED; active dependency=False; refs=Assets/에셋/33.controller
+6bf231871ddb55346896ee6d74c79d10 UNRESOLVED; active dependency=False; refs=Assets/에셋/33.controller
+f70555f144d8491a825f0804e09c671c UNRESOLVED; active dependency=False; refs=Assets/ImportedAsset/Hero Knight - Pixel Art/Demo/Demo.unity
+422f02fce7d26d64db30592a7bc12f4a UNRESOLVED; active dependency=False; refs=Assets/ImportedAsset/Hero Knight - Pixel Art/Environment/EnvironmentPalette_HeroKnight.prefab
+a67cf32ff8dc0dc488bbf3b3b01e3c20 UNRESOLVED; active dependency=False; refs=Assets/ImportedAsset/Hero Knight - Pixel Art/Sprites/HeroKnight_0.controller
+5d6c7274926941a4c8cf22a74e8b9adb UNRESOLVED; active dependency=False; refs=Assets/Player/Animation/attack3_0.controller
+3a1f985971ba3a9448d27d24015c73ae UNRESOLVED; active dependency=False; refs=Assets/Player/Animation/구 애니메이션/walk.anim, Assets/Player/Animation/구 애니메이션/걷기 5/walk.anim
+5571ed982a9bf4a459dbb47762003c9d UNRESOLVED; active dependency=False; refs=Assets/Player/Animation/구 애니메이션/walk.anim, Assets/Player/Animation/구 애니메이션/걷기 5/walk.anim
+dc792134ca5d19b4f9df5a3bd79f5b95 UNRESOLVED; active dependency=False; refs=Assets/Player/Animation/구 애니메이션/walk.anim, Assets/Player/Animation/구 애니메이션/걷기 5/walk.anim
+13500a3fe69743e4c9880825d38ad4ea UNRESOLVED; active dependency=False; refs=Assets/Player/Animation/구 애니메이션/walk.anim, Assets/Player/Animation/구 애니메이션/걷기 5/walk.anim
+065eea88ad4dbec48a5af396e9efd158 UNRESOLVED; active dependency=False; refs=Assets/Player/Animation/구 애니메이션/walk.anim, Assets/Player/Animation/구 애니메이션/걷기 5/walk.anim

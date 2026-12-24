@@ -2,7 +2,8 @@ using UnityEngine;
 
 public class Checkpoint : MonoBehaviour, IPlayerInteractable
 {
-    public bool CanInteract(PlayerInteraction player) => player != null;
+    public bool isActiveCheckpoint = false;
+    public bool CanInteract(PlayerInteraction player) => player != null && player.Respawn != null;
 
     public void Interact(PlayerInteraction player)
     {
@@ -19,6 +20,8 @@ public class Checkpoint : MonoBehaviour, IPlayerInteractable
         // own GameObject name is reused as the PlayerSpawner spawn point name (D-05).
         if (playerRespawn != null)
         {
+            foreach (var checkpoint in FindObjectsByType<Checkpoint>(FindObjectsSortMode.None)) checkpoint.isActiveCheckpoint = false;
+            isActiveCheckpoint = true;
             playerRespawn.UpdateCheckpoint(this.transform);
         }
         else

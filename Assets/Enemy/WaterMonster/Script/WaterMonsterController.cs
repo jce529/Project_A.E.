@@ -44,6 +44,9 @@ public class WaterMonsterController : BossController
     private bool _pendingEmpower;
     public bool HasPendingPhaseTransition => _pendingPhase > CurrentPhase || _pendingEmpower;
 
+    // 웅덩이 이동으로 VisionRange 밖에 나와도 전투를 유지한다.
+    protected override float LoseRange => 25f;
+
     [Header("Battle Area")]
     [SerializeField] private BoxCollider2D _battleAreaBounds;
     private bool _battleAreaDetached;

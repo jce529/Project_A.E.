@@ -53,6 +53,8 @@ namespace WaterMonster.Phase2
             _groundY = boss.transform.position.y;
             boss.PhaseEntered += OnPhaseEntered;
             IsActive = false;
+            // Rebinding an existing phase must restore the same state as phase entry.
+            if (boss.CurrentPhase >= 2) OnPhaseEntered(boss.CurrentPhase);
         }
 
         public void Unbind(WaterMonsterController boss)

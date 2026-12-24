@@ -1,0 +1,12 @@
+# F5_shake_1stage 1 stage 2026-12-24 오후 4:03:17
+31.373 RESULT P10-edge-return PASS | camera moved after 11.418u = 8.389 to screen centre + 3.029 past it (deadzone width 3), time at walk speed 5=2.284s
+37.681 RESULT P12-edge-bottom PASS | 2.5s settle: maxOffset=0.298 residual=0.000
+46.429 shake zone=False flag=False fps=60 realFps=60.385 max=0.260/0.216/0.255/0.217 lasts=0.223s (setting magnitude 0.3 duration 0.25)
+52.153 shake zone=False flag=False fps=144 realFps=144.423 max=0.260/0.234/0.213/0.268 lasts=0.230s (setting magnitude 0.3 duration 0.25)
+57.867 shake zone=False flag=False fps=-1 realFps=200.962 max=0.222/0.261/0.260/0.238 lasts=0.228s (setting magnitude 0.3 duration 0.25)
+62.871 flag=True
+62.871 RESULT P10-D15-lerp PASS | 0.5 nudge frames: 0.011@dt0.005 0.022@dt0.004 0.033@dt0.004 0.043@dt0.004 0.053@dt0.005 0.063@dt0.004 0.073@dt0.004 0.082@dt0.004 final=0.500
+68.614 shake zone=True flag=True fps=60 realFps=60.385 max=0.253/0.229/0.232/0.259 lasts=0.217s (setting magnitude 0.3 duration 0.25)
+74.342 shake zone=True flag=True fps=144 realFps=144.423 max=0.279/0.274/0.261/0.251 lasts=0.230s (setting magnitude 0.3 duration 0.25)
+80.049 shake zone=True flag=True fps=-1 realFps=216.154 max=0.255/0.289/0.242/0.258 lasts=0.223s (setting magnitude 0.3 duration 0.25)
+80.049 DONE

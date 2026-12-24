@@ -5570,7 +5570,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractableWall
   wallTilemap: {fileID: 518375663}
-  unlockDataKey: 
+  unlockDataKey:
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0

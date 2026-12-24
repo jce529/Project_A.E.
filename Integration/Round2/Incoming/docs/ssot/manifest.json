@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "project": "AQUA ECLIPSE",
+  "verifiedCommit": "ec03fd9510a7c5d59d3a8e4397896046c768245a",
+  "verifiedBranch": "주창은",
+  "includesWorkingTree": true,
+  "generatedAt": "2026-09-24T00:00:00+09:00",
+  "documents": [
+    {
+      "path": "docs/ssot/README.md",
+      "kind": "index",
+      "status": "editor-verification-required",
+      "evidence": ["ProjectSettings/EditorBuildSettings.asset"]
+    },
+    {
+      "path": "docs/ssot/flows/save-load-and-spawn.md",
+      "kind": "flow",
+      "status": "partial",
+      "evidence": ["Assets/SaveSystem/Script/SaveLoadManager.cs", "Assets/map/script/Checkpoint.cs", "Assets/map/script/PlayerSpawner.cs"]
+    },
+    {
+      "path": "docs/ssot/flows/scene-entry-and-transition.md",
+      "kind": "flow",
+      "status": "editor-verification-required",
+      "evidence": ["Assets/Script/MainMenuUI.cs", "Assets/Script/SlotSelectPanel.cs", "Assets/Script/OverwriteConfirmPanel.cs", "Assets/map/script/SignpostPortal.cs", "ProjectSettings/EditorBuildSettings.asset"]
+    },
+    {
+      "path": "docs/ssot/prefabs/player.md",
+      "kind": "prefab",
+      "status": "editor-verification-required",
+      "evidence": ["Assets/Player.prefab", "Assets/Player/Script/PlayerAttack.cs", "Assets/Player/Script/PlayerStats.cs"]
+    },
+    {
+      "path": "docs/ssot/systems/boss-combat.md",
+      "kind": "system",
+      "status": "partial",
+      "evidence": ["Assets/Enemy/NewBoss/Script/BossController.cs", "Assets/Enemy/Tutorial/TutorialBoss/TutorialBossController.cs", "Assets/Enemy/WaterMonster/Script/WaterMonsterController.cs", "Assets/Enemy/WaterSpirit/Script/SpiritStats.cs"]
+    },
+    {
+      "path": "docs/ssot/systems/player-runtime.md",
+      "kind": "system",
+      "status": "partial",
+      "evidence": ["Assets/Player.prefab", "Assets/Player/Script/PlayerController.cs", "Assets/Player/Script/PlayerStats.cs", "Assets/Player/Script/WaterController.cs"]
+    },
+    {
+      "path": "docs/ssot/systems/save-and-settings.md",
+      "kind": "system",
+      "status": "partial",
+      "evidence": ["Assets/SaveSystem/Script/SaveData.cs", "Assets/SaveSystem/Script/SaveLoadManager.cs", "Assets/SaveSystem/Script/SettingsData.cs", "Assets/Script/SlotSelectPanel.cs", "Assets/Script/OverwriteConfirmPanel.cs", "Packages/manifest.json"]
+    },
+    {
+      "path": "docs/ssot/systems/item-and-inventory.md",
+      "kind": "system",
+      "status": "partial",
+      "evidence": ["Assets/Item/Script/ItemData.cs", "Assets/Item/Script/IItem.cs", "Assets/Item/Script/WorldItem.cs", "Assets/Player/Script/Inventory.cs", "Assets/Item/Check.md", ".planning/phases/18-inventory-system-depends-on-phase-17/18-UAT.md"]
+    },
+    {
+      "path": "docs/ssot/systems/audio.md",
+      "kind": "system",
+      "status": "partial",
+      "branch": "20-audio-centralization",
+      "note": "Not yet merged into 주창은 — documents the pending next state.",
+      "evidence": ["Assets/Script/AudioManager.cs", "Assets/Script/PersistentManagers.cs", "Assets/Audio/Script/AudioCue.cs", "Assets/Audio/Resources/Master.mixer", "Assets/Audio/Check.md"]
+    }
+  ],
+  "unresolved": [
+    {
+      "subject": "PlayerAttack.attackBox",
+      "reason": "Player prefab serializes a null reference although basic attack instantiates this field.",
+      "evidence": ["Assets/Player.prefab", "Assets/Player/Script/PlayerAttack.cs"]
+    },
+    {
+      "subject": "Player health bounds",
+      "reason": "Player prefab maxHealth (400) exceeds maxTotalHealth (200); intent is not established by source.",
+      "evidence": ["Assets/Player.prefab", "Assets/Player/Script/PlayerStats.cs"]
+    },
+    {
+      "subject": "WaterMonster scene wiring",
+      "reason": "No current Unity scene or prefab references the WaterMonsterController script GUID.",
+      "evidence": ["Assets/Enemy/WaterMonster/Script/WaterMonsterController.cs"]
+    },
+    {
+      "subject": "Non-build scenes",
+      "reason": "Multiple scene assets exist outside the enabled EditorBuildSettings scene list.",
+      "evidence": ["ProjectSettings/EditorBuildSettings.asset"]
+    },
+    {
+      "subject": "Phase 14 main-menu slot UI wiring",
+      "reason": "Scripts compile, but MainMenu.unity does not yet serialize the required panel objects, references, and button callbacks.",
+      "evidence": ["Assets/Script/MainMenuUI.cs", "Assets/Script/SlotSelectPanel.cs", "Assets/Script/OverwriteConfirmPanel.cs", "Assets/SaveSystem/Check.md"]
+    },
+    {
+      "subject": "Inventory UI and keybindings",
+      "reason": "Inventory/WorldItem (Phase 17-19) are only exercisable via editor-only [ContextMenu] hooks. No screen UI or key input path exists yet; explicitly deferred to an unscheduled future UI phase (18-CONTEXT.md D-07).",
+      "evidence": ["Assets/Player/Script/Inventory.cs", ".planning/phases/18-inventory-system-depends-on-phase-17/18-CONTEXT.md"]
+    },
+    {
+      "subject": "Audio centralization branch merge",
+      "reason": "20-audio-centralization branch (AudioManager/Master.mixer/PersistentManagers audio ownership) is verified in isolation but not yet merged into 주창은; merge-time conflicts with SoundSettingsPanel.cs or SaveLoadManager.cs are unconfirmed.",
+      "evidence": ["Assets/Script/AudioManager.cs", "Assets/Player/Script/Menu/SoundSettingsPanel.cs"]
+    }
+  ]
+}

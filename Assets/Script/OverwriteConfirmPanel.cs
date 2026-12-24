@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.UI;
 using TMPro;
 
 public class OverwriteConfirmPanel : MonoBehaviour
@@ -16,6 +17,14 @@ public class OverwriteConfirmPanel : MonoBehaviour
 
     private int _pendingSlot = -1;
     private System.Action<int> _onConfirm;
+
+    private void Awake()
+    {
+        var focus = gameObject.AddComponent<MenuFocus>();
+        focus.onCancel = OnClickCancel;
+        // Enter 를 연달아 눌러 세이브를 지우지 않도록 취소를 먼저 고른다.
+        if (cancelButtonText != null) focus.first = cancelButtonText.GetComponentInParent<Button>(true);
+    }
 
     private void OnEnable()
     {

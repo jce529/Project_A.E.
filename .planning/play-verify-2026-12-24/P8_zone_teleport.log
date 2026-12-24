@@ -1,0 +1,5 @@
+# P8_zone_teleport 2026-12-24 오후 3:16:48
+14.239 RESULT P8-ColorPrison-normal PASS | during=4 after=0 list=0
+16.523 boss active after kill=False zones=4
+20.726 RESULT P8-ColorPrison-die PASS | during=4 after=0 list=0
+111.441 RESULT P8-teleport-natural FAIL | count=0 bad=0 elapsed=90.001 hidden=0.000 

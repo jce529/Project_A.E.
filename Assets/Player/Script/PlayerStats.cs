@@ -1,4 +1,4 @@
-﻿/*
+/*
  * Author: ariel oliveira [o.arielg@gmail.com]
  * Modified based on user feedback.
  * PlayerStats.cs: HP를 상속받아 플레이어 고유의 기능을 추가한 스크립트
@@ -72,7 +72,9 @@ public class PlayerStats : HP
         // Phase 12 (D-02): player-only camera jolt. Placed after the base damage handling so
         // the killing blow shakes too (D-03). No null guard on the singleton - that matches the
         // unguarded convention already used by CameraZoomTrigger and CameraBoundsTrigger.
-        CameraController.Instance.Shake();
+        CameraController.Instance?.Shake();
+        GetComponent<PlayerAnimator>()?.PlayHitAnimation();
+        GetComponent<PlayerAttack>()?.ResetComboState();
     }
     
 
@@ -124,5 +126,12 @@ public class PlayerStats : HP
         maxHealth = fixedMax;
         health = fixedMax;
         ClampHealth();
+    }
+    private void OnEnable() => DialogueManager.OnDialogueAction += HandleDialogueAction;
+    private void OnDisable() => DialogueManager.OnDialogueAction -= HandleDialogueAction;
+    private void HandleDialogueAction(string actionId)
+    {
+        if (actionId == "Heal_50") Heal(50);
+        else if (actionId == "Damage_10") TakeDamage(10);
     }
 }

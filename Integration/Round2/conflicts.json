@@ -1,0 +1,16 @@
+[
+  "Assets/Enemy/WaterMonster/Script/Phase2/PlayerAbsorb.cs",
+  "Assets/Enemy/WaterMonster/Script/Phase2/PuddlePool.cs",
+  "Assets/Enemy/WaterMonster/Script/Phase2/WaterPuddle.cs",
+  "Assets/Enemy/WaterMonster/Script/Phase3/PuddleExplosionController.cs",
+  "Assets/InputSystem_Actions.inputactions",
+  "Assets/Player.prefab",
+  "Assets/Player/Script/GameStateManager.cs",
+  "Assets/Player/Script/InputHandler.cs",
+  "Assets/SaveSystem/Check.md",
+  "Assets/Scenes/1 stage.unity",
+  "Assets/Scenes/2 stage/2 stage.unity",
+  "Assets/Scenes/Tutorial Map.unity",
+  "Assets/Script/AudioManager.cs",
+  "Assets/Script/EnvironmentManager.cs"
+]

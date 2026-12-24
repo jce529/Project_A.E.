@@ -1,0 +1,9 @@
+# KEYS 2026-12-24 오후 4:30:06 scene=Assets/Scenes/Tutorial Map.unity
+23.757 save dialog opened by F=False
+23.757 RESULT KEYS PASS | J=BasicAttack, K=Skill1, U=Skill2, I=SkillQ, O=Heal, L=DASH, LeftShift=RUN, E=-, R=-, Q=-, Digit1=-, X=-, F=Interact
+23.757 panel=PanelControls entries=Move#1/5,Move#2/5,Move#3/5,Move#4/5,Jump#0/1,Dash#0/1,Run#0/1,Inventory#0/1,BasicAttack#1/2,Skill_1#0/1,Skill_2#0/1,Heal#0/1,Action#0/1
+23.757 labels=Move:W,Move:S,Move:A,Move:D,Jump:Space,Dash:L,Run:Shift,Inventory:Tab,BasicAttack:J,Skill_1:K,Skill_2:U,Heal:O,Action:I
+23.757 labels after reset=Move:W,Move:S,Move:A,Move:D,Jump:Space,Dash:L,Run:Shift,Inventory:Tab,BasicAttack:J,Skill_1:K,Skill_2:U,Heal:O,Action:I
+23.757 RESULT P21-BUG011-reset PASS | errors on open=0 on reset=0 
+24.062 ts after close=1
+24.062 DONE

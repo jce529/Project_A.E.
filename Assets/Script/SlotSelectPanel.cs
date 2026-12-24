@@ -30,6 +30,8 @@ public class SlotSelectPanel : MonoBehaviour
 
     private Intent _intent = Intent.Load;
 
+    private void Awake() { gameObject.AddComponent<MenuFocus>().onCancel = OnClickBack; }
+
     public void OpenForLoad()
     {
         _intent = Intent.Load;

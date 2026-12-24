@@ -1,0 +1,14 @@
+# MENU_main 2026-12-24 오후 5:41:01 scene=Assets/Scenes/3stage/3 stage extra/3 stage tower.unity
+22.338 RESULT MM1-no-save-skips-load PASS | :Start_B>:Option_B>:Exit_B>:Option_B>:Start_B>:Start_B
+22.557 RESULT MM2-new-game-empty PASS | scene=Tutorial Map slot=0
+22.749 RESULT MM3-load-one-save PASS | :Start_B>:LoadGame_B>slot:SlotCard1>slot:SlotCard1>slot:BackButton>slot:SlotCard1>:LoadGame_B
+22.823 RESULT MM4-back-button PASS | :LoadGame_B>slot:SlotCard1>slot:BackButton>:LoadGame_B
+23.547 RESULT MM5-load-game PASS | scene=Tutorial Map slot=1
+23.667 RESULT MM6-triple-enter-keeps-save PASS | :Start_B>slot:SlotCard0>slot+over:CancelButton>slot:SlotCard0
+23.667 RESULT MM6b-file-untouched PASS | slot0 same
+23.809 RESULT MM7-esc-one-level PASS | slot:SlotCard0>slot:SlotCard1>slot:SlotCard2>slot+over:CancelButton>slot:SlotCard2>:Start_B>:Start_B
+23.925 RESULT MM8-overwrite-focus PASS | :Start_B>slot:SlotCard0>slot:SlotCard1>slot:SlotCard2>slot+over:CancelButton>slot+over:ConfirmButton
+24.108 RESULT MM9-overwrite-confirm PASS | scene=Tutorial Map slot=2
+24.108 RESULT MM10-errors PASS | 0 
+24.243 RESULT MM11-all-corrupt PASS | :Start_B>:LoadGame_B>slot:BackButton>slot:BackButton>:LoadGame_B
+24.243 DONE

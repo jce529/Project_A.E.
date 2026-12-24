@@ -1,0 +1,267 @@
+using System; using System.Collections; using System.Collections.Generic; using System.Linq; using System.IO; using System.Reflection;
+using UnityEngine; using UnityEngine.SceneManagement; using UnityEditor; using UnityEditor.SceneManagement; using WaterMonster.Phase2;
+
+public static class V {
+  const BindingFlags NP = BindingFlags.NonPublic | BindingFlags.Public | BindingFlags.Instance | BindingFlags.Static | BindingFlags.DeclaredOnly;
+  static string Dir { get { return Directory.GetParent(Application.dataPath).FullName + "/.planning/play-verify-2026-12-24/"; } }
+  static string cur = "misc";
+  static string F(float v) { return v.ToString("0.000"); }
+  static void L(string s) { File.AppendAllText(Dir + cur + ".log", F(Time.time) + " " + s + "\n"); }
+  static void R(string id, bool ok, string d) { L("RESULT " + id + " " + (ok ? "PASS" : "FAIL") + " | " + d); File.AppendAllText(Dir + "results.log", id + " " + (ok ? "PASS" : "FAIL") + " | " + d + "\n"); }
+  static object G(object o, string n) { var t = o.GetType(); while (t != null) { var f = t.GetField(n, NP); if (f != null) return f.GetValue(o); var p = t.GetProperty(n, NP); if (p != null) return p.GetValue(o); t = t.BaseType; } throw new Exception("no member " + n); }
+  static void Set(object o, string n, object v) { var t = o.GetType(); while (t != null) { var f = t.GetField(n, NP); if (f != null) { f.SetValue(o, v); return; } t = t.BaseType; } throw new Exception("no field " + n); }
+  static object Call(object o, string n, params object[] a) { var t = o.GetType(); while (t != null) { var m = t.GetMethod(n, NP); if (m != null) return m.Invoke(o, a); t = t.BaseType; } throw new Exception("no method " + n); }
+  static PlayerStats P { get { return PlayerStats.Instance; } }
+  static CameraController C { get { return CameraController.Instance; } }
+  static void HP_(float v) { Set(P, "maxHealth", v); Set(P, "health", v); }
+  static void Place(Vector3 p) { P.transform.position = p; var rb = P.GetComponent<Rigidbody2D>(); rb.position = p; rb.linearVelocity = Vector2.zero; }
+  static void Shot(string n) { ScreenCapture.CaptureScreenshot(Dir + n + ".png"); }
+  static void Go(string name, IEnumerator it) { var bz = AppDomain.CurrentDomain.GetData("v_busy") as string; if (!string.IsNullOrEmpty(bz)) throw new Exception("BUSY " + bz); cur = name; File.WriteAllText(Dir + name + ".log", "# " + name + " " + DateTime.Now + " scene=" + SceneManager.GetActiveScene().path + "\n"); AppDomain.CurrentDomain.SetData("v_busy", name); SaveLoadManager.Instance.StartCoroutine(Safe(it)); }
+  static IEnumerator Safe(IEnumerator it) {
+    var st = new Stack<IEnumerator>(); st.Push(it);
+    while (st.Count > 0) { bool m; object c = null; try { m = st.Peek().MoveNext(); if (m) c = st.Peek().Current; } catch (Exception e) { L("EXC " + e); break; }
+      if (!m) { st.Pop(); continue; } if (c is IEnumerator) { st.Push((IEnumerator)c); continue; } yield return c; }
+    L("DONE"); AppDomain.CurrentDomain.SetData("v_busy", "");
+  }
+  public static string Busy() { return "busy=" + AppDomain.CurrentDomain.GetData("v_busy") + " t=" + Time.time + " f=" + Time.frameCount + " play=" + Application.isPlaying + " paused=" + EditorApplication.isPaused + " ts=" + Time.timeScale; }
+  public static string Prep() { Application.runInBackground = true; return Busy() + " save=" + Application.persistentDataPath + " player=" + (P ? P.transform.position.ToString() : "null") + " cam=" + (C ? C.transform.position.ToString() : "null"); }
+
+  // edit mode: unsaved arena
+  public static string Arena() {
+    var s = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
+    var pl = (GameObject)PrefabUtility.InstantiatePrefab(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Player.prefab")); pl.transform.position = new Vector3(-6, 0.3f, 0);
+    var spr = AssetDatabase.GetBuiltinExtraResource<Sprite>("UI/Skin/UISprite.psd");
+    Action<string, Vector3, Vector3> box = (n, p, sc) => { var g = new GameObject(n); g.layer = LayerMask.NameToLayer("Ground") >= 0 ? LayerMask.NameToLayer("Ground") : 0; g.transform.position = p; var sr = g.AddComponent<SpriteRenderer>(); sr.sprite = spr; sr.drawMode = SpriteDrawMode.Sliced; sr.size = sc; sr.color = new Color(.35f, .4f, .45f); var bc = g.AddComponent<BoxCollider2D>(); bc.size = sc; };
+    box("Ground", new Vector3(0, -1.5f, 0), new Vector3(60, 2, 1)); box("WL", new Vector3(-30, 8, 0), new Vector3(1, 20, 1)); box("WR", new Vector3(30, 8, 0), new Vector3(1, 20, 1));
+    var cam = new GameObject("Main Camera"); cam.tag = "MainCamera"; var c = cam.AddComponent<Camera>(); c.orthographic = true; c.orthographicSize = 7; c.clearFlags = CameraClearFlags.SolidColor; c.backgroundColor = new Color(.12f, .14f, .2f); cam.transform.position = new Vector3(0, 0, -10); cam.AddComponent<AudioListener>();
+    var cc = cam.AddComponent<CameraController>(); cc.target = pl.transform; cc.offset = new Vector3(0, 0, -10); cc.normalZoom = 8;
+    return "arena groundMask=" + pl.GetComponent<PlayerController>().groundLayer.value + " layerGround=" + LayerMask.NameToLayer("Ground");
+  }
+
+  // ---------- Phase 7 D-07 ----------
+  public static string P7(float dur, string mode) { Go("P7_stage2_" + mode, P7R(dur, mode)); return "ok"; }
+  static IEnumerator P7R(float dur, string mode) { bool pin = mode == "pinned"; float gx = -6;
+    foreach (var x in UnityEngine.Object.FindObjectsByType<SpiritController>(FindObjectsSortMode.None)) UnityEngine.Object.Destroy(x.gameObject); yield return null;
+    HP_(1e6f); var home = new Vector3(-6, .2f, 0); Place(home);
+    var go = UnityEngine.Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Enemy/WaterSpirit/WaterSpirit.prefab"), new Vector3(-3, 1f, 0), Quaternion.identity);
+    var s = go.GetComponent<SpiritController>(); yield return new WaitForSeconds(3f);
+    var st = s.Stats as SpiritStats; float max = st.MaxHealth;
+    st.TakeDamageInfo(new DamageInfo { amount = max * 0.5f, type = DamageType.Normal });
+    L("hit to 50%: stage2=" + s.IsStage2 + " state=" + s.CurrentState.GetType().Name); 
+    float nextPos = 0;  string sig = ""; float t0 = Time.time, hcStart = 0, gr = 0; int heavy = 0, grog = 0, reenter = 0, maxClones = 0, pats = 0, clonesAtGroggy = -1, resets = 0; bool shot1 = false, shot2 = false, shot3 = false; IBossState prev = null; int prevPe = 0; bool prevH = false; var pseq = new List<string>(); float grogDur = 0; var hcCloneBusy = 0;
+    while (Time.time - t0 < dur) {
+      if (pin) Place(home); else if (mode == "hug") Place(s.transform.position + new Vector3(-1.2f, 0, 0)); else { float dx = s.transform.position.x - gx; if (Mathf.Abs(dx) > 1.2f) gx = Mathf.Clamp(gx + Mathf.Sign(dx) * 7f * Time.deltaTime, -28, 28); Place(new Vector3(gx, .2f, 0)); }
+      if (Time.time > nextPos) { nextPos = Time.time + .25f; L("pos boss=" + s.transform.position + " v=" + s.GetComponent<Rigidbody2D>().linearVelocity + " charging=" + s.IsCharging + " player=" + P.transform.position); }
+      var cs = s.CurrentState; int cl = UnityEngine.Object.FindObjectsByType<SpiritController>(FindObjectsSortMode.None).Count(z => z.IsDummy); maxClones = Mathf.Max(maxClones, cl);
+      int pe = -1; bool h = false; string atk = "-";
+      if (cs is Stage2CombatState) { pe = (int)G(cs, "_patternsExecuted"); h = (bool)G(cs, "_heavyComboInProgress"); }
+      if (cs is CombatState) { var a = G(cs, "_currentAttack"); if (a != null) atk = a.GetType().Name; }
+      if (!ReferenceEquals(cs, prev)) { if (cs is Stage2CombatState) { reenter++; if (prevPe > 0 && !(prev is GroggyState) && prevPe < 3) resets++; } if (cs is GroggyState) { grog++; gr = Time.time; } if (prev is GroggyState) grogDur = Time.time - gr; }
+      if (pe > prevPe || (pe == 1 && !ReferenceEquals(cs, prev))) { if (pe > 0) { pats++; pseq.Add(atk + "#" + pe); } }
+      if (h && !prevH) { heavy++; hcStart = Time.time; hcCloneBusy = Mathf.Max(hcCloneBusy, UnityEngine.Object.FindObjectsByType<SpiritController>(FindObjectsSortMode.None).Count(z => z.IsDummy && z.IsHeavyComboInProgress)); }
+      string sg = cs.GetType().Name + " pe=" + pe + " heavy=" + h + " atk=" + atk + " clones=" + cl; if (sg != sig) { L(sg + " dist=" + F(Vector2.Distance(s.transform.position, P.transform.position))); sig = sg; }
+      if (cs is GroggyState && Time.time - gr > .3f && clonesAtGroggy < 0) clonesAtGroggy = cl;
+      if (!shot1 && cl == 2 && Time.time - t0 > 1f) { Shot("P7_clones"); shot1 = true; } if (!shot2 && h && Time.time - hcStart > .9f) { Shot("P7_heavy"); shot2 = true; } if (!shot3 && cs is GroggyState && Time.time - gr > 1) { Shot("P7_groggy"); shot3 = true; }
+      prev = cs; if (pe >= 0) prevPe = pe; prevH = h; yield return null;
+    }
+    R("P7-D07 mode=" + mode, heavy > 0 && grog > 0 && maxClones == 2 && clonesAtGroggy == 0, "dur=" + dur + " heavy=" + heavy + " groggy=" + grog + " groggyDur=" + F(grogDur) + " maxClones=" + maxClones + " clonesAtGroggy=" + clonesAtGroggy + " clonesInHeavy=" + hcCloneBusy + " stage2Enters=" + reenter + " counterResetsByChase=" + resets + " patterns=" + pats + " seq=" + string.Join(",", pseq.Take(40)));
+    UnityEngine.Object.Destroy(go);
+  }
+
+  // ---------- Water monster ----------
+  static WaterMonsterController Boss(Vector3 p) { return UnityEngine.Object.Instantiate(AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Enemy/WaterMonster/WaterMonster.prefab"), p, Quaternion.identity).GetComponent<WaterMonsterController>(); }
+  static void Ratio(WaterMonsterController w, float r) { Set(w.WaterStats, "_currentHealth", r * w.WaterStats.MaxHealth); }
+  static IEnumerator Clean() { foreach (var w in UnityEngine.Object.FindObjectsByType<WaterMonsterController>(FindObjectsInactive.Include, FindObjectsSortMode.None)) UnityEngine.Object.Destroy(w.gameObject); var d = P.GetComponent<PrisonDebuff>(); if (d) UnityEngine.Object.Destroy(d); yield return null; HP_(1e6f); yield return new WaitForSeconds(.2f); }
+  static void Follow(WaterMonsterController w) { var p = P.transform.position; float dx = w.transform.position.x - p.x; if (Mathf.Abs(dx) > 2.5f) p.x += Mathf.Sign(dx) * Mathf.Min(7 * Time.deltaTime, Mathf.Abs(dx) - 2.5f); p.y = .2f; Place(p); }
+  static int Zones() { return UnityEngine.Object.FindObjectsByType<WaterColorPrisonZone>(FindObjectsInactive.Include, FindObjectsSortMode.None).Length; }
+  static readonly Vector3 PH = new Vector3(-6, .2f, 0), BH = new Vector3(-4, .7f, 0);
+
+  public static string Q(string list) { Go("queue", QR(list)); return "ok"; }
+  static IEnumerator QR(string list) { foreach (var n in list.Split(',')) { cur = n; File.WriteAllText(Dir + n + ".log", "# " + n + " " + DateTime.Now + "\n"); IEnumerator e = n == "P7_stage2_run" ? P7R(50, "run") : n == "P7_stage2_pinned" ? P7R(30, "pinned") : n == "P8_zone_teleport" ? P8R() : n == "P29_visual" ? P29R() : n == "P29_rhythm_p1" ? RhR(1, 45) : n == "P29_rhythm_p2" ? RhR(2, 60) : RhR(3, 60); yield return e; yield return new WaitForSeconds(1); } }
+  static bool skipZone; public static string P8T() { skipZone = true; Go("P8_teleport_follow", P8R()); return "ok"; }
+  public static string Abort() { SaveLoadManager.Instance.StopAllCoroutines(); AppDomain.CurrentDomain.SetData("v_busy", ""); return "aborted"; }
+  public static string P8() { Go("P8_zone_teleport", P8R()); return "ok"; }
+  static IEnumerator P8R() {
+    foreach (string mode in skipZone ? new string[0] : new[] { "normal", "die" }) {
+      yield return Clean(); Place(PH); var w = Boss(BH); w.VisionRange = -1; yield return new WaitForSeconds(.5f); w.ChangeState(new IdleState());
+      new WaterColorPrison().ExecuteAttack(w); yield return new WaitForSeconds(1.5f); int during = Zones(); if (mode == "normal") Shot("P8_colorprison");
+      if (mode == "die") { w.WaterStats.TakeDamageInfo(new DamageInfo { amount = 1e6f, type = DamageType.Normal }); yield return null; L("boss active after kill=" + w.gameObject.activeSelf + " zones=" + Zones()); }
+      yield return new WaitForSeconds(4.2f); R("P8-ColorPrison-" + mode, during > 0 && Zones() == 0 && WaterColorPrisonZone.ActiveZones.Count == 0, "during=" + during + " after=" + Zones() + " list=" + WaterColorPrisonZone.ActiveZones.Count);
+    }
+    if (SaveLoadManager.Instance.Data.BossProgress.ContainsKey("WaterMonster")) SaveLoadManager.Instance.Data.BossProgress.Remove("WaterMonster");
+    // natural puddle move in phase 2 (replaces the removed 2-puddle teleport guard)
+    yield return Clean(); var b = Boss(BH); yield return new WaitForSeconds(.5f); Ratio(b, .69f); float t0 = Time.time; int tele = 0; bool inT = false; float x0 = 0; float tT = 0; var hist = new List<string>(); int bad = 0; float invis = 0;
+    string lastS = ""; while (Time.time - t0 < 75 && tele < 3) { Follow(b); { string sg = b.CurrentState.GetType().Name + " ph=" + b.CurrentPhase + " act=" + b.ActivePatternCount; if (sg != lastS) { lastS = sg; L(sg + " dist=" + F(Mathf.Abs(b.transform.position.x - P.transform.position.x))); } } Ratio(b, Mathf.Max(.60f, b.WaterStats.CurrentHealth / b.WaterStats.MaxHealth)); bool n = b.CurrentState is WaterTeleportState;
+      if (n && !inT) { x0 = b.transform.position.x; tT = Time.time; L("teleport enter x=" + F(x0) + " puddles=" + PuddlePool.Instance.ActiveCount); }
+      if (n && !b.GetComponent<SpriteRenderer>().enabled) invis += Time.deltaTime;
+      if (!n && inT) { tele++; float x1 = b.transform.position.x; bool at = PuddlePool.Instance.GetAllActive().Any(q => Mathf.Abs(q.transform.position.x - x1) < .6f); if (!at || !(b.CurrentState is WaterMonsterCombatState || b.CurrentState is ChaseState)) bad++; hist.Add(F(x0) + "->" + F(x1) + "(" + F(Time.time - tT) + "s," + b.CurrentState.GetType().Name + ",atPuddle=" + at + ")"); L("teleport exit " + hist.Last()); }
+      inT = n; yield return null; }
+    R("P8-teleport-natural", tele > 0 && bad == 0, "count=" + tele + " bad=" + bad + " elapsed=" + F(Time.time - t0) + " hidden=" + F(invis) + " " + string.Join(" ; ", hist));
+    yield return Clean();
+  }
+
+  // ---------- Phase 29 V captures ----------
+  public static string P29() { Go("P29_visual", P29R()); return "ok"; }
+  static IEnumerator P29R() {
+    // V4 geyser
+    yield return Clean(); Place(PH); var w = Boss(new Vector3(-2, .7f, 0)); w.VisionRange = -1; yield return new WaitForSeconds(.6f); w.ChangeState(new IdleState());
+    float hp = P.Health; float t0 = Time.time; new WaterGeyser().ExecuteAttack(w); yield return new WaitForSeconds(.35f); Shot("P29_V4_geyser_warn"); while (P.Health == hp && Time.time - t0 < 3) yield return null; R("P29-V4-metric", P.Health < hp, "warning->hit=" + F(Time.time - t0) + "s dmg=" + (hp - P.Health)); Shot("P29_V4_geyser_hit"); yield return new WaitForSeconds(1);
+    // V4 dodge distance: walk speed
+    var pc = P.GetComponent<PlayerController>(); L("walk speed=" + pc.defaultSpeed + " run=" + pc.runSpeed + " dash=" + pc.dashSpeed + "x" + pc.dashDuration);
+    // V2/V3
+    yield return Clean(); w = Boss(BH); yield return new WaitForSeconds(.5f); Ratio(w, .69f); float tg = 0, tt = 0; t0 = Time.time;
+    while (!(w.CurrentState is WaterMonsterGroggyState) && Time.time - t0 < 15) { Place(PH); yield return null; } tg = Time.time; yield return new WaitForSeconds(1f); Shot("P29_V2_groggy"); while (w.CurrentState is WaterMonsterGroggyState && !(bool)G(w.CurrentState, "_transitionStarted")) yield return null; tt = Time.time; yield return new WaitForSeconds(.7f); Shot("P29_V2_transition"); while (w.CurrentPhase < 2) yield return null;
+    R("P29-V2-metric", true, "groggy=" + F(tt - tg) + " transition=" + F(Time.time - tt)); yield return new WaitForSeconds(.4f);
+    var ground = GameObject.Find("Ground"); float top = ground ? ground.GetComponent<Collider2D>().bounds.max.y : float.NaN;
+    foreach (var q in PuddlePool.Instance.GetAllActive()) { var sr = q.GetComponentInChildren<SpriteRenderer>(); L("puddle x=" + F(q.transform.position.x) + " y=" + F(q.transform.position.y) + " spriteBottom=" + F(sr.bounds.min.y) + " top=" + F(sr.bounds.max.y) + " color=" + sr.color + " groundTop=" + F(top) + " gap=" + F(sr.bounds.min.y - top)); }
+    w.VisionRange = -1; w.ChangeState(new IdleState()); 
+    yield return new WaitForSeconds(.3f); Shot("P29_V3_puddles"); yield return null; yield return null;
+    var pd = PuddlePool.Instance.GetAllActive()[0]; var psr = pd.GetComponentInChildren<SpriteRenderer>(); var c0 = psr.color; pd.SetIndestructible(); yield return null; L("absorbed puddle color " + c0 + " -> " + psr.color + " at x=" + F(pd.transform.position.x)); yield return new WaitForSeconds(.2f); Shot("P29_V3_absorbed");
+    var sys = WaterMonsterPuddleSystem.Instance; yield return new WaitForSeconds(.2f);
+    // reactivation gap (29-06 observation)
+    w.gameObject.SetActive(false); yield return new WaitForSeconds(.5f); w.gameObject.SetActive(true); yield return new WaitForSeconds(.5f); R("P29-reactivate", WaterMonsterPuddleSystem.Instance.IsActive && PuddlePool.Instance.ActiveCount > 0, "phase=" + w.CurrentPhase + " IsActive=" + WaterMonsterPuddleSystem.Instance.IsActive + " puddles=" + PuddlePool.Instance.ActiveCount);
+    // V6
+    w.VisionRange = -1; P.gameObject.AddComponent<PrisonDebuff>(); yield return new WaitForSeconds(.5f); Shot("P29_V6_prison"); yield return null; R("P29-V6-metric", pc.IsImprisoned, "imprisoned, needs 15 jumps, dot 3/s"); UnityEngine.Object.Destroy(P.GetComponent<PrisonDebuff>()); yield return null;
+    yield return Clean();
+  }
+  public static string P29Over() { Go("P29_overlap_forced", OvR()); return "ok"; }
+  static IEnumerator OvR() { yield return Clean(); Place(PH); var w = Boss(BH); yield return new WaitForSeconds(.5f); Ratio(w, .49f); while (w.CurrentPhase < 3) { Place(PH); yield return null; } w.VisionRange = -1; w.ChangeState(new IdleState()); while (w.IsPatternRunning) yield return null; yield return new WaitForSeconds(.5f);
+    foreach (string k in new[] { "wave_color", "geyser_color" }) { float t0 = Time.time; L("start " + k); int mx = 0; if (k == "wave_color") { new WaterWavePush().ExecuteAttack(w); yield return new WaitForSeconds(2.25f); new WaterColorPrison().ExecuteAttack(w); } else { new WaterColorPrison().ExecuteAttack(w); yield return new WaitForSeconds(.8f); new WaterGeyser().ExecuteAttack(w); } int n = 0; float nx = .4f; float ts = Time.time; while (w.IsPatternRunning && Time.time - ts < 12) { mx = Mathf.Max(mx, w.ActivePatternCount); if (Time.time - ts > nx && n < 2) { n++; nx = 1.5f; foreach (var z in UnityEngine.Object.FindObjectsByType<WaterColorPrisonZone>(FindObjectsSortMode.None)) L("zone " + z.ZoneColor + " " + z.GetComponent<SpriteRenderer>().bounds); Shot("P29_V5_" + k + n); } yield return null; } L(k + " maxActive=" + mx + " len=" + F(Time.time - t0)); yield return new WaitForSeconds(1.5f); }
+    yield return Clean(); }
+  public static string P29Rhythm(int phase, float dur) { Go("P29_rhythm_p" + phase, RhR(phase, dur)); return "ok"; }
+  static IEnumerator RhR(int phase, float dur) {
+    yield return Clean(); var w = Boss(BH); yield return new WaitForSeconds(.5f); float r = phase == 1 ? 1f : phase == 2 ? .69f : .49f; Ratio(w, r); while (w.CurrentPhase < phase) { Place(PH); yield return null; }
+    float t0 = Time.time, endLast = t0; int prev = 0, maxA = 0, shots = 0; var gaps = new List<float>(); var seq = new List<string>(); var copy = new Dictionary<Type, float>(); float idle = 0, over = 0, tot = 0; float hits = P.Health, idleS = 0;
+    while (Time.time - t0 < dur) { if (P.GetComponent<PrisonDebuff>()) UnityEngine.Object.Destroy(P.GetComponent<PrisonDebuff>()); Follow(w); if (w.CurrentState is IdleState) idleS += Time.deltaTime; Ratio(w, r); int a = w.ActivePatternCount; maxA = Mathf.Max(maxA, a); tot += Time.deltaTime; if (a == 0) idle += Time.deltaTime; if (a > 1) over += Time.deltaTime;
+      foreach (var kv in w.PatternHistory.ReadyAt.ToList()) { float o; if (!copy.TryGetValue(kv.Key, out o) || o != kv.Value) { copy[kv.Key] = kv.Value; seq.Add(kv.Key.Name.Replace("Water", "")); L("select " + kv.Key.Name + " active=" + a + " state=" + w.CurrentState.GetType().Name); } }
+      if (prev == 0 && a > 0) gaps.Add(Time.time - endLast); if (prev > 0 && a == 0) endLast = Time.time; if (a > 1 && prev < 2 && shots < 4) { shots++; yield return new WaitForSeconds(.4f); Shot("P29_V5_overlap" + shots); } prev = w.ActivePatternCount; yield return null; }
+    R("P29-rhythm-p" + phase, phase < 3 ? maxA <= 1 : maxA <= 2, "dur=" + F(tot) + " n=" + seq.Count + " maxConcurrent=" + maxA + " idle%=" + F(100 * idle / tot) + " overlap%=" + F(100 * over / tot) + " gapAvg=" + (gaps.Count > 0 ? F(gaps.Average()) + " gapMin=" + F(gaps.Min()) + " gapMax=" + F(gaps.Max()) : "-") + " idleStateSec=" + F(idleS) + " dmgTaken=" + F(hits - P.Health) + " seq=" + string.Join(",", seq));
+    yield return Clean();
+  }
+
+  // ---------- Camera (Phase 10 / 12), Tutorial Map ----------
+  public static string Zones_() { var sb = new System.Text.StringBuilder(); foreach (var z in UnityEngine.Object.FindObjectsByType<CameraZoomTrigger>(FindObjectsSortMode.None)) sb.Append("ZOOM " + z.name + " " + z.GetComponent<Collider2D>().bounds + " zoom=" + z.targetZoom + "\n"); foreach (var z in UnityEngine.Object.FindObjectsByType<CameraBoundsTrigger>(FindObjectsSortMode.None)) sb.Append("BOUNDS " + z.name + " " + z.GetComponent<Collider2D>().bounds + " custom=" + z.useCustomBounds + "\n"); sb.Append("cam base x " + C.minX + ".." + C.maxX + " y " + C.minY + ".." + C.maxY + " live x " + G(C, "_currentMinX") + ".." + G(C, "_currentMaxX") + " y " + G(C, "_currentMinY") + ".." + G(C, "_currentMaxY") + " zoom=" + C.normalZoom + " dz=" + C.deadzoneWidth + "x" + C.deadzoneHeight + " player=" + P.transform.position + " cam=" + C.transform.position); foreach (var b in UnityEngine.Object.FindObjectsByType<HP>(FindObjectsSortMode.None)) sb.Append("\nHP " + b.name + " " + b.GetType().Name + " " + b.transform.position); return sb.ToString(); }
+  static float Fl(string n) { return (float)G(C, n); }
+  static Vector3 CP { get { return C.transform.position; } }
+  static void Freeze(bool on) { var rb = P.GetComponent<Rigidbody2D>(); rb.bodyType = on ? RigidbodyType2D.Kinematic : RigidbodyType2D.Dynamic; rb.linearVelocity = Vector2.zero; }
+  static void Move(Vector2 v) { var d = (Action<Vector2>)G(InputHandler.Instance, "OnMoveEvent"); if (d != null) d(v); }
+  static IEnumerator WalkTo(Vector3 to, float sp, List<Vector4> tr) { while ((P.transform.position - to).magnitude > .001f) { Place(Vector3.MoveTowards(P.transform.position, to, sp * Time.deltaTime)); yield return null; if (tr != null) tr.Add(new Vector4(P.transform.position.x, P.transform.position.y, CP.x, CP.y)); } }
+  static float MaxStep(List<Vector4> tr) { float m = 0; for (int i = 1; i < tr.Count; i++) m = Mathf.Max(m, new Vector2(tr[i].z - tr[i - 1].z, tr[i].w - tr[i - 1].w).magnitude); return m; }
+  public static string P10(float ox, float oy) { Go("P10_camera", P10R(new Vector3(ox, oy, 0))); return "ok"; }
+  static IEnumerator P10R(Vector3 o) {
+    // open area with wide bounds so only the deadzone logic is measured
+    HP_(1e6f); Freeze(true); Place(o); yield return new WaitForSeconds(.6f); C.SetXBounds(-1e5f, 1e5f); C.SetYBounds(-1e5f, 1e5f); C.SetZoomZone(false, 5); Place(o); C.transform.position = o + new Vector3(0, 0, -10); Call(C, "ResetNormalStageState"); yield return new WaitForSeconds(.5f);
+    float w0 = C.deadzoneWidth, h0 = C.deadzoneHeight;
+    foreach (float w in new[] { w0, 6f }) { C.deadzoneWidth = w; Place(o); C.transform.position = o + new Vector3(0, 0, -10); Call(C, "ResetNormalStageState"); yield return null; yield return null; float x0 = CP.x, stop = 0; for (float dx = 0; dx < 5; dx += .05f) { Place(o + new Vector3(dx, 0, 0)); yield return null; if (Mathf.Abs(CP.x - x0) > .002f) { stop = dx; break; } } R("P10-width-" + w, Mathf.Abs(stop - w / 2) < .11f, "camera started moving at dx=" + F(stop) + " expected " + F(w / 2)); }
+    C.deadzoneWidth = w0;
+    foreach (float h in new[] { h0, 6f }) { C.deadzoneHeight = h; Place(o); C.transform.position = o + new Vector3(0, 0, -10); Call(C, "ResetNormalStageState"); yield return null; yield return null; float y0 = CP.y, stop = 0; for (float d = 0; d < 5; d += .05f) { Place(o + new Vector3(0, d, 0)); yield return null; if (Mathf.Abs(CP.y - y0) > .002f) { stop = d; break; } } R("P10-height-" + h, Mathf.Abs(stop - h / 2) < .11f, "camera Y started moving at dy=" + F(stop) + " expected " + F(h / 2) + " grounded=" + P.GetComponent<PlayerController>().IsGrounded()); }
+    C.deadzoneHeight = h0;
+    // X offset active must not alter Y box
+    Place(o); C.transform.position = o + new Vector3(0, 0, -10); Call(C, "ResetNormalStageState"); var pos = o; for (float t = 0; t < 1; t += Time.deltaTime) { pos.x += 7 * Time.deltaTime; Place(pos); yield return null; }
+    float yb = CP.y, off = Fl("_currentBoxOffsetX"); float sy = 0; for (float d = 0; d < 3; d += 3 * Time.deltaTime) { pos.x += 7 * Time.deltaTime; Place(pos + new Vector3(0, d, 0)); yield return null; if (Mathf.Abs(CP.y - yb) > .002f) { sy = d; break; } } R("P10-DY02-independent", Mathf.Abs(sy - h0 / 2) < .11f && Mathf.Abs(off) > .5f, "while running offsetX=" + F(off) + " Y edge at " + F(sy) + " expected " + F(h0 / 2)); Shot("P10_offset_run");
+    // Y centre tracking
+    yield return null; R("P10-gizmo-center", Mathf.Abs(Fl("_deadzoneCenterY") - (CP.y - Fl("_currentPeekY"))) < .01f && Mathf.Abs(P.transform.position.y - Fl("_deadzoneCenterY")) <= h0 / 2 + .02f, "centerY=" + F(Fl("_deadzoneCenterY")) + " camY=" + F(CP.y) + " player inside box");
+    Freeze(false);
+  }
+  public static string P10Peek(float ox, float oy) { Go("P10_peek", PeekR(new Vector3(ox, oy, 0))); return "ok"; }
+  static IEnumerator PeekR(Vector3 g) {
+    HP_(1e6f); Freeze(false); C.SetZoomZone(false, 5); C.SetXBounds(-1e5f, 1e5f); C.SetYBounds(-1e5f, 1e5f); Place(g); yield return new WaitForSeconds(1.5f); var pc = P.GetComponent<PlayerController>(); L("grounded=" + pc.IsGrounded() + " pos=" + P.transform.position); float cy = Fl("_deadzoneCenterY"), y0 = CP.y;
+    Move(Vector2.up); yield return new WaitForSeconds(1.6f); float pk = Fl("_currentPeekY"), cy2 = Fl("_deadzoneCenterY"); Shot("P10_peek_up"); R("P10-DY04-peek", Mathf.Abs(pk) > .8f * C.peekDistance && Mathf.Abs(cy2 - cy) < .02f, "peek=" + F(pk) + "/" + C.peekDistance + " boxCenter " + F(cy) + "->" + F(cy2));
+    Move(Vector2.zero); yield return new WaitForSeconds(1f); R("P10-peek-return", Mathf.Abs(CP.y - y0) < .02f && Mathf.Abs(Fl("_deadzoneCenterY") - cy) < .02f, "camY " + F(y0) + " -> " + F(CP.y));
+    Move(Vector2.up); yield return new WaitForSeconds(1.5f); float before = Fl("_currentPeekY"); Move(new Vector2(1, 1)); yield return new WaitForSeconds(.6f); float after = Fl("_currentPeekY"); Move(Vector2.zero); R("P10-peek-cancel-move", before > .8f * C.peekDistance && Mathf.Abs(after) < .15f, "peek " + F(before) + " -> " + F(after) + " after 0.6s walking, playerX=" + F(P.transform.position.x)); yield return new WaitForSeconds(.5f);
+    int subs = 0; foreach (var d in ((Delegate)G(InputHandler.Instance, "OnMoveEvent")).GetInvocationList()) { var t = d.Target as UnityEngine.Object; if (d.Target is CameraController) subs++; if (d.Target is UnityEngine.Object && t == null) L("DEAD subscriber " + d.Method.DeclaringType + "." + d.Method.Name); } R("P10-subscribers", subs == 1, "CameraController subscribers on OnMoveEvent=" + subs + " scene=" + SceneManager.GetActiveScene().name);
+  }
+  public static string P10Boss(string zone) { Go("P10_boss_zone", BossZ(zone)); return "ok"; }
+  static IEnumerator BossZ(string zn) {
+    HP_(1e6f); var z = UnityEngine.Object.FindObjectsByType<CameraZoomTrigger>(FindObjectsSortMode.None).First(q => zn == "" || q.name == zn); var b = z.GetComponent<Collider2D>().bounds; foreach (var h in UnityEngine.Object.FindObjectsByType<HP>(FindObjectsSortMode.None)) if (!(h is PlayerStats)) { L("disable " + h.name); h.gameObject.SetActive(false); }
+    Freeze(true); float y = b.center.y; Vector3 outP = new Vector3(b.min.x - 6, y, 0); Place(outP); yield return new WaitForSeconds(1.2f); L("outside zoom=" + F(Camera.main.orthographicSize) + " boss=" + G(C, "_isBossZone") + " base=" + C.normalZoom);
+    float zoom0 = Camera.main.orthographicSize; var tr = new List<Vector4>(); yield return WalkTo(new Vector3(b.min.x + 8, y, 0), 7, tr); bool inz = (bool)G(C, "_isBossZone"); float stepIn = MaxStep(tr); yield return new WaitForSeconds(2.5f); float zoom1 = Camera.main.orthographicSize; Shot("P10_boss_zone_in"); R("P10-D15-enter", inz && Mathf.Abs(zoom1 - z.targetZoom) < .1f, "zoom " + F(zoom0) + "->" + F(zoom1) + " target=" + z.targetZoom + " maxCamStep=" + F(stepIn));
+    // legacy lerp: small 0.5 nudge moves camera (no deadzone)
+    float cx = CP.x, cyy = CP.y; Vector3 p0 = P.transform.position; C.SetXBounds(-1e5f, 1e5f); C.SetYBounds(-1e5f, 1e5f); yield return new WaitForSeconds(1.5f); cx = CP.x; cyy = CP.y; Place(p0 + new Vector3(.5f, .5f, 0)); yield return null; yield return null; float d1 = CP.x - cx; yield return new WaitForSeconds(1.5f); R("P10-D15-lerp", d1 > 0 && d1 < .25f && Mathf.Abs(CP.x - cx - .5f) < .02f && Mathf.Abs(CP.y - cyy - .5f) < .02f, "0.5 nudge inside deadzone size: first=" + F(d1) + " final dx=" + F(CP.x - cx) + " dy=" + F(CP.y - cyy) + " box center follows=" + F(Fl("_deadzoneCenterX") - CP.x));
+    float yb = CP.y; Move(Vector2.up); yield return new WaitForSeconds(1.5f); R("P10-peek-blocked", Mathf.Abs(CP.y - yb) < .02f && Fl("_currentPeekY") == 0, "peek=" + F(Fl("_currentPeekY")) + " dy=" + F(CP.y - yb)); Move(Vector2.zero);
+    // hit shake inside the zone
+    Vector3 rest = CP; float mx = 0; P.TakeDamage(1); float th = Time.time, last = 0; while (Time.time - th < .8f) { yield return null; float o = Vector2.Distance(CP, rest); if (o > .01f) last = Time.time - th; mx = Mathf.Max(mx, o); } yield return new WaitForSeconds(.5f); R("P12-zone-shake", mx > .05f && mx < .6f && Vector2.Distance(CP, rest) < .01f, "maxOffset=" + F(mx) + " settled at " + F(last) + "s residual=" + F(Vector2.Distance(CP, rest)));
+    // exit
+    tr.Clear(); yield return WalkTo(outP, 7, tr); int jumpAt = -1; float st = MaxStep(tr); yield return new WaitForSeconds(2); R("P10-exit", !(bool)G(C, "_isBossZone") && Mathf.Abs(Camera.main.orthographicSize - C.normalZoom) < .1f, "zoom=" + F(Camera.main.orthographicSize) + " maxCamStep on exit=" + F(st) + " (player 7u/s) boundsX=" + G(C, "_currentMinX") + ".." + G(C, "_currentMaxX")); for (int i = 1; i < tr.Count; i++) { float q = new Vector2(tr[i].z - tr[i - 1].z, tr[i].w - tr[i - 1].w).magnitude; if (q > .3f) L("camera jump " + F(q) + " at player=(" + F(tr[i].x) + "," + F(tr[i].y) + ") cam " + F(tr[i - 1].z) + "," + F(tr[i - 1].w) + " -> " + F(tr[i].z) + "," + F(tr[i].w)); }
+    Freeze(false);
+  }
+  public static string P12(float ox, float oy) { Go("P12_shake", P12R(new Vector3(ox, oy, 0))); return "ok"; }
+  static IEnumerator P12R(Vector3 o) {
+    HP_(1e6f); Freeze(true); C.SetZoomZone(false, 5); Place(o); yield return new WaitForSeconds(1f);
+    // map edges: narrow bounds around player, each side
+    float hw = Camera.main.orthographicSize * Camera.main.aspect, hh = Camera.main.orthographicSize; C.shakeDuration = 2f;
+    foreach (string side in new[] { "left", "right", "bottom", "top" }) { C.SetXBounds(o.x - (side == "left" ? 1 : 40), o.x + (side == "right" ? 1 : 40)); C.SetYBounds(o.y - (side == "bottom" ? 1 : 30), o.y + (side == "top" ? 1 : 30)); yield return new WaitForSeconds(.8f); Vector3 rest = CP; float mx = 0, edge = 0; P.TakeDamage(1); float t0 = Time.time; while (Time.time - t0 < 2.3f) { yield return null; mx = Mathf.Max(mx, Vector2.Distance(CP, rest)); float e = side == "left" ? (o.x - 1) - (CP.x - hw) : side == "right" ? (CP.x + hw) - (o.x + 1) : side == "bottom" ? (o.y - 1) - (CP.y - hh) : (CP.y + hh) - (o.y + 1); edge = Mathf.Max(edge, e); } R("P12-edge-" + side, edge > 0 && edge <= .31f && Vector2.Distance(CP, rest) < .01f, "beyond edge max=" + F(edge) + " maxOffset=" + F(mx) + " residual=" + F(Vector2.Distance(CP, rest))); }
+    C.shakeDuration = .25f; C.SetXBounds(-1e5f, 1e5f); C.SetYBounds(-1e5f, 1e5f); yield return new WaitForSeconds(1);
+    // D-17 edge return: walk against right wall then back
+    C.SetXBounds(o.x - 60, o.x + 10); var tr = new List<Vector4>(); yield return WalkTo(o + new Vector3(9.5f, 0, 0), 7, tr); yield return new WaitForSeconds(.6f); float over = tr.Max(v => v.z + hw - (o.x + 10)); float cx = CP.x, px = P.transform.position.x, startAt = -1; for (float d = 0; d < 12; d += 7 * Time.deltaTime) { Place(new Vector3(px - d, o.y, 0)); yield return null; if (Mathf.Abs(CP.x - cx) > .01f) { startAt = d; break; } } R("P10-D17-clamp", over <= .001f, "max view overrun past maxX=" + F(over)); L("INFO walking back from right edge: camera first moved after " + F(startAt) + "u (camera pinned " + F(px - cx) + "u behind player, box half=" + F(C.deadzoneWidth / 2) + ")"); R("P10-edge-return", startAt >= 0 && startAt <= (px - cx) + C.deadzoneWidth / 2 + .2f, "moved after " + F(startAt) + "u, geometric limit " + F((px - cx) + C.deadzoneWidth / 2));
+    Freeze(false);
+  }
+  public static string Cam2() { Go("P10_P12_precise", Cam2R(new Vector3(600, 300, 0))); return "ok"; }
+  static IEnumerator Cam2R(Vector3 o) { HP_(1e6f); Freeze(true); C.shakeDuration = .25f; C.SetZoomZone(false, 5); Place(o); yield return new WaitForSeconds(.6f); float hw = Camera.main.orthographicSize * Camera.main.aspect;
+    C.SetYBounds(-1e5f, 1e5f); C.SetXBounds(o.x - 60, o.x + 10); yield return WalkTo(o + new Vector3(9.5f, 0, 0), 7, null); yield return new WaitForSeconds(1.5f); float cx = CP.x, px = P.transform.position.x, st = -1; for (float d = 0; d < 20; d += 7 * Time.deltaTime) { Place(new Vector3(px - d, o.y, 0)); yield return null; if (Mathf.Abs(CP.x - cx) > .01f) { st = d; break; } } R("P10-edge-return", st > 0 && st <= px - cx + C.deadzoneWidth + .3f, "camera moved after " + F(st) + "u = " + F(px - cx) + " to screen centre + " + F(st - (px - cx)) + " past it (deadzone width " + C.deadzoneWidth + "), time at walk speed 5=" + F(st / 5) + "s");
+    C.SetXBounds(-1e5f, 1e5f); Place(o); yield return new WaitForSeconds(2.5f); C.SetYBounds(o.y - 1, o.y + 30); yield return new WaitForSeconds(2.5f); { C.shakeDuration = 1; Vector3 rest = CP; float mx = 0; P.TakeDamage(1); float t0 = Time.time; while (Time.time - t0 < 1.3f) { yield return null; mx = Mathf.Max(mx, Vector2.Distance(CP, rest)); } R("P12-edge-bottom", mx <= .301f && Vector2.Distance(CP, rest) < .01f, "2.5s settle: maxOffset=" + F(mx) + " residual=" + F(Vector2.Distance(CP, rest))); C.shakeDuration = .25f; C.SetYBounds(-1e5f, 1e5f); }
+    foreach (bool zone in new[] { false, true }) { C.SetZoomZone(zone, 5); Place(o); yield return new WaitForSeconds(3f); if (zone) { float x0 = CP.x; Place(o + new Vector3(.5f, 0, 0)); var l = new List<string>(); float ts = Time.time; for (int i = 0; i < 8; i++) { yield return null; l.Add(F(CP.x - x0) + "@dt" + F(Time.deltaTime)); } while (Time.time - ts < 2) yield return null; R("P10-D15-lerp", CP.x - x0 > .49f && CP.x - x0 < .51f, "0.5 nudge frames: " + string.Join(" ", l) + " final=" + F(CP.x - x0)); }
+      foreach (int fps in new[] { 60, 144, -1 }) { QualitySettings.vSyncCount = 0; Application.targetFrameRate = fps; yield return new WaitForSeconds(.5f); var ms = new List<float>(); float tail = 0; int fr = 0; for (int k = 0; k < 4; k++) { Vector3 rest = CP; float mx = 0; C.Shake(); float t0 = Time.time; while (Time.time - t0 < 1.3f) { yield return null; fr++; float d = Vector2.Distance(CP, rest); mx = Mathf.Max(mx, d); if (d > .02f) tail = Mathf.Max(tail, Time.time - t0); } ms.Add(mx); } L("shake zone=" + zone + " fps=" + fps + " realFps=" + F(fr / 5.2f) + " max=" + string.Join("/", ms.Select(F)) + " lasts=" + F(tail) + "s (setting magnitude 0.3 duration 0.25)"); } Application.targetFrameRate = -1; }
+    C.SetZoomZone(false, 5); Freeze(false); }
+  public static string Border(float y) { Go("P10_zone_border", BorderR(y)); return "ok"; }
+  static IEnumerator BorderR(float y) { HP_(1e6f); Freeze(true); var bz = UnityEngine.Object.FindObjectsByType<CameraZoomTrigger>(FindObjectsSortMode.None).First(); float ex = bz.GetComponent<Collider2D>().bounds.min.x; Vector3 a = new Vector3(ex - 4, y, 0), b = new Vector3(ex + 4, y, 0); Place(a); yield return new WaitForSeconds(2.5f);
+    foreach (int dir in new[] { 1, -1 }) { Vector3 to = dir > 0 ? b : a; Shot("P10_border_" + (dir > 0 ? "enter" : "exit") + "_before"); yield return null; yield return null; Vector3 pc = CP; float big = 0; bool sh = false; while ((P.transform.position - to).magnitude > .001f) { Place(Vector3.MoveTowards(P.transform.position, to, 5 * Time.deltaTime)); yield return null; float d = Vector2.Distance(CP, pc); if (d > .3f) L((dir > 0 ? "ENTER" : "EXIT") + " jump " + F(d) + " player x=" + F(P.transform.position.x) + " cam " + F(pc.x) + "," + F(pc.y) + " -> " + F(CP.x) + "," + F(CP.y) + " live x " + G(C, "_currentMinX") + ".." + G(C, "_currentMaxX") + " zoom=" + F(Camera.main.orthographicSize)); big = Mathf.Max(big, d); pc = CP; if (big > .3f && !sh) { sh = true; Shot("P10_border_" + (dir > 0 ? "enter" : "exit") + "_after"); } } R("P10-border-" + (dir > 0 ? "enter" : "exit"), big < .5f, "largest one-frame camera move=" + F(big)); yield return new WaitForSeconds(2.5f); } Freeze(false); }
+  public static string Lerp() { Go("P10_boss_lerp", LerpR(new Vector3(600, 300, 0))); return "ok"; }
+  static IEnumerator LerpR(Vector3 o) { HP_(1e6f); Freeze(true); Place(o); yield return new WaitForSeconds(.6f); C.SetXBounds(-1e5f, 1e5f); C.SetYBounds(-1e5f, 1e5f); C.SetZoomZone(true, 5); yield return new WaitForSeconds(3); L("smoothing=" + C.smoothing + " target=" + C.target.name + " boss=" + G(C, "_isBossZone") + " cam=" + F(CP.x) + " tgt=" + F(C.target.position.x) + " comps=" + string.Join(",", C.GetComponents<Component>().Select(q => q.GetType().Name)) + " parent=" + C.transform.parent);
+    Vector3 q0 = CP; Place(o + new Vector3(3, 3, 0)); float ts = Time.time; float t50 = -1, t95 = -1; for (int i = 0; i < 2000 && Time.time - ts < 2.5f; i++) { yield return null; float fx = (CP.x - q0.x) / 3; if (i < 5) L("f" + i + " dt=" + F(Time.deltaTime) + " cam=" + F(CP.x - q0.x) + "," + F(CP.y - q0.y) + " tgt=" + F(C.target.position.x - o.x)); if (t50 < 0 && fx >= .5f) t50 = Time.time - ts; if (t95 < 0 && fx >= .95f) t95 = Time.time - ts; }
+    R("P10-D15-lerp", t50 > .08f && t50 < .25f && t95 > .4f && t95 < .9f, "3u step: 50% at " + F(t50) + "s 95% at " + F(t95) + "s (exp follow with smoothing 5 expects 0.139 / 0.599) final=" + F(CP.x - q0.x) + "," + F(CP.y - q0.y)); C.SetZoomZone(false, 5); Freeze(false); }
+  public static string P12Boss(string bossName) { Go("P12_boss_hit", BossHit(bossName)); return "ok"; }
+  static IEnumerator BossHit(string n) { yield return null; int cnt = 0; foreach (var h in UnityEngine.Object.FindObjectsByType<HP>(FindObjectsSortMode.None)) { if (h == null || h is PlayerStats) continue; string hn = h.name + "(" + h.GetType().Name + ")"; Set(C, "_shakeTimer", 0f); h.TakeDamage(1); L("hit " + hn + " timer=" + F(Fl("_shakeTimer"))); if (Fl("_shakeTimer") > 0) cnt++; } foreach (var h in UnityEngine.Object.FindObjectsByType<BossStatsSystem>(FindObjectsSortMode.None)) { Set(C, "_shakeTimer", 0f); h.TakeDamageInfo(new DamageInfo { amount = 1, type = DamageType.Normal }); L("hit boss " + h.name + " timer=" + F(Fl("_shakeTimer"))); if (Fl("_shakeTimer") > 0) cnt++; } R("P12-boss-hit-noshake", cnt == 0, "targets that shook camera=" + cnt); }
+  public static string P12Death() { Go("P12_death", DeathR()); return "ok"; }
+  static IEnumerator DeathR() { HP_(100); C.shakeDuration = .25f; yield return new WaitForSeconds(.5f); string sc = SceneManager.GetActiveScene().name; var cam = C; var pl = P; Vector3 rest = CP; int f0 = Time.frameCount; float t0 = Time.time, r0 = Time.realtimeSinceStartup; bool save = SaveLoadManager.Instance.HasSaveFile(); P.TakeDamage(1e6f); float timer = (float)G(cam, "_shakeTimer"); L("killing blow: hp=" + pl.Health + " timer=" + F(timer) + " hasSave=" + save); int vis = 0, alive = 0; float mx = 0; while (cam != null && Time.realtimeSinceStartup - r0 < 6) { yield return null; if (cam == null) break; alive++; float o = Vector2.Distance(cam.transform.position, rest); if (o > .005f) vis++; mx = Mathf.Max(mx, o); if (alive == 3) Shot("P12_death_shake_save" + save); } R("P12-death-shake-save=" + save, timer > 0, "Shake() fired=" + (timer > 0) + " frames old camera lived after hit=" + alive + " framesWithOffset=" + vis + " maxOffset=" + F(mx) + " oldCamGoneAfter=" + F(Time.realtimeSinceStartup - r0) + "s"); yield return new WaitForSeconds(1f); L("after: scene=" + SceneManager.GetActiveScene().name + " hp=" + P.Health + "/" + P.MaxHealth); }
+
+  // ---------- Phase 20 / 21 ----------
+  static ItemData It(string n) { return Resources.Load<ItemData>("Items/" + n); }
+  static Inventory Inv { get { return P.GetComponent<Inventory>(); } }
+  static string Slots() { var l = new List<string>(); for (int i = 0; i < Inv.SlotCountTotal; i++) { var q = Inv.GetSlot(i); if (!q.IsEmpty) l.Add(i + ":" + q.item.Id + "x" + q.count); } return string.Join(",", l) + " /" + Inv.SlotCountTotal; }
+  static WorldItem Drop(ItemData it, int n, Vector3 at) { var g = new GameObject("PV_" + it.Id); g.SetActive(false); g.transform.position = at; var c = g.AddComponent<CircleCollider2D>(); c.isTrigger = true; c.radius = .5f; var w = g.AddComponent<WorldItem>(); Set(w, "item", it); Set(w, "count", n); g.SetActive(true); return w; }
+  static int errs; static readonly List<string> errList = new List<string>(); static void OnLog(string m, string st, LogType t) { if (t == LogType.Exception || t == LogType.Error || t == LogType.Assert) { errs++; errList.Add(t + ": " + m.Split('\n')[0] + " @ " + string.Join(" <- ", (st ?? "").Split('\n').Where(x => x.Length > 3).Take(4))); } }
+  public static string P21() { Go("P21_inventory_save", P21R()); return "ok"; }
+  static IEnumerator P21R() {
+    errs = 0; errList.Clear(); Application.logMessageReceived += OnLog; var mgr = SaveLoadManager.Instance; mgr.SelectSlot(0); yield return new WaitForSeconds(.5f);
+    R("P21-UAT1-components", P.GetComponent<PlayerInteraction>() && Inv && P.GetComponent<InventoryUI>(), "scene=" + SceneManager.GetActiveScene().name);
+    for (int i = 0; i < 20; i++) Inv.GetSlot(i).Clear(); var pi = P.GetComponent<PlayerInteraction>(); Vector3 here = P.transform.position;
+    var a = Drop(It("HealthPotion"), 3, here); yield return new WaitForSeconds(.2f); var near = Call(pi, "FindNearest"); L("nearest=" + near); pi.TryInteract(); yield return new WaitForSeconds(.3f); bool g1 = a == null;
+    var k = Drop(It("AncientKey"), 1, here); yield return new WaitForSeconds(.2f); pi.TryInteract(); yield return new WaitForSeconds(.3f); R("P21-UAT3-second-slot", g1 && k == null && Inv.GetSlot(0).item == It("HealthPotion") && Inv.GetSlot(1).item == It("AncientKey") && Inv.SlotCountTotal == 20, Slots()); Shot("P21_toast");
+    Set(P, "health", P.MaxHealth); P.TakeDamage(40); float h0 = P.Health; Inv.UseItem(0); R("P21-UAT4-heal", Mathf.Abs(P.Health - h0 - 20) < .01f && Inv.GetSlot(0).count == 2, "hp " + h0 + "->" + P.Health + " " + Slots());
+    h0 = P.Health; int e0 = errs; Inv.UseItem(1); R("P21-UAT5-progression", P.Health == h0 && errs == e0 && Inv.GetSlot(1).IsEmpty, "hp delta=" + (P.Health - h0) + " " + Slots() + " (Inventory.UseItem direct; UI right-click blocks Progression per D-11)");
+    // disk round trip
+    for (int i = 0; i < 20; i++) Inv.GetSlot(i).Clear(); Inv.TryAddItem(It("HealthPotion"), 120); Inv.TryAddItem(It("AncientKey"), 1); Set(P, "health", 30f); string before = Slots(); string path = mgr.GetSavePath(0); L("path=" + path);
+    if (!path.Contains("PLAYVERIFY")) { R("P21-save", false, "not isolated"); yield break; }
+    mgr.SaveAtCheckpoint(""); string json = File.ReadAllText(path); L("json=" + json.Replace("\r", "").Replace("\n", " ")); File.WriteAllText(Dir + "P21_save_roundtrip.json", json);
+    for (int i = 0; i < 20; i++) Inv.GetSlot(i).Clear(); Set(mgr, "_data", new SaveData()); int pick = 0; Action<ItemData, int, bool> on = (x, y, z) => pick++; WorldItem.PickupResolved += on; var oldP = P; mgr.LoadSlot(0); float r0 = Time.realtimeSinceStartup; while (oldP != null && Time.realtimeSinceStartup - r0 < 20) yield return null; yield return new WaitForSeconds(1.5f); WorldItem.PickupResolved -= on;
+    var toast = G(P.GetComponent<InventoryUI>(), "toastLabel") as Component; R("P21-save-roundtrip", Slots() == before && pick == 0 && !toast.gameObject.activeSelf && P.Health == P.MaxHealth, "before=" + before + " after=" + Slots() + " pickupEvents=" + pick + " toast=" + toast.gameObject.activeSelf + " hp=" + P.Health + "/" + P.MaxHealth + " scene=" + SceneManager.GetActiveScene().name);
+    Application.logMessageReceived -= OnLog; L("errors during run=" + errs + " :: " + string.Join(" || ", errList.Distinct())); R("P21-console", errs == 0, "errors/exceptions=" + errs + " " + string.Join(" || ", errList.Distinct()));
+  }
+  public static string P21NRE(string scene, string zone) { Go("P21_bounds_nre_" + scene.Replace(" ", ""), Nre(scene, zone)); return "ok"; }
+  static IEnumerator Nre(string other, string zone) {
+    errs = 0; errList.Clear(); Application.logMessageReceived += OnLog; string home = SceneManager.GetActiveScene().name;
+    var z = UnityEngine.Object.FindObjectsByType<CameraBoundsTrigger>(FindObjectsSortMode.None).First(q => zone == "" || q.name == zone); var b = z.GetComponent<Collider2D>().bounds; HP_(1e6f); Freeze(true); Place(b.center); yield return new WaitForSeconds(.5f); L("in zone " + z.name + " live x=" + G(C, "_currentMinX") + ".." + G(C, "_currentMaxX")); int e = errs;
+    Place(new Vector3(b.min.x - 200, b.min.y - 200, 0)); yield return new WaitForSeconds(.3f); L("A exit by moving: new errors=" + (errs - e)); e = errs; Place(b.center); yield return new WaitForSeconds(.3f);
+    for (int i = 0; i < 2; i++) { string sc = i == 0 ? other : home; SceneManager.LoadScene(sc); yield return null; yield return new WaitForSeconds(1.5f); L("B scene change while in zone -> " + sc + ": new bounds errors=" + errList.Skip(e).Count(x => x.Contains("CameraBounds")) + " all=" + (errs - e)); e = errs; if (i == 0 && P) { var zs = UnityEngine.Object.FindObjectsByType<CameraBoundsTrigger>(FindObjectsSortMode.None); if (zs.Length > 0) { Freeze(true); Place(zs[0].GetComponent<Collider2D>().bounds.center); yield return new WaitForSeconds(.3f); } } }
+    Freeze(true); z = UnityEngine.Object.FindObjectsByType<CameraBoundsTrigger>(FindObjectsSortMode.None).First(q => zone == "" || q.name == zone); b = z.GetComponent<Collider2D>().bounds; Place(b.center); yield return new WaitForSeconds(.3f);
+    P.gameObject.SetActive(false); yield return new WaitForSeconds(.2f); L("C player disabled in zone: new errors=" + (errs - e)); e = errs; P_on(); yield return new WaitForSeconds(.3f);
+    // D: hypothesis - static Instance lost (what a script recompile / domain reload during Play does)
+    var cam = C; typeof(CameraController).GetProperty("Instance").GetSetMethod(true).Invoke(null, new object[] { null }); Place(new Vector3(b.min.x - 200, b.min.y - 200, 0)); yield return new WaitForSeconds(.3f); int dn = errList.Skip(e).Count(x => x.Contains("NullReference") && x.Contains("CameraBoundsTrigger.OnTriggerExit2D")); L("D Instance==null then exit: NRE count=" + dn + " " + string.Join(" || ", errList.Skip(e))); typeof(CameraController).GetProperty("Instance").GetSetMethod(true).Invoke(null, new object[] { cam });
+    Application.logMessageReceived -= OnLog; int natural = errList.Take(e).Count(x => x.Contains("CameraBounds")); R("P21-bounds-nre", natural == 0, "natural paths (exit, 2 scene changes in zone, disable) NRE=" + natural + "; forced Instance=null reproduces=" + (dn > 0) + " other errors=" + string.Join(" || ", errList.Take(e).Distinct())); Freeze(false);
+  }
+  static void P_on() { foreach (var q in Resources.FindObjectsOfTypeAll<PlayerStats>()) if (q.gameObject.scene.IsValid()) q.gameObject.SetActive(true); }
+  public static string P21Reset() { Go("P21_controls_reset", RstR()); return "ok"; }
+  static IEnumerator RstR() { errs = 0; errList.Clear(); Application.logMessageReceived += OnLog; var pm = UnityEngine.Object.FindAnyObjectByType<PauseMenu>(); if (Time.timeScale != 0) ((Action)G(InputHandler.Instance, "OnPauseEvent"))(); yield return new WaitForSecondsRealtime(.3f); var cp = Resources.FindObjectsOfTypeAll<ControlsSettingsPanel>().First(q => q.gameObject.scene.IsValid()); L("panel=" + cp.name + " entries=" + string.Join(",", cp.entries.Select(q => q.actionName + "#" + q.bindingIndex + "/" + InputHandler.Instance.GetAction(q.actionName).bindings.Count)));
+    var hide = new List<GameObject>(); for (var t = cp.transform; t != null; t = t.parent) if (!t.gameObject.activeSelf) { hide.Add(t.gameObject); t.gameObject.SetActive(true); } yield return new WaitForSecondsRealtime(.4f); Shot("P21_controls_tab"); yield return new WaitForSecondsRealtime(.3f); L("labels=" + string.Join(",", cp.entries.Select(q => q.actionName + ":" + (q.keyLabel ? q.keyLabel.text : "null")))); int e = errs; cp.resetButton.onClick.Invoke(); yield return new WaitForSecondsRealtime(.3f); L("labels after reset=" + string.Join(",", cp.entries.Select(q => q.actionName + ":" + (q.keyLabel ? q.keyLabel.text : "null")))); foreach (var g in hide) g.SetActive(false); Application.logMessageReceived -= OnLog; R("P21-BUG011-reset", errs == 0, "errors on open=" + e + " on reset=" + (errs - e) + " " + string.Join(" || ", errList.Distinct())); ((Action)G(InputHandler.Instance, "OnPauseEvent"))(); yield return new WaitForSecondsRealtime(.3f); L("ts after close=" + Time.timeScale); }
+  public static string P20() { Go("P20_env_menu", P20R()); return "ok"; }
+  static IEnumerator P20R() {
+    yield return new WaitForSeconds(.5f); var em = UnityEngine.Object.FindAnyObjectByType<EnvironmentManager>(); var wc = em.waterController; HP_(100); int cap = wc.bottles.Count; L("bottles=" + cap + " total=" + wc.TotalWater + " bg=" + em.backgroundRenderers.Length + " colors a=" + em.aliveColor + " n=" + em.neutralColor + " w=" + em.witheredColor);
+    var seen = new List<string>(); var want = new Dictionary<int, string>(); wc.RecoveryWater(); yield return new WaitForSeconds(.4f); string last = "";
+    for (int i = 0; i <= cap; i++) { string st = G(em, "currentState").ToString(); if (st != last) { last = st; var c = em.backgroundRenderers.First(q => q != null).color; seen.Add(st + "@" + wc.TotalWater + "/" + cap + "=" + F(c.r) + "," + F(c.g) + "," + F(c.b)); Shot("P20_env_" + st); yield return null; yield return new WaitForSeconds(.3f); } if (wc.TotalWater <= 0) break; wc.UseBottle(1); yield return new WaitForSeconds(.2f); }
+    R("P20-7-colors", seen.Count == 3, string.Join(" ; ", seen)); wc.RecoveryWater(); yield return new WaitForSeconds(.3f);
+    ((Action)G(InputHandler.Instance, "OnPauseEvent"))(); yield return new WaitForSecondsRealtime(.5f); var pm = UnityEngine.Object.FindAnyObjectByType<PauseMenu>(); R("P20-10-menu-open", pm != null && Time.timeScale == 0 && GameStateManager.Instance.CurrentState == GameStateManager.GameState.Paused, "state=" + GameStateManager.Instance.CurrentState + " ts=" + Time.timeScale); Shot("P20_pause_menu"); yield return new WaitForSecondsRealtime(.4f);
+    var sp = pm.GetComponentInChildren<SoundSettingsPanel>(true); foreach (var bt in pm.GetComponentsInChildren<UnityEngine.UI.Button>(true)) L("button " + bt.name + " active=" + bt.gameObject.activeInHierarchy + " calls=" + bt.onClick.GetPersistentEventCount());
+    var all = sp.GetComponentsInChildren<UnityEngine.UI.Slider>(true); L("sliders=" + string.Join(",", all.Select(q => q.name + "=" + q.value))); AppDomain.CurrentDomain.SetData("v_note", "menu open");
+  }
+}

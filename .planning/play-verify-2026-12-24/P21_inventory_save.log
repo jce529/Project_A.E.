@@ -1,0 +1,12 @@
+# P21_inventory_save 2026-12-24 오후 3:32:27 scene=Assets/Scenes/Tutorial Map.unity
+252.885 RESULT P21-UAT1-components PASS | scene=Tutorial Map
+253.087 nearest=PV_health_potion_01 (WorldItem)
+253.894 RESULT P21-UAT3-second-slot PASS | 0:health_potion_01x3,1:ancient_key_01x1 /20
+253.894 RESULT P21-UAT4-heal PASS | hp 60->80 0:health_potion_01x2,1:ancient_key_01x1 /20
+253.894 RESULT P21-UAT5-progression PASS | hp delta=0 0:health_potion_01x2 /20 (Inventory.UseItem direct; UI right-click blocks Progression per D-11)
+253.894 path=C:/Users/chang/AppData/LocalLow/DefaultCompany/AQUA ECLIPSE PLAYVERIFY\save.json
+253.894 json={   "SaveVersion": 3,   "SceneName": "Tutorial Map",   "SpawnPointName": "",   "PlayerStats": {     "MaxHealth": 100.0,     "MaxTotalHealth": 200.0   },   "BossProgress": {},   "MapGimmickState": {},   "Items": [     {       "itemId": "health_potion_01",       "count": 99     },     {       "itemId": "health_potion_01",       "count": 21     },     {       "itemId": "ancient_key_01",       "count": 1     }   ] }
+255.543 RESULT P21-save-roundtrip PASS | before=0:health_potion_01x99,1:health_potion_01x21,2:ancient_key_01x1 /20 after=0:health_potion_01x99,1:health_potion_01x21,2:ancient_key_01x1 /20 pickupEvents=0 toast=False hp=100/100 scene=Tutorial Map
+255.543 errors during run=0 :: 
+255.543 RESULT P21-console PASS | errors/exceptions=0 
+255.543 DONE

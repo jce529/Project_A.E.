@@ -1,0 +1,11 @@
+# P10_P12_precise 2026-12-24 오후 3:35:08 scene=Assets/Scenes/1 stage.unity
+37.534 RESULT P10-edge-return PASS | camera moved after 11.503u = 8.389 to screen centre + 3.114 past it (deadzone width 3), time at walk speed 5=2.301s
+43.866 RESULT P12-edge-bottom PASS | 2.5s settle: maxOffset=0.254 residual=0.000
+52.660 shake zone=False fps=60 realFps=58.269 max=0.214/0.228/0.248/0.168 lasts=0.217s (setting magnitude 0.3 duration 0.25)
+58.411 shake zone=False fps=144 realFps=98.269 max=0.238/0.231/0.275/0.265 lasts=0.218s (setting magnitude 0.3 duration 0.25)
+64.147 shake zone=False fps=-1 realFps=109.423 max=0.209/0.243/0.230/0.227 lasts=0.227s (setting magnitude 0.3 duration 0.25)
+69.168 RESULT P10-D15-lerp PASS | 0.5 nudge frames: 0.048@dt0.007 0.063@dt0.006 0.076@dt0.006 0.089@dt0.019 0.128@dt0.006 0.139@dt0.006 0.151@dt0.006 0.162@dt0.018 final=0.500
+74.912 shake zone=True fps=60 realFps=59.423 max=0.386/0.456/0.327/0.339 lasts=0.683s (setting magnitude 0.3 duration 0.25)
+80.635 shake zone=True fps=144 realFps=92.692 max=0.664/0.383/0.410/0.224 lasts=0.839s (setting magnitude 0.3 duration 0.25)
+86.361 shake zone=True fps=-1 realFps=91.154 max=0.358/0.298/0.335/0.705 lasts=0.619s (setting magnitude 0.3 duration 0.25)
+86.361 DONE

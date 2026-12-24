@@ -1,0 +1,61 @@
+# INV_regression 2026-12-24 오후 6:23:43 scene=Assets/Scenes/Tutorial Map.unity
+5.541 SCENE Assets/Scenes/2 stage/2 stage.unity appFocus=True win=GameView
+6.568 RESULT I1-open PASS | cur=0 frame=True detail=체력 물약 x3
+6.568 RESULT I2-visit-20 PASS | 0,1,2,3,4,9,8,7,6,5,10,11,12,13,14,19,18,17,16,15
+6.568 RESULT I2b-empty-detail PASS | sel=-1 detail=[]
+6.568 RESULT I2c-same-column PASS | 11,6,1,6
+6.568 RESULT I3-key-not-used PASS | count=2 detail=고대의 열쇠 x2
+6.568 RESULT I4-potion PASS | count 3>2>1 hp 40>60>80 detail=체력 물약 x1
+6.568 RESULT I5-last-one-empties PASS | count=0 cur=0 sel=-1
+6.568 RESULT I6-mouse-rules PASS | rclick other: count=3 sel=0/0; rclick again: 2; lclick: 2; lclick empty: sel=0/0; lclick key: sel=1/1 count=2
+7.616 RESULT I7-close-no-attack PASS | closed=True attacks inside=0 at close=0 after=0 J outside=1 items same=True
+8.647 RESULT I8-reopen-esc PASS | reopen at=1 pauseOpen=False sel=null
+8.647 RESULT I9-errors PASS | 0 
+9.660 SCENE Assets/Scenes/3stage/3 stage main.unity appFocus=True win=GameView
+10.680 RESULT I1-open PASS | cur=0 frame=True detail=체력 물약 x3
+10.680 RESULT I2-visit-20 PASS | 0,1,2,3,4,9,8,7,6,5,10,11,12,13,14,19,18,17,16,15
+10.680 RESULT I2b-empty-detail PASS | sel=-1 detail=[]
+10.680 RESULT I2c-same-column PASS | 11,6,1,6
+10.680 RESULT I3-key-not-used PASS | count=2 detail=고대의 열쇠 x2
+10.680 RESULT I4-potion PASS | count 3>2>1 hp 40>60>80 detail=체력 물약 x1
+10.680 RESULT I5-last-one-empties PASS | count=0 cur=0 sel=-1
+10.680 RESULT I6-mouse-rules PASS | rclick other: count=3 sel=0/0; rclick again: 2; lclick: 2; lclick empty: sel=0/0; lclick key: sel=1/1 count=2
+11.731 RESULT I7-close-no-attack PASS | closed=True attacks inside=0 at close=0 after=0 J outside=1 items same=True
+12.759 RESULT I8-reopen-esc PASS | reopen at=1 pauseOpen=False sel=null
+12.759 RESULT I9-errors PASS | 0 
+12.785 RESULT M1-open PASS | selected=TabGame frame=True ts=0
+12.785 RESULT M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+12.785 RESULT M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+12.785 RESULT M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+12.785 RESULT M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+12.785 RESULT M3-lost-selection PASS | restored=TabGraphics
+12.785 RESULT M4-toggle PASS | True->False->True
+12.785 RESULT M5-slider PASS | 1->0.9
+12.808 RESULT M6-resume PASS | open=False ts=1 attacks=0 sel=null
+12.838 RESULT M7-reopen PASS | reopen=True afterClose=null
+12.838 RESULT M8-errors PASS | 0 
+13.922 SCENE Assets/Scenes/Tutorial Map.unity appFocus=True win=GameView
+13.940 RESULT M1-open PASS | selected=TabGame frame=True ts=0
+13.940 RESULT M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+13.940 RESULT M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+13.940 RESULT M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+13.940 RESULT M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+13.940 RESULT M3-lost-selection PASS | restored=TabGraphics
+13.940 RESULT M4-toggle PASS | True->False->True
+13.940 RESULT M5-slider PASS | 1->0.9
+13.962 RESULT M6-resume PASS | open=False ts=1 attacks=0 sel=null
+13.989 RESULT M7-reopen PASS | reopen=True afterClose=null
+13.989 RESULT M8-errors PASS | 0 
+14.149 RESULT MM1-no-save-skips-load PASS | :Start_B>:Option_B>:Exit_B>:Option_B>:Start_B>:Start_B
+14.278 RESULT MM2-new-game-empty PASS | scene=Tutorial Map slot=0
+14.467 RESULT MM3-load-one-save PASS | :Start_B>:LoadGame_B>slot:SlotCard1>slot:SlotCard1>slot:BackButton>slot:SlotCard1>:LoadGame_B
+14.547 RESULT MM4-back-button PASS | :LoadGame_B>slot:SlotCard1>slot:BackButton>:LoadGame_B
+15.228 RESULT MM5-load-game PASS | scene=Tutorial Map slot=1
+15.349 RESULT MM6-triple-enter-keeps-save PASS | :Start_B>slot:SlotCard0>slot+over:CancelButton>slot:SlotCard0
+15.349 RESULT MM6b-file-untouched PASS | slot0 same
+15.490 RESULT MM7-esc-one-level PASS | slot:SlotCard0>slot:SlotCard1>slot:SlotCard2>slot+over:CancelButton>slot:SlotCard2>:Start_B>:Start_B
+15.604 RESULT MM8-overwrite-focus PASS | :Start_B>slot:SlotCard0>slot:SlotCard1>slot:SlotCard2>slot+over:CancelButton>slot+over:ConfirmButton
+15.721 RESULT MM9-overwrite-confirm PASS | scene=Tutorial Map slot=2
+15.721 RESULT MM10-errors PASS | 0 
+15.854 RESULT MM11-all-corrupt PASS | :Start_B>:LoadGame_B>slot:BackButton>slot:BackButton>:LoadGame_B
+15.854 DONE

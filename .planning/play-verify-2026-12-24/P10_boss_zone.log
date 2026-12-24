@@ -1,0 +1,15 @@
+# P10_boss_zone 2026-12-24 오후 3:27:53 scene=Assets/Scenes/Tutorial Map.unity
+54.752 disable Tutorial Boss
+54.752 disable Enemy (1)
+54.752 disable Enemy
+54.752 disable Enemy (1)
+54.752 disable Enemy
+55.955 outside zoom=5.000 boss=False base=5
+60.460 RESULT P10-D15-enter PASS | zoom 5.000->7.000 target=7 maxCamStep=18.198
+63.472 RESULT P10-D15-lerp FAIL | 0.5 nudge inside deadzone size: first=0.500 final dx=0.498 dy=0.500 box center follows=0.000
+64.976 RESULT P10-peek-blocked PASS | peek=0.000 dy=0.000
+66.279 RESULT P12-zone-shake PASS | maxOffset=0.564 settled at 0.800s residual=0.001
+70.354 RESULT P10-exit PASS | zoom=5.000 maxCamStep on exit=12.913 (player 7u/s) boundsX=125..278.0573
+70.354 camera jump 12.913 at player=(278.492,-35.893) cam 278.526,-33.892 -> 265.613,-33.893
+70.354 camera jump 1.002 at player=(277.917,-35.913) cam 265.613,-33.912 -> 265.661,-34.913
+70.354 DONE

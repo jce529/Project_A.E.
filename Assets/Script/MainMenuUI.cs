@@ -34,6 +34,7 @@ public class MainMenuUI : MonoBehaviour
         }
 
         if (slotSelectPanel != null) slotSelectPanel.gameObject.SetActive(false);
+        GetComponentInParent<Canvas>().gameObject.AddComponent<MenuFocus>();
     }
 
     public void OnClickStart()

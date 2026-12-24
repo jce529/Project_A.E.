@@ -24,6 +24,7 @@ namespace TutorialBoss
     //   - 그로기 진입 시 코어가 바닥으로 서서히 이동 → 플레이어 타격 기회
     //   - 일정 시간 후 코어 복귀 → Idle 상태 반환
     // ════════════════════════════════════════════════════════════════════════
+    [RequireComponent(typeof(Animator))]
     public class TutorialBossController : BossController
     {
         // ─── 코어(Core) 설정 ─────────────────────────────────────────────

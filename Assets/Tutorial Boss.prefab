@@ -129,7 +129,7 @@ Animator:
   m_WriteDefaultValuesOnDisable: 0
 --- !u!212 &3402858002602246539
 SpriteRenderer:
-  serializedVersion: 2
+  serializedVersion: 3
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -186,6 +186,7 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+  m_BlendShapeWeights: []
 --- !u!50 &7526650214145458910
 Rigidbody2D:
   serializedVersion: 5
@@ -239,6 +240,19 @@ MonoBehaviour:
   GroggyDuration: 5
   GroggyExitDuration: 1
   WallToUnlock: {fileID: 0}
+  ClearPanel: {fileID: 0}
+  PlayerWidth: 1
+  TentacleStabRangeMultiplier: 3
+  GroundTentacleRangeMultiplier: 3
+  StationaryTimeThreshold: 2
+  StationaryPositionTolerance: 0.1
+  PostAttackIdleTime: 2
+  TentacleStabCooldown: 8
+  GroundTentacleCooldown: 5
+  GroundTentacleActiveDuration: 1.5
+  TentacleStabActiveDuration: 2.8
+  GroggyThresholdHigh: 0.7
+  GroggyThresholdLow: 0.3
   WarningPrefab: {fileID: 4935640377513877657, guid: 8fac1cae430952044b4cb8e3f4ded8da, type: 3}
   SwipePrefab: {fileID: 8838308761599176718, guid: f4ae34ceef7738b4494ec7f5404e8e32, type: 3}
   RootSpikePrefab: {fileID: 4446929118528578318, guid: 808d85be2bd30df4c8d2f78489bc2bb1, type: 3}

@@ -1,0 +1,144 @@
+warning CS1701: Assuming assembly reference 'netstandard, Version=2.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51' used by 'Newtonsoft.Json' matches identity 'netstandard, Version=2.1.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51' of 'netstandard', you may need to supply runtime policy
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterMonster\Script\WaterMonsterStats.cs(17,18): warning CS0108: 'WaterMonsterStats.CurrentHealth' hides inherited member 'BossStatsSystem.CurrentHealth'. Use the new keyword if hiding was intended.
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\Tutorial\TutorialBoss\TutorialBossController.cs(160,22): warning CS0114: 'TutorialBossController.Start()' hides inherited member 'BossController.Start()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\Tutorial\TutorialBoss\TutorialBossController.cs(325,22): warning CS0114: 'TutorialBossController.OnDestroy()' hides inherited member 'BossController.OnDestroy()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\Tutorial\WoodBoss\BossController\WoodBossController.cs(34,18): warning CS0114: 'WoodBossController.Start()' hides inherited member 'BossController.Start()'. To make the current member override that implementation, add the override keyword. Otherwise add the new keyword.
+
+D:\Projeect_A.E_Merged_20261121\Assets\Camera\Script\CameraBoundsTrigger.cs(60,24): warning CS0618: 'Object.FindObjectsOfType<T>()' is obsolete: 'Object.FindObjectsOfType has been deprecated. Use Object.FindObjectsByType instead which lets you decide whether you need the results sorted or not.  FindObjectsOfType sorts the results by InstanceID but if you do not need this using FindObjectSortMode.None is considerably faster.'
+
+D:\Projeect_A.E_Merged_20261121\Assets\DialogueSystem\DialogueView.cs(59,21): warning CS0618: 'Object.FindObjectOfType<T>()' is obsolete: 'Object.FindObjectOfType has been deprecated. Use Object.FindAnyObjectByType instead.'
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Checkpoint.cs(23,70): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Checkpoint.cs(23,40): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\PlayerSpawner.cs(18,80): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\PlayerSpawner.cs(18,39): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterSpirit\Script\SpiritController.cs(199,69): warning CS0618: 'FindObjectsSortMode' is obsolete: 'FindObjectsSortMode has been deprecated. Use the FindObjectsByType overloads that do not take a FindObjectsSortMode parameter.'
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterSpirit\Script\SpiritController.cs(199,26): warning CS0618: 'Object.FindObjectsByType<T>(FindObjectsSortMode)' is obsolete: 'FindObjectsByType with FindObjectsSortMode parameter has been deprecated. Use FindObjectsByType<T>() or FindObjectsByType<T>(FindObjectsInactive) instead. InstanceID will be replaced in the future with EntityId and previous sort order cannot be maintained.'
+
+D:\Projeect_A.E_Merged_20261121\Assets\ImportedAsset\Hero Knight - Pixel Art\ColorSwap\ColorSwap_HeroKnight.cs(9,30): warning CS0649: Field 'ColorSwap_HeroKnight.m_newColors' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterSpirit\Script\States\Attacks\SpiritProjectile.cs(9,56): warning CS0649: Field 'SpiritProjectile._stage2Controller' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\WaterWheel.cs(7,40): warning CS0649: Field 'WaterWheel.wheelVisual' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Item\Script\ItemData.cs(31,36): warning CS0649: Field 'ItemData.amount' is never assigned to, and will always have its default value 0
+
+D:\Projeect_A.E_Merged_20261121\Assets\Player\Script\Menu\UIManager.cs(10,41): warning CS0649: Field 'UIManager.BackgroundPanel' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Script\Txt\SHIFT.cs(8,24): warning CS0649: Field 'SHITF.infoUI' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Player\Script\SkillScript\FlashSlice.cs(5,18): warning CS0169: The field 'FlashSlice.playerAttack' is never used
+
+D:\Projeect_A.E_Merged_20261121\Assets\Item\Script\ItemData.cs(30,51): warning CS0649: Field 'ItemData.effectType' is never assigned to, and will always have its default value 
+
+D:\Projeect_A.E_Merged_20261121\Assets\ImportedAsset\Hero Knight - Pixel Art\Demo\HeroKnight.cs(10,33): warning CS0649: Field 'HeroKnight.m_slideDust' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Script\Txt\DOUBLESPACE.cs(9,24): warning CS0649: Field 'DOUBLESPACE.infoUI' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\TreeMonsterTransform.cs(14,41): warning CS0649: Field 'TreeMonsterTransform.monsterObject' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Item\Script\ItemData.cs(35,37): warning CS0649: Field 'ItemData.icon' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\ImportedAsset\Hero Knight - Pixel Art\ColorSwap\ColorSwap_HeroKnight.cs(8,30): warning CS0649: Field 'ColorSwap_HeroKnight.m_sourceColors' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\StoneTabletHint.cs(9,41): warning CS0649: Field 'StoneTabletHint.hintPanel' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\RisingLift.cs(8,40): warning CS0649: Field 'RisingLift.lowPoint' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Item\Script\WorldItem.cs(8,39): warning CS0649: Field 'WorldItem.item' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\LanternSwitch.cs(8,41): warning CS0649: Field 'LanternSwitch.offVisual' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterMonster\Script\WaterMonsterController.cs(92,41): warning CS0649: Field 'WaterMonsterController._slowDownZonePrefab' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterMonster\Script\WaterMonsterController.cs(309,41): warning CS0649: Field 'WaterMonsterController._prisonProjectilePrefab' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterMonster\Script\Phase2\PuddleSpawner.cs(8,48): warning CS0649: Field 'PuddleSpawner.spawnBounds' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterMonster\Script\WaterMonsterController.cs(311,41): warning CS0649: Field 'WaterMonsterController._wavePrefab' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\WaterwayLever.cs(9,41): warning CS0649: Field 'WaterwayLever.leverDefaultVisual' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterMonster\Script\Phase2\WeatherController.cs(7,49): warning CS0649: Field 'WeatherController.rainParticle' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\FloodgateWaterfall.cs(10,41): warning CS0649: Field 'FloodgateWaterfall.gateOpenVisual' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterMonster\Script\WaterMonsterController.cs(310,41): warning CS0649: Field 'WaterMonsterController._colorPrisonPrefab' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\Monster_Alpha\Script\patorl.cs(8,36): warning CS0649: Field 'PatrolMovement.patrolDistance' is never assigned to, and will always have its default value 0
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\LanternSwitch.cs(7,41): warning CS0649: Field 'LanternSwitch.onVisual' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterMonster\Script\WaterMonsterController.cs(17,48): warning CS0649: Field 'WaterMonsterController._weatherController' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\WaterwayLever.cs(8,41): warning CS0649: Field 'WaterwayLever.waterwayB' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterMonster\Script\Phase2\WeatherController.cs(8,48): warning CS0649: Field 'WeatherController.mapBounds' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\WaterwayLever.cs(10,41): warning CS0649: Field 'WaterwayLever.leverChangedVisual' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterMonster\Script\WaterMonsterController.cs(48,44): warning CS0649: Field 'WaterMonsterController._battleAreaBounds' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\FloodgateWaterfall.cs(9,41): warning CS0649: Field 'FloodgateWaterfall.gateClosedVisual' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\RisingLift.cs(9,40): warning CS0649: Field 'RisingLift.highPoint' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterMonster\Script\WaterMonsterController.cs(91,41): warning CS0649: Field 'WaterMonsterController._speedUpZonePrefab' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\TreeMonsterTransform.cs(12,41): warning CS0649: Field 'TreeMonsterTransform.treeObject' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterMonster\Script\WaterMonsterController.cs(308,41): warning CS0649: Field 'WaterMonsterController._geyserEffectPrefab' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterMonster\Script\Phase2\WeatherController.cs(9,48): warning CS0649: Field 'WeatherController._puddleSpawner' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Script\MainMenuUI.cs(8,37): warning CS0649: Field 'MainMenuUI.loadGameButton' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\FloodgateWaterfall.cs(8,43): warning CS0649: Field 'FloodgateWaterfall.waterfalls' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Script\EnvironmentManager.cs(10,42): warning CS0649: Field 'EnvironmentManager.bgmSource' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Script\Stage22\Stage22Gate.cs(9,33): warning CS0649: Field 'Stage22Gate.blocker' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Player\Script\PlayerAttack.cs(50,17): warning CS0169: The field 'PlayerAttack.defaultLayer' is never used
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\StoneTabletHint.cs(8,35): warning CS0649: Field 'StoneTabletHint.areaEnemies' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Item\Script\ItemData.cs(27,39): warning CS0649: Field 'ItemData.type' is never assigned to, and will always have its default value 
+
+D:\Projeect_A.E_Merged_20261121\Assets\Audio\Script\AudioCue.cs(20,42): warning CS0649: Field 'AudioCue.clips' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\WaterWheel.cs(10,41): warning CS0649: Field 'WaterWheel.lift' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\Monster_Alpha\Script\bullet.cs(8,22): warning CS0649: Field 'bullet.animator' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Script\Txt\WASD.cs(8,24): warning CS0649: Field 'WASD.tutorialUI' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\Telescope.cs(8,41): warning CS0649: Field 'Telescope.viewPanel' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\Monster_Alpha\Script\patorl.cs(7,36): warning CS0649: Field 'PatrolMovement.moveSpeed' is never assigned to, and will always have its default value 0
+
+D:\Projeect_A.E_Merged_20261121\Assets\Script\Txt\SPACE.cs(8,24): warning CS0649: Field 'SPACE.infoUI' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\FlagStateVisual.cs(30,41): warning CS0649: Field 'FlagStateVisual.arts' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Item\Script\ItemData.cs(36,37): warning CS0649: Field 'ItemData.displayName' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterMonster\Script\Phase2\PlayerAbsorb.cs(13,35): warning CS0649: Field 'PlayerAbsorb.requireEmptyBottleForCustomActions' is never assigned to, and will always have its default value false
+
+D:\Projeect_A.E_Merged_20261121\Assets\Script\MainMenuUI.cs(10,46): warning CS0649: Field 'MainMenuUI.slotSelectPanel' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Item\Script\ItemData.cs(24,37): warning CS0649: Field 'ItemData.id' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\map\script\Stage2\WaterwayLever.cs(7,41): warning CS0649: Field 'WaterwayLever.waterwayA' is never assigned to, and will always have its default value null
+
+D:\Projeect_A.E_Merged_20261121\Assets\Enemy\WaterSpirit\Script\States\Stage2CombatState.cs(17,19): warning CS0414: The field 'Stage2CombatState._heavyComboElapsed' is assigned but its value is never used
+

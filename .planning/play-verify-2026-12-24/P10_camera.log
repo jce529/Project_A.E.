@@ -1,0 +1,8 @@
+# P10_camera 2026-12-24 오후 3:27:16 scene=Assets/Scenes/Tutorial Map.unity
+22.671 RESULT P10-width-4.5 PASS | camera started moving at dx=2.300 expected 2.250
+22.966 RESULT P10-width-6 PASS | camera started moving at dx=3.050 expected 3.000
+23.074 RESULT P10-height-2 PASS | camera Y started moving at dy=1.050 expected 1.000 grounded=False
+23.350 RESULT P10-height-6 PASS | camera Y started moving at dy=3.050 expected 3.000 grounded=False
+24.693 RESULT P10-DY02-independent PASS | while running offsetX=-2.254 Y edge at 1.003 expected 1.000
+24.767 RESULT P10-gizmo-center PASS | centerY=300.003 camY=300.003 player inside box
+24.767 DONE

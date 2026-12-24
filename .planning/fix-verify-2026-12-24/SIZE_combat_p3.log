@@ -1,0 +1,13 @@
+# SIZE_combat_p3  2026-12-24 오후 4:20:34
+65.556 select WaterGeyser active=0 state=WaterMonsterCombatState
+65.564 select WaterJumpLand active=1 state=WaterMonsterCombatState
+68.566 select WaterGeyser active=1 state=WaterMonsterCombatState
+70.818 select WaterPuddleSpawn active=1 state=WaterMonsterCombatState
+75.320 select WaterColorPrison active=1 state=WaterMonsterCombatState
+82.820 select WaterBurst active=1 state=WaterMonsterCombatState
+86.572 select WaterPuddleSpawn active=1 state=WaterMonsterCombatState
+91.074 select WaterPrisonMapAoe active=1 state=WaterMonsterCombatState
+97.078 select WaterBurst active=1 state=WaterMonsterCombatState
+100.829 select WaterJumpLand active=1 state=WaterMonsterCombatState
+103.832 select WaterColorPrison active=1 state=WaterMonsterCombatState
+105.557 RESULT P29-rhythm-p3 PASS | dur=39.999 n=11 maxConcurrent=1 idle%=62.064 overlap%=0.000 gapAvg=2.482 gapMin=0.008 gapMax=3.994 idleStateSec=0.000 dmgTaken=296.000 seq=Geyser,JumpLand,Geyser,PuddleSpawn,ColorPrison,Burst,PuddleSpawn,PrisonMapAoe,Burst,JumpLand,ColorPrison

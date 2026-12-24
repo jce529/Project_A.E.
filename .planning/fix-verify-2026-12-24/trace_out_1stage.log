@@ -1,0 +1,23 @@
+# trace_out_1stage 1 stage 2026-12-24 오후 4:03:13
+25.020 px=555.777 cam=567.508 step=0.340 base=543.076 baseStep=0.000 max=555.520 bt=0.368 dt=0.020
+25.034 px=555.679 cam=566.825 step=0.682 base=543.076 baseStep=0.000 max=555.520 bt=0.348 dt=0.014
+25.051 px=555.608 cam=566.162 step=0.664 base=543.076 baseStep=0.000 max=555.520 bt=0.334 dt=0.017
+25.069 px=555.523 cam=565.199 step=0.963 base=543.076 baseStep=0.000 max=555.520 bt=0.317 dt=0.018
+25.086 px=555.435 cam=564.040 step=1.159 base=543.076 baseStep=0.000 max=555.520 bt=0.299 dt=0.017
+25.103 px=555.351 cam=562.799 step=1.241 base=543.076 baseStep=0.000 max=555.520 bt=0.283 dt=0.017
+25.120 px=555.266 cam=561.434 step=1.364 base=543.076 baseStep=0.000 max=555.520 bt=0.266 dt=0.017
+25.137 px=555.180 cam=559.949 step=1.485 base=543.076 baseStep=0.000 max=555.520 bt=0.248 dt=0.017
+25.151 px=555.093 cam=558.403 step=1.547 base=543.076 baseStep=0.000 max=555.520 bt=0.231 dt=0.014
+25.168 px=555.026 cam=557.159 step=1.243 base=543.076 baseStep=0.000 max=555.520 bt=0.218 dt=0.017
+25.185 px=554.941 cam=555.608 step=1.552 base=543.256 baseStep=0.180 max=555.520 bt=0.201 dt=0.017
+25.202 px=554.855 cam=554.202 step=1.405 base=543.430 baseStep=0.174 max=555.520 bt=0.184 dt=0.017
+25.219 px=554.771 cam=552.829 step=1.373 base=543.592 baseStep=0.163 max=555.520 bt=0.167 dt=0.017
+25.237 px=554.685 cam=551.479 step=1.350 base=543.748 baseStep=0.156 max=555.520 bt=0.150 dt=0.018
+25.250 px=554.597 cam=550.154 step=1.326 base=543.901 baseStep=0.152 max=555.520 bt=0.132 dt=0.014
+25.267 px=554.527 cam=549.164 step=0.990 base=544.015 baseStep=0.114 max=555.520 bt=0.118 dt=0.017
+25.284 px=554.443 cam=548.062 step=1.102 base=544.147 baseStep=0.132 max=555.520 bt=0.101 dt=0.017
+25.301 px=554.358 cam=547.073 step=0.989 base=544.274 baseStep=0.127 max=555.520 bt=0.084 dt=0.017
+25.317 px=554.275 cam=546.253 step=0.820 base=544.391 baseStep=0.117 max=555.520 bt=0.067 dt=0.016
+25.335 px=554.193 cam=545.600 step=0.653 base=544.502 baseStep=0.110 max=555.520 bt=0.051 dt=0.017
+25.352 px=554.106 cam=545.106 step=0.494 base=544.613 baseStep=0.111 max=555.520 bt=0.034 dt=0.017
+25.368 px=554.021 cam=544.840 step=0.266 base=544.716 baseStep=0.103 max=555.520 bt=0.017 dt=0.016

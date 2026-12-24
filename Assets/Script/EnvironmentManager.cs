@@ -5,10 +5,11 @@ using EnvironmentState = AudioManager.EnvironmentState;
 
 public class EnvironmentManager : MonoBehaviour
 {
-    [Header("¿¬°á Á¤º¸")]
+    [Header("ì—°ê²° ì •ë³´")]
     public WaterController waterController;
+    [SerializeField] private AudioSource bgmSource;
 
-    [Header("È¯°æ ¼³Á¤ (¹è°æ/Å¸ÀÏ »öÁ¶ µî)")]
+    [Header("í™˜ê²½ ì„¤ì • (ë°°ê²½/íƒ€ì¼ ìƒ‰ì¡° ë“±)")]
     public SpriteRenderer[] backgroundRenderers;
     public Color aliveColor = Color.white;
     public Color neutralColor = Color.gray;
@@ -16,13 +17,27 @@ public class EnvironmentManager : MonoBehaviour
 
     private EnvironmentState currentState = EnvironmentState.None;
 
-    void Start()
+    private WaterController _subscribedWater;
+
+    private void OnEnable() => Subscribe();
+    private void Start()
     {
-        UpdateEnvironmentState();
+        AudioManager.Instance?.AdoptSceneBgm(bgmSource != null ? bgmSource : GetComponent<AudioSource>());
+        Subscribe();
+    }
+    private void OnDisable()
+    {
+        if (_subscribedWater != null) _subscribedWater.OnWaterChanged -= UpdateEnvironmentState;
+        _subscribedWater = null;
     }
 
-    void Update()
+    private void Subscribe()
     {
+        if (waterController != null && _subscribedWater == null)
+        {
+            _subscribedWater = waterController;
+            _subscribedWater.OnWaterChanged += UpdateEnvironmentState;
+        }
         UpdateEnvironmentState();
     }
 
@@ -30,7 +45,7 @@ public class EnvironmentManager : MonoBehaviour
     {
         if (waterController == null) return;
 
-        int currentWater = waterController.waterCounter() + waterController.corruptedwaterCounter();
+        int currentWater = waterController.TotalWater;
         int maxWater = waterController.bottles.Count;
         float waterRatio = (maxWater > 0) ? (float)currentWater / maxWater : 0;
 
@@ -45,6 +60,7 @@ public class EnvironmentManager : MonoBehaviour
 
         if (newState != currentState)
         {
+            Debug.Log($" [í™˜ê²½ ë³€í™”] {currentState} -> {newState} ë¡œ ë³€ê²½ë©ë‹ˆë‹¤!");
             currentState = newState;
             ApplyEnvironmentEffects(currentState);
         }

@@ -1,38 +1,29 @@
 using UnityEngine;
 
-public class RoomSwitch : MonoBehaviour
+public class RoomSwitch : MonoBehaviour, IPlayerInteractable
 {
-    [Header("이 스위치를 누르면 몇 번 방이 열리나요? (숫자 입력)")]
     public int mapToUnlock;
 
-    private bool playerInRange = false;
-    private bool isAlreadyUsed = false;
+    private bool isAlreadyUsed;
 
-    void Update()
+    public bool CanInteract(PlayerInteraction player) =>
+        player != null && !isAlreadyUsed && OpengameManager.instance != null;
+
+    public void Interact(PlayerInteraction player)
     {
-        if (playerInRange && Input.GetKeyDown(KeyCode.W) && !isAlreadyUsed)
+        if (!CanInteract(player)) return;
+
+        var progression = OpengameManager.instance;
+        switch (mapToUnlock)
         {
-            isAlreadyUsed = true;
-
-            // 입력한 숫자에 따라 알맞은 방의 잠금을 해제합니다.
-            if (mapToUnlock == 2) OpengameManager.instance.isMap2Open = true;
-            if (mapToUnlock == 3) OpengameManager.instance.isMap3Open = true;
-            if (mapToUnlock == 4) OpengameManager.instance.isMap4Open = true;
-            if (mapToUnlock == 99) OpengameManager.instance.isBossMapOpen = true; // 보스방은 편의상 99로 설정
-
-            // 스위치를 누를 때마다 5번 맵 개방 조건이 만족되었는지 확인!
-            OpengameManager.instance.CheckMap5Condition();
-
+            case 2: progression.isMap2Open = true; break;
+            case 3: progression.isMap3Open = true; break;
+            case 4: progression.isMap4Open = true; break;
+            case 99: progression.isBossMapOpen = true; break;
+            default: return;
         }
-    }
 
-    void OnTriggerEnter2D(Collider2D other)
-    {
-        if (other.CompareTag("Player")) playerInRange = true;
-    }
-
-    void OnTriggerExit2D(Collider2D other)
-    {
-        if (other.CompareTag("Player")) playerInRange = false;
+        isAlreadyUsed = true;
+        progression.CheckMap5Condition();
     }
 }

@@ -1,6 +1,6 @@
 using UnityEngine;
 
-// º¸½ºÀÇ »óÅÂ¸¦ Á¤ÀÇÇÏ´Â ÀÎÅÍÆäÀÌ½º
+// ë³´ìŠ¤ì˜ ìƒíƒœë¥¼ ì •ì˜í•˜ëŠ” ì¸í„°í˜ì´ìŠ¤
 public interface IBossState
 {
     void Enter(BossController boss);

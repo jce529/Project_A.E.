@@ -1,0 +1,1286 @@
+[
+  {
+    "path": "Assets/Audio.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Audio/Check.md",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Audio/Check.md.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Audio/Resources.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Audio/Resources/Master.mixer",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Audio/Resources/Master.mixer.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Audio/Script.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Audio/Script/AudioCue.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Audio/Script/AudioCue.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Editor/Tools/SpiritEffectWiring.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Editor/Tools/SpiritEffectWiring.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Editor/Whitebox.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Editor/Whitebox/WhiteboxTools.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Editor/Whitebox/WhiteboxTools.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/NewBoss/Script/States/CombatState.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/Tutorial/TutorialBoss/Check.md",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Check.md",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/Phase2/WaterMonsterPuddleSystem.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/Phase2/WaterMonsterPuddleSystem.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/Phase3/WaterTeleportState.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/Attacks/GeyserEffect.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/Attacks/WaterBurst.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/Attacks/WaterBurst.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/Attacks/WaterColorPrison.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/Attacks/WaterGeyser.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/Attacks/WaterJumpLand.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/Attacks/WaterPrisonAttack.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/Attacks/WaterPrisonMapAoe.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/Attacks/WaterPuddleExplode.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/Attacks/WaterPuddleExplode.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/Attacks/WaterPuddleMove.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/Attacks/WaterPuddleMove.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/Attacks/WaterPuddleSpawn.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/Attacks/WaterPuddleSpawn.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/Attacks/WaterWavePush.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/WaterMonsterCombatState.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/WaterMonsterGroggyState.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/States/WaterMonsterGroggyState.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/WaterMonsterController.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/WaterMonsterPatterns.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/WaterMonsterPatterns.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/Script/WaterMonsterStats.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/WaterMonster.prefab",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterMonster/WaterMonster.prefab.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/SpiritProjectile_S1.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/SpiritProjectile_S1.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/SpiritProjectile_S1.controller",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/SpiritProjectile_S1.controller.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/SpiritProjectile_S2.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/SpiritProjectile_S2.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/SpiritProjectile_S2.controller",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/SpiritProjectile_S2.controller.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit.controller",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit.controller.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Charge_S1.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Charge_S1.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Charge_S2.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Charge_S2.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Clone_S1.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Clone_S1.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Clone_S2.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Clone_S2.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Death.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Death.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Groggy_S1.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Groggy_S1.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Groggy_S2.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Groggy_S2.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Hit_S1.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Hit_S1.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Hit_S2.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Hit_S2.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Idle_S1.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Idle_S1.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Idle_S2.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Idle_S2.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Move_S1.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Move_S1.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Move_S2.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Move_S2.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Ranged_S1.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Ranged_S1.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Ranged_S2.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Ranged_S2.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Repel_S1.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Repel_S1.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Repel_S2.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Repel_S2.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Stage2.overrideController",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Stage2.overrideController.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Stealth.anim",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Animations/WaterSpirit_Stealth.anim.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Check.md",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/pillow-12.3.0-cp314-cp314-win_amd64.whl",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/pillow-12.3.0-cp314-cp314-win_amd64.whl.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트.zip",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트.zip.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/그로기.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/그로기.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/그로기2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/그로기2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/대기'.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/대기'.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/대기2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/대기2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/돌진.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/돌진.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/돌진2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/돌진2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/밀치기.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/밀치기.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/밀치기2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/밀치기2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/분신.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/분신.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/분신2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/분신2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/사망.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/사망.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/원거리공격.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/원거리공격.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/원거리공격2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/원거리공격2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/은신.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/은신.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이동.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이동.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이동2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이동2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/그로기.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/그로기.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/그로기2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/그로기2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/돌진.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/돌진.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/돌진2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/돌진2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물모으기.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물모으기.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물모으기2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물모으기2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물방울.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물방울.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물방울2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물방울2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물방울3.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물방울3.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물방울4.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물방울4.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물방울5.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물방울5.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물방울6.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/물방울6.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/밀치기.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/밀치기.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/밀치기2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/밀치기2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/사망.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/사망.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/섬광.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/섬광.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/섬광2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/섬광2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/이동.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/이동.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/이동2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/이동2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/피격.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/피격.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/피격2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/이펙트/피격2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/투사체.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/투사체.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/투사체2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/투사체2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/피격.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/피격.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/피격2.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Resource/피격2.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Script/SpiritController.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Script/SpiritEffects.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Script/SpiritEffects.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Script/SpiritStats.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Script/States/Attacks/SpiritCharge.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Script/States/Attacks/SpiritFarProjectile.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Script/States/Attacks/SpiritProjectile.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Script/States/Attacks/SpiritProjectileAttack.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Script/States/Attacks/SpiritRepel.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Script/States/Attacks/SpiritStealth.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Script/States/Attacks/SpiritWakeRepel.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Script/States/SpiritCombatState.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/Script/States/Stage2CombatState.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/WaterSpirit.prefab",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Enemy/WaterSpirit/WaterSpirit.prefab.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Item.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Item/Check.md",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Item/Check.md.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Item/Script.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Item/Script/IItem.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Item/Script/IItem.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Item/Script/ItemData.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Item/Script/ItemData.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Item/Script/WorldItem.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Item/Script/WorldItem.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Player/Script/Inventory.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Player/Script/Inventory.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Player/Script/UI/InventoryUI.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Player/Script/UI/InventoryUI.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Prefabs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Prefabs/MapProgress.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Prefabs/MapProgress/Stage1Progress.prefab",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Prefabs/MapProgress/Stage1Progress.prefab.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Prefabs/MapProgress/Stage21Progress.prefab",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Prefabs/MapProgress/Stage21Progress.prefab.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Prefabs/MapProgress/Stage22Progress.prefab",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Prefabs/MapProgress/Stage22Progress.prefab.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Resources/Items.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Resources/Items/AncientKey.asset",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Resources/Items/AncientKey.asset.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Resources/Items/HealthPotion.asset",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Resources/Items/HealthPotion.asset.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Resources/Spirit Clone.prefab",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Resources/Spirit Projectile.prefab",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/SaveSystem/Script/AutoSaveNotice.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/SaveSystem/Script/AutoSaveNotice.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/SaveSystem/Script/AutoSaveTimer.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/SaveSystem/Script/AutoSaveTimer.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/SaveSystem/Script/SaveData.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/SaveSystem/Script/SaveLoadManager.cs",
+    "decision": "three-way"
+  },
+  {
+    "path": "Assets/SaveSystem/Script/SettingsData.cs",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/Scenes/3stage/3 stage extra/3 stage boss.unity",
+    "decision": "three-way"
+  },
+  {
+    "path": "Assets/Scenes/3stage/3 stage extra/3 stage final test.unity",
+    "decision": "three-way"
+  },
+  {
+    "path": "Assets/Scenes/3stage/3 stage extra/3 stage lake.unity",
+    "decision": "three-way"
+  },
+  {
+    "path": "Assets/Scenes/3stage/3 stage extra/3 stage pump.unity",
+    "decision": "three-way"
+  },
+  {
+    "path": "Assets/Scenes/3stage/3 stage extra/3 stage shrine.unity",
+    "decision": "three-way"
+  },
+  {
+    "path": "Assets/Scenes/3stage/3 stage extra/3 stage tower.unity",
+    "decision": "three-way"
+  },
+  {
+    "path": "Assets/Scenes/3stage/3 stage main.unity",
+    "decision": "three-way"
+  },
+  {
+    "path": "Assets/Scenes/MapProgress_Stage1Progress.unity",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Scenes/MapProgress_Stage1Progress.unity.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Scenes/MapProgress_Stage21Progress.unity",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Scenes/MapProgress_Stage21Progress.unity.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Scenes/MapProgress_Stage22Progress.unity",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Scenes/MapProgress_Stage22Progress.unity.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Script/Stage22.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Script/Stage22/Stage22Gate.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Script/Stage22/Stage22Gate.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Script/Stage22/Stage22Progress.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Script/Stage22/Stage22Progress.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Script/Stage22/Stage22ProgressMachine.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Script/Stage22/Stage22ProgressMachine.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Script/Stage22/Stage22ZoneTrigger.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Script/Stage22/Stage22ZoneTrigger.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Stage2.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Stage2/Script.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Stage2/Script/Stage21AreaTrigger.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Stage2/Script/Stage21AreaTrigger.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Stage2/Script/Stage21FogController.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Stage2/Script/Stage21FogController.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Stage2/Script/Stage21Progress.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Stage2/Script/Stage21Progress.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Stage2/Script/Stage21Stage22Gate.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Stage2/Script/Stage21Stage22Gate.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Tile/Placeholder.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Tile/Placeholder/WhitePalette.prefab",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Tile/Placeholder/WhitePalette.prefab.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Tile/Placeholder/WhiteTile.asset",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Tile/Placeholder/WhiteTile.asset.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Tile/Placeholder/WhiteTile128.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/Tile/Placeholder/WhiteTile128.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/_Recovery/0.unity",
+    "decision": "incoming-updated"
+  },
+  {
+    "path": "Assets/map/Placeholder.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/Placeholder/WhiteSquare.png",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/Placeholder/WhiteSquare.png.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/_Unused.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/_Unused/Tile.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/_Unused/Tile/1 stage.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/_Unused/Tile/1 stage/Ground.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/_Unused/Tile/1 stage/Ground/TutoSurface.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/_Unused/Tile/1 stage/Ladder.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/_Unused/Tile/Ground.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/_Unused/Tile/Ground/Surface.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/_Unused/Tile/Ground/TutoSurface.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/_Unused/Tile/background.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/_Unused/Tile/object.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/_Unused/backgorund.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/FlagStateVisual.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/FlagStateVisual.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/GameManager.cs",
+    "decision": "three-way"
+  },
+  {
+    "path": "Assets/map/script/Stage1.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage1/Stage1Progress.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage1/Stage1Progress.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage1/Stage1ProgressGate.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage1/Stage1ProgressGate.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage1/Stage1SlideResult.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage1/Stage1SlideResult.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage1/Stage1Trigger.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage1/Stage1Trigger.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/FloodgateWaterfall.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/FloodgateWaterfall.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/Gimmick2Store.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/Gimmick2Store.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/LanternPuzzle.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/LanternPuzzle.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/LanternSwitch.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/LanternSwitch.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/RisingLift.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/RisingLift.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/StoneTabletHint.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/StoneTabletHint.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/Telescope.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/Telescope.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/TreeMonsterTransform.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/TreeMonsterTransform.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/WaterWheel.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/WaterWheel.cs.meta",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/WaterwayLever.cs",
+    "decision": "incoming-added"
+  },
+  {
+    "path": "Assets/map/script/Stage2/WaterwayLever.cs.meta",
+    "decision": "incoming-added"
+  }
+]

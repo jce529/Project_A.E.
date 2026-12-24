@@ -14,6 +14,9 @@ public class PauseMenu : MonoBehaviour
         {
             Debug.LogError("[PauseMenu] Start() 실행됨 - InputHandler.Instance가 null! 구독 실패");
         }
+        gameObject.AddComponent<MenuFocus>();
+        // HUD 캔버스(0)와 순서가 같으면 체력 바가 첫 탭과 선택 테두리를 가린다.
+        GetComponentInParent<Canvas>().rootCanvas.sortingOrder = 10;
         gameObject.SetActive(false);
     }
 

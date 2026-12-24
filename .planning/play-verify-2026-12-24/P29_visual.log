@@ -1,0 +1,10 @@
+# P29_visual 2026-12-24 오후 3:18:34
+114.209 RESULT P29-V4-metric PASS | warning->hit=0.709s dmg=20
+115.212 walk speed=5 run=8 dash=20x0.15
+121.162 RESULT P29-V2-metric PASS | groggy=3.004 transition=1.503
+121.563 puddle x=1.692 y=0.700 spriteBottom=-0.100 top=1.500 color=RGBA(1.000, 1.000, 1.000, 1.000) groundTop=-0.500 gap=0.400
+121.563 puddle x=-14.541 y=0.700 spriteBottom=-0.100 top=1.500 color=RGBA(1.000, 1.000, 1.000, 1.000) groundTop=-0.500 gap=0.400
+121.563 puddle x=-14.486 y=0.700 spriteBottom=-0.100 top=1.500 color=RGBA(1.000, 1.000, 1.000, 1.000) groundTop=-0.500 gap=0.400
+121.915 absorbed puddle color RGBA(1.000, 1.000, 1.000, 1.000) -> RGBA(0.300, 0.300, 1.000, 0.500) at x=1.692
+123.326 RESULT P29-reactivate PASS | phase=2 IsActive=True puddles=3
+123.869 RESULT P29-V6-metric PASS | imprisoned, needs 15 jumps, dot 3/s
