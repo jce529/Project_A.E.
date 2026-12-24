@@ -1,0 +1,8 @@
+# REG_P12_edges Tutorial Map 2026-12-24 오후 4:11:10
+30.257 RESULT P12-edge-left PASS | beyond edge max=0.264 maxOffset=0.288 residual=0.000
+33.363 RESULT P12-edge-right PASS | beyond edge max=0.246 maxOffset=0.279 residual=0.000
+36.469 RESULT P12-edge-bottom FAIL | beyond edge max=0.254 maxOffset=0.297 residual=0.085
+39.577 RESULT P12-edge-top PASS | beyond edge max=0.287 maxOffset=0.289 residual=0.000
+44.239 RESULT P10-D17-clamp PASS | max view overrun past maxX=0.000
+44.239 INFO walking back from right edge: camera first moved after 11.836u (camera pinned 8.389u behind player, box half=2.250)
+44.239 RESULT P10-edge-return FAIL | moved after 11.836u, geometric limit 10.639

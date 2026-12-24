@@ -1,0 +1,11 @@
+# F5_shake_TutorialMap Tutorial Map 2026-12-24 오후 3:54:10
+27.591 RESULT P10-edge-return PASS | camera moved after 11.849u = 8.389 to screen centre + 3.460 past it (deadzone width 4.5), time at walk speed 5=2.370s
+33.899 RESULT P12-edge-bottom PASS | 2.5s settle: maxOffset=0.290 residual=0.000
+42.653 shake zone=False fps=60 realFps=60.385 max=0.163/0.248/0.257/0.230 lasts=0.220s (setting magnitude 0.3 duration 0.25)
+48.374 shake zone=False fps=144 realFps=143.654 max=0.274/0.276/0.262/0.256 lasts=0.229s (setting magnitude 0.3 duration 0.25)
+54.081 shake zone=False fps=-1 realFps=204.808 max=0.251/0.256/0.282/0.293 lasts=0.230s (setting magnitude 0.3 duration 0.25)
+59.089 RESULT P10-D15-lerp PASS | 0.5 nudge frames: 0.011@dt0.005 0.024@dt0.005 0.035@dt0.004 0.045@dt0.005 0.055@dt0.005 0.065@dt0.005 0.076@dt0.005 0.086@dt0.005 final=0.498
+64.848 shake zone=True fps=60 realFps=60.577 max=0.226/0.233/0.268/0.257 lasts=0.217s (setting magnitude 0.3 duration 0.25)
+70.608 shake zone=True fps=144 realFps=136.539 max=0.267/0.262/0.247/0.284 lasts=0.230s (setting magnitude 0.3 duration 0.25)
+76.322 shake zone=True fps=-1 realFps=204.808 max=0.275/0.233/0.271/0.268 lasts=0.230s (setting magnitude 0.3 duration 0.25)
+76.322 DONE

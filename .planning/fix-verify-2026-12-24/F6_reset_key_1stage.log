@@ -1,0 +1,7 @@
+# F6_reset_key_1stage 1 stage 2026-12-24 오후 3:56:54
+5.200 RESULT F6-J-key PASS | BasicAttack performed=1 bindings=<Mouse>/leftButton,<Keyboard>/j
+5.200 panel=PanelControls entries=Move#1/5,Move#2/5,Move#3/5,Move#4/5,Jump#0/1,Dash#0/1,Run#0/1,Inventory#0/1,BasicAttack#1/2,Skill_1#0/1,Skill_2#0/1,Heal#0/1,Action#0/1
+5.200 labels=Move:W,Move:S,Move:A,Move:D,Jump:Space,Dash:X,Run:Shift,Inventory:Tab,BasicAttack:J,Skill_1:E,Skill_2:R,Heal:1,Action:Q
+5.200 labels after reset=Move:W,Move:S,Move:A,Move:D,Jump:Space,Dash:X,Run:Shift,Inventory:Tab,BasicAttack:J,Skill_1:E,Skill_2:R,Heal:1,Action:Q
+5.200 RESULT P21-BUG011-reset PASS | errors on open=0 on reset=0 
+5.507 ts after close=1

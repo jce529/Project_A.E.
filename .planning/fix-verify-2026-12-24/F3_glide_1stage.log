@@ -1,0 +1,5 @@
+# F3_glide_1stage 1 stage 2026-12-24 오후 4:02:56
+9.590 RESULT F3-enter-fps60 PASS | glide 20.091u in 0.368s frames=22 peak speed=94.411u/s limit=101.710 biggest frame=1.374u dt=0.015
+13.223 RESULT F3-exit-fps60 PASS | glide 23.007u in 0.367s frames=22 peak speed=96.979u/s limit=116.471 biggest frame=1.567u dt=0.016
+17.145 RESULT F3-enter-fps-1 PASS | glide 20.072u in 0.375s frames=78 peak speed=79.935u/s limit=101.615 biggest frame=0.369u dt=0.005
+20.754 RESULT F3-exit-fps-1 PASS | glide 22.932u in 0.361s frames=70 peak speed=99.526u/s limit=116.095 biggest frame=0.480u dt=0.005

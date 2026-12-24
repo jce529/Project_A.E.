@@ -1,0 +1,70 @@
+# F1_*.log 의 counterResetsByChase 는 재진입 횟수로 센 옛 지표다. REG_P10_deadzone/REG_P12_edges 의 edge-return, edge-bottom FAIL 은 측정 조건이 부족한 옛 측정식이고, 유효한 값은 F5_shake_*.log 에 있다.
+F6-J-key PASS | BasicAttack performed=1 bindings=<Mouse>/leftButton,<Keyboard>/j
+P21-BUG011-reset PASS | errors on open=0 on reset=0 
+P10-border-enter FAIL | largest one-frame camera move=1.002
+P10-border-exit FAIL | largest one-frame camera move=6.792
+P10-D15-lerp PASS | 3u step: 50% at 0.140s 95% at 0.593s (exp follow with smoothing 5 expects 0.139 / 0.599) final=3.000,3.000
+P10-edge-return PASS | camera moved after 11.849u = 8.389 to screen centre + 3.460 past it (deadzone width 4.5), time at walk speed 5=2.370s
+P12-edge-bottom PASS | 2.5s settle: maxOffset=0.290 residual=0.000
+P10-D15-lerp PASS | 0.5 nudge frames: 0.011@dt0.005 0.024@dt0.005 0.035@dt0.004 0.045@dt0.005 0.055@dt0.005 0.065@dt0.005 0.076@dt0.005 0.086@dt0.005 final=0.498
+F3-enter-fps60 FAIL | glide 20.879u in 0.865s frames=23 peak speed=94.415u/s limit=105.702 biggest frame=1.444u dt=0.015
+F3-exit-fps60 PASS | glide 21.894u in 0.466s frames=25 peak speed=90.620u/s limit=110.838 biggest frame=1.403u dt=0.015
+F3-enter-fps-1 FAIL | glide 28.651u in 1.044s frames=109 peak speed=104.680u/s limit=145.045 biggest frame=0.505u dt=0.005
+F3-exit-fps-1 PASS | glide 22.255u in 0.456s frames=83 peak speed=80.385u/s limit=112.668 biggest frame=0.388u dt=0.005
+F3-enter-fps60 PASS | glide 20.487u in 0.365s frames=22 peak speed=90.679u/s limit=103.718 biggest frame=1.399u dt=0.015
+F3-exit-fps60 PASS | glide 22.136u in 0.484s frames=26 peak speed=84.399u/s limit=112.066 biggest frame=1.305u dt=0.016
+F3-enter-fps-1 PASS | glide 20.540u in 0.380s frames=79 peak speed=83.640u/s limit=103.984 biggest frame=0.375u dt=0.005
+F3-exit-fps-1 PASS | glide 22.416u in 0.457s frames=87 peak speed=80.082u/s limit=113.482 biggest frame=0.420u dt=0.005
+F6-J-key PASS | BasicAttack performed=1 bindings=<Mouse>/leftButton,<Keyboard>/j
+P21-BUG011-reset PASS | errors on open=0 on reset=0 
+F3-enter-fps60 PASS | glide 20.095u in 0.367s frames=22 peak speed=87.212u/s limit=101.730 biggest frame=1.415u dt=0.017
+F3-exit-fps60 FAIL | glide 21.635u in 0.532s frames=28 peak speed=111.799u/s limit=109.528 biggest frame=1.723u dt=0.015
+F3-enter-fps-1 PASS | glide 20.110u in 0.378s frames=80 peak speed=77.774u/s limit=101.808 biggest frame=0.382u dt=0.005
+F3-exit-fps-1 PASS | glide 21.761u in 0.521s frames=100 peak speed=94.077u/s limit=110.165 biggest frame=0.456u dt=0.005
+P10-D15-lerp PASS | 3u step: 50% at 0.137s 95% at 0.595s (exp follow with smoothing 5 expects 0.139 / 0.599) final=2.999,3.000
+P10-edge-return PASS | camera moved after 11.411u = 8.389 to screen centre + 3.022 past it (deadzone width 3), time at walk speed 5=2.282s
+P12-edge-bottom PASS | 2.5s settle: maxOffset=0.282 residual=0.000
+P10-D15-lerp PASS | 0.5 nudge frames: 0.500@dt0.007 0.500@dt0.006 0.500@dt0.005 0.500@dt0.005 0.500@dt0.006 0.500@dt0.006 0.500@dt0.006 0.500@dt0.005 final=0.500
+F3-enter-fps60 PASS | glide 20.091u in 0.368s frames=22 peak speed=94.411u/s limit=101.710 biggest frame=1.374u dt=0.015
+F3-exit-fps60 PASS | glide 23.007u in 0.367s frames=22 peak speed=96.979u/s limit=116.471 biggest frame=1.567u dt=0.016
+F3-enter-fps-1 PASS | glide 20.072u in 0.375s frames=78 peak speed=79.935u/s limit=101.615 biggest frame=0.369u dt=0.005
+F3-exit-fps-1 PASS | glide 22.932u in 0.361s frames=70 peak speed=99.526u/s limit=116.095 biggest frame=0.480u dt=0.005
+P10-edge-return PASS | camera moved after 11.418u = 8.389 to screen centre + 3.029 past it (deadzone width 3), time at walk speed 5=2.284s
+P12-edge-bottom PASS | 2.5s settle: maxOffset=0.298 residual=0.000
+P10-D15-lerp PASS | 0.5 nudge frames: 0.011@dt0.005 0.022@dt0.004 0.033@dt0.004 0.043@dt0.004 0.053@dt0.005 0.063@dt0.004 0.073@dt0.004 0.082@dt0.004 final=0.500
+F2-player-still FAIL | teleports=0 ok=0 ; 
+F1-lose-range PASS | start 12u found=False, 9u found=True, 12u found=True, 24u found=True, 26u found=False, 12u found=False, 9u found=True
+P7-D07 mode=pinned PASS | dur=120 heavy=2 groggy=2 groggyDur=5.003 maxClones=2 clonesAtGroggy=0 clonesInHeavy=2 stage2Enters=7 counterResetsByChase=4 patterns=15 seq=SpiritFarProjectile#1,SpiritCharge#1,SpiritFarProjectile#2,SpiritCharge#1,SpiritFarProjectile#2,SpiritCharge#1,SpiritExhaustion#2,SpiritWakeRepel#3,SpiritFarProjectile#1,SpiritExhaustion#1,SpiritWakeRepel#2,SpiritFarProjectile#3,SpiritExhaustion#1,SpiritWakeRepel#2,SpiritCharge#3
+F2-player-still PASS | moves beyond 10u=3 resumed=3 ; exit 10.579u idle=0.000s nextPattern=2.937s [ChaseState@0.000 WaterMonsterCombatState@2.933 ] ; exit 10.034u idle=0.000s nextPattern=2.745s [ChaseState@0.000 WaterMonsterCombatState@2.741 ] ; exit 15.305u idle=0.000s nextPattern=4.636s [ChaseState@0.000 WaterMonsterCombatState@4.631 ]
+P7-D07 mode=pinned PASS | dur=120 heavy=2 groggy=2 groggyDur=5.002 maxClones=2 clonesAtGroggy=0 clonesInHeavy=2 stage2Enters=5 counterResetsByChase=1 patterns=6 seq=SpiritExhaustion#1,SpiritWakeRepel#2,SpiritFarProjectile#3,SpiritCharge#1,SpiritFarProjectile#2,SpiritCharge#3
+P7-D07 mode=hug PASS | dur=60 heavy=2 groggy=2 groggyDur=5.002 maxClones=2 clonesAtGroggy=0 clonesInHeavy=2 stage2Enters=2 counterResetsByChase=0 patterns=6 seq=SpiritExhaustion#1,SpiritWakeRepel#2,SpiritExhaustion#3,SpiritWakeRepel#1,SpiritFarProjectile#2,SpiritWakeRepel#3
+P7-D07 mode=run PASS | dur=60 heavy=2 groggy=2 groggyDur=5.001 maxClones=2 clonesAtGroggy=0 clonesInHeavy=2 stage2Enters=2 counterResetsByChase=0 patterns=6 seq=SpiritCharge#1,SpiritExhaustion#2,SpiritWakeRepel#3,SpiritCharge#1,SpiritFarProjectile#2,SpiritCharge#3
+F6-J-key PASS | BasicAttack performed=1 bindings=<Mouse>/leftButton,<Keyboard>/j
+P21-BUG011-reset PASS | errors on open=0 on reset=0 
+F3-enter-fps60 PASS | glide 20.479u in 0.366s frames=22 peak speed=94.199u/s limit=103.673 biggest frame=1.403u dt=0.017
+F3-exit-fps60 PASS | glide 23.160u in 0.365s frames=22 peak speed=102.559u/s limit=117.249 biggest frame=1.635u dt=0.016
+F3-enter-fps-1 PASS | glide 20.480u in 0.375s frames=77 peak speed=83.668u/s limit=103.678 biggest frame=0.372u dt=0.005
+F3-exit-fps-1 PASS | glide 23.026u in 0.362s frames=73 peak speed=95.861u/s limit=116.571 biggest frame=0.436u dt=0.005
+P10-width-4.5 PASS | camera started moving at dx=2.300 expected 2.250
+P10-width-6 PASS | camera started moving at dx=3.050 expected 3.000
+P10-height-2 PASS | camera Y started moving at dy=1.050 expected 1.000 grounded=False
+P10-height-6 PASS | camera Y started moving at dy=3.050 expected 3.000 grounded=False
+P10-DY02-independent PASS | while running offsetX=-2.252 Y edge at 1.015 expected 1.000
+P10-gizmo-center PASS | centerY=300.016 camY=300.016 player inside box
+P12-edge-left PASS | beyond edge max=0.264 maxOffset=0.288 residual=0.000
+P12-edge-right PASS | beyond edge max=0.246 maxOffset=0.279 residual=0.000
+P12-edge-bottom FAIL | beyond edge max=0.254 maxOffset=0.297 residual=0.085
+P12-edge-top PASS | beyond edge max=0.287 maxOffset=0.289 residual=0.000
+P10-D17-clamp PASS | max view overrun past maxX=0.000
+P10-edge-return FAIL | moved after 11.836u, geometric limit 10.639
+P10-D15-lerp PASS | 3u step: 50% at 0.141s 95% at 0.597s (exp follow with smoothing 5 expects 0.139 / 0.599) final=2.998,3.000
+P10-DY04-peek PASS | peek=2.960/3 boxCenter -39.500->-39.500
+P10-peek-return PASS | camY -39.500 -> -39.500
+P10-peek-cancel-move PASS | peek 2.935 -> 0.002 after 0.6s walking, playerX=272.315
+P10-subscribers PASS | CameraController subscribers on OnMoveEvent=1 scene=Tutorial Map
+P21-UAT1-components PASS | scene=Tutorial Map
+P21-UAT3-second-slot PASS | 0:health_potion_01x3,1:ancient_key_01x1 /20
+P21-UAT4-heal PASS | hp 999960->999980 0:health_potion_01x2,1:ancient_key_01x1 /20
+P21-UAT5-progression PASS | hp delta=0 0:health_potion_01x2 /20 (Inventory.UseItem direct; UI right-click blocks Progression per D-11)
+P21-save-roundtrip PASS | before=0:health_potion_01x99,1:health_potion_01x21,2:ancient_key_01x1 /20 after=0:health_potion_01x99,1:health_potion_01x21,2:ancient_key_01x1 /20 pickupEvents=0 toast=False hp=200/200 scene=Tutorial Map
+P21-console PASS | errors/exceptions=0 

@@ -1,0 +1,25 @@
+{
+  "SaveVersion": 3,
+  "SceneName": "Tutorial Map",
+  "SpawnPointName": "",
+  "PlayerStats": {
+    "MaxHealth": 1000000.0,
+    "MaxTotalHealth": 200.0
+  },
+  "BossProgress": {},
+  "MapGimmickState": {},
+  "Items": [
+    {
+      "itemId": "health_potion_01",
+      "count": 99
+    },
+    {
+      "itemId": "health_potion_01",
+      "count": 21
+    },
+    {
+      "itemId": "ancient_key_01",
+      "count": 1
+    }
+  ]
+}
