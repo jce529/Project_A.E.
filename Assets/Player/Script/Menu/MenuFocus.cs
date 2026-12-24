@@ -1,6 +1,8 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
 // 키보드 메뉴 조작의 공통 부분 (KEYBOARD-ONLY-PLAN 1번).
@@ -14,6 +16,13 @@ public class MenuFocus : MonoBehaviour
 
     // 열린 순서. 겹쳐 열리면 마지막 메뉴만 선택을 관리한다.
     private static readonly List<MenuFocus> open = new List<MenuFocus>();
+
+    private static int lastCancelFrame = -1;
+
+    // 처음 선택할 항목. 비워 두면 계층 순서의 첫 항목.
+    public Selectable first;
+    // Esc 로 한 단계 뒤로 갈 때의 동작. 비워 두면 Esc 를 처리하지 않는다.
+    public Action onCancel;
 
     private GameObject previous;
     private GameObject current;
@@ -41,7 +50,18 @@ public class MenuFocus : MonoBehaviour
     private void LateUpdate()
     {
         var events = EventSystem.current;
-        if (events == null || open[open.Count - 1] != this || SaveSlotDialog.IsOpen) return;
+        bool onTop = events != null && open[open.Count - 1] == this && !SaveSlotDialog.IsOpen;
+        if (frame != null && frame.activeSelf != onTop) frame.SetActive(onTop);
+        if (!onTop) return;
+
+        // 맨 위 메뉴가 닫히면 아래 메뉴가 같은 프레임에 맨 위가 되므로, Esc 한 번에 하나만 닫는다.
+        if (onCancel != null && lastCancelFrame != Time.frameCount
+            && Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
+        {
+            lastCancelFrame = Time.frameCount;
+            onCancel();
+            return;
+        }
 
         var selected = events.currentSelectedGameObject;
         if (!IsUsable(selected) || !selected.transform.IsChildOf(transform))
@@ -68,6 +88,7 @@ public class MenuFocus : MonoBehaviour
 
     private GameObject FirstUsable()
     {
+        if (first != null && IsUsable(first.gameObject)) return first.gameObject;
         foreach (var selectable in GetComponentsInChildren<Selectable>())
             if (IsUsable(selectable.gameObject)) return selectable.gameObject;
         return null;
