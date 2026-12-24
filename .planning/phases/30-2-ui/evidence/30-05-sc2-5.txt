@@ -1,0 +1,24 @@
+# 30-05 SC2~SC5 (2026-12-24, Unity 6000.6.11f1, Play, runInBackground=true)
+setup: 2-1 key 13개 false 로 초기화 → SceneManager.LoadScene("2 stage")
+SC2-a PASS unlocked=False canInteract=False alive=3 (fog=False solved=False)
+SC2-b PASS via OnBasicAttackEvent (eval: evidence/30-05-eval-sc2b.cs, TakeDamage( 0건; attackDistance=1.5 cd=0.3/0.6)
+  mob1 presses=3 health=30>20>10>destroyed
+  mob2 presses=3 health=30>20>10>destroyed
+  mob3 presses=3 health=30>20>10>destroyed
+  after: alive=0 unlocked=True s2.a.area5.cleared=True canInteract=True
+SC2-c PASS open panel=True ts=0 → capture evidence/30-05-hint21.png (●○● / ON OFF ON 보임) → CloseButton panel=False ts=1 → reopen panel=True ts=0 → OnPauseEvent panel=False ts=1
+  note: Pause 이벤트 뒤 일시정지 메뉴는 열리지 않음(StagePauseMenu=False, Pause=False, state=Playing) — 힌트 닫기가 Pause 를 소비. 기록만.
+SC3-a PASS gate entry (fog=False can=False) → 1.5s 후 dist(A21_LoopbackReturn)=0.494, log "[Stage2FadeTeleport] A21_LoopbackReturn -> A21_LoopbackReturn" 1회, A21_HiddenPath06 active=True, Fade alpha=0
+  bounds: Stage22Gate trigger (139.44,2.56)..(143.44,8.56); A21_HiddenPath06 solid (223.64,2.56)..(225.64,6.56). 게이트는 HiddenPath06 왼쪽(스폰 쪽)에 있어 막힌 벽 뒤가 아님 → 루프백 발동 가능. 레이아웃 문제 없음.
+  note: 이 단계 직전 실수로 플레이어를 Area6 트리거에 한 번 넣었음. 순서 위반으로 거부(EnterArea false), 퍼즐 미해결이라 안개 제거 없음, area1~6 visited 전부 False 확인 → 결과에 영향 없음.
+D-12 PASS Lantern1·Lantern3 Interact → pattern=T/F/T solved=True s2.a.lantern.solved=True; 이후 CanInteract=True,True,True; Lantern2 ON(T/T/T) → solved=True flag=True, Lantern2 OFF → solved=True flag=True
+SC3-b PASS Area6 진입 → s2.a.fog.removed=True, Fog inactive, A21_HiddenPath06 inactive (ArtState_Fog 는 FlagStateVisual 스프라이트 교체용이라 active 유지 — 정상); gate 진입 → dist(A22_Arrival01)=0.494, log "A22_Arrival01 -> A22_Arrival01", CanEnterStage22=True
+SC3-c PASS LoadScene("2 stage") → Fog=False hidden=False pattern=T/F/T solved=True; gate 진입 → A22_Arrival01 로 이동(dist 0.494), LoopbackReturn 로그 없음
+SC4 PASS Telescope.Open → ViewPanel active ts=0 → capture evidence/30-05-view.png ("관측 이미지 (임시) / 망원경으로 내려다본 거대한 고목" 보임) → CloseButton vp=False ts=1, s2.a.telescope.viewed=True
+SC5 PASS TreeMonster trigger (421.04,-15.36)..(425.04,-11.36) 중심에 배치, 2.5s → Transformed=True Timer=2.00, A21_TreeMonster/TempMob active=True, enemy 있음, s2.a.tree.transformed=True (diag: tag=Enemy layer=Enemy hp=30)
+SC5-attack FAIL — bugs/BUG-309-tree-tempmob-out-of-attack-reach.md
+  via OnBasicAttackEvent (eval: evidence/30-05-eval-sc5attack.cs, TakeDamage( 0건) presses=10 health=30>30>30>30>30>30>30>30>30>30>30 (PlayerAttackDamager 충돌 로그 0)
+  diag: TempMob collider y -13.86..-12.86 (Kinematic, A21_TreeMonster 앵커 = 트리거 중심 y -13.36 에 그대로 뜸). 플레이어 collider y -15.57..-14.05 (지면 -15.57), attackBox(1×1, scale 1.5×1.2) y -15.45..-14.25 → 위로 0.39 모자람.
+  비교: 석판 TempMob(같은 prefab, Kinematic)은 지면+1.0 높이(Spawn y 3.56, 지면 2.56)라 3타에 죽음.
+  diag: 점프(OnJumpEvent)+공격 6회도 health 30 유지.
+console: evidence/30-05-console.json 은 Play 종료 뒤 받아 entries 0 (중간에 clear_console 사용). 핵심 로그 줄은 위에 옮겨 적음. BUG-008 예외 없음, error 0.

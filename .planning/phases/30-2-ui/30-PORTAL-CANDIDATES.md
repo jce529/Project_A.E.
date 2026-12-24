@@ -23,3 +23,7 @@
 | 스크린샷 | `evidence/30-portal-candidate-A_09final.png` | `evidence/30-portal-candidate-B_01start.png` | `evidence/30-portal-candidate-C_02statue.png` |
 
 측정: 에디터(6000.6.11f1)에서 Physics2D 레이캐스트(트리거 제외)로 발밑·머리 위를 쟀다. 포탈 콜라이더가 1×1 이라 중심 y = 지면 + 0.5. Gate 차단은 `Stage22Gate.Refresh` 가 `Stage22Progress.CanMove(Z8, Z9)` 가 거짓인 동안 Blocker 를 켜는 것으로 확인. 실제 Play 로 걸어가 보지는 않았다(도달성은 stage2-layout Reach 1528/1528 와 지면 측정 기준).
+
+## 결정 (2026-12-24)
+- 사용자가 후보 A 를 골랐다(총괄 경유: "포탈을 09 최종 구간으로 옮기고 30-05 진행해줘"). portal 을 (1000, 20.77) 로 옮겼다. 씬 diff 는 portal 의 m_LocalPosition 1줄.
+- **30-06 에서 확인할 것:** 2-2 를 진행해 09 에 걸어서 도달하는지(Gate_8to9 해제 후), portal 상호작용으로 `3 stage main` 이 로드되고 `3 stage start` 에 서는지.

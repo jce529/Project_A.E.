@@ -1,0 +1,39 @@
+{
+  "success": true,
+  "command": "command console",
+  "data": {
+    "command": "console",
+    "parameters": {},
+    "result": {
+      "entries": [],
+      "cursor": 30,
+      "session": "e28ed87d5bc34f768183764a8e49d266",
+      "returned": 0,
+      "dropped": false,
+      "reset": false,
+      "counts": {
+        "error": 0,
+        "warn": 0,
+        "log": 0
+      },
+      "groundTruth": {
+        "sampledUtc": "2026-12-24T12:04:51.4379088Z",
+        "ageMs": 197,
+        "compilationFailed": false,
+        "compiling": false,
+        "consoleErrors": 0,
+        "consoleWarnings": 0,
+        "consoleLogs": 0,
+        "seeded": true
+      }
+    },
+    "target": {
+      "host": "127.0.0.1",
+      "port": 7800,
+      "projectPath": "C:\\Users\\chang\\Downloads\\Projeect_A.E (2) (1)\\Projeect_A.E\\.claude\\worktrees\\phase-27-gimmicks-6e4fe7"
+    },
+    "success": true
+  },
+  "errors": [],
+  "warnings": []
+}
