@@ -4015,7 +4015,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 
+  m_text: "\uB4A4\uB85C"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: b69306c3e6c2d2d448ea53eac684ceb4, type: 2}
   m_sharedMaterial: {fileID: 3864965895595927178, guid: b69306c3e6c2d2d448ea53eac684ceb4, type: 2}
