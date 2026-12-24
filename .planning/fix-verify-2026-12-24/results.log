@@ -78,3 +78,36 @@ KEYS FAIL | J=BasicAttack, K=Skill1, U=Skill2, I=SkillQ, O=Heal, L=-(BAD), LeftS
 P21-BUG011-reset PASS | errors on open=0 on reset=0 
 KEYS PASS | J=BasicAttack, K=Skill1, U=Skill2, I=SkillQ, O=Heal, L=DASH, LeftShift=RUN, E=-, R=-, Q=-, Digit1=-, X=-, F=Interact
 P21-BUG011-reset PASS | errors on open=0 on reset=0 
+M1-open PASS | selected=TabGame frame=True ts=0
+M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True downPath=ResumeBtn
+M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True downPath=BGMSlider>SFXSlider>QuitBtn
+M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True downPath=왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>QuitBtn
+M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True downPath=QuitBtn
+M3-lost-selection PASS | restored=TabGraphics
+M4-toggle PASS | True->False->True
+M5-slider PASS | 1->0.9
+M6-resume PASS | open=False ts=1 attacks=0 sel=null
+M7-reopen PASS | reopen=True afterClose=null
+M8-errors PASS | 0 
+M1-open PASS | selected=TabGame frame=True ts=0
+M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+M3-lost-selection PASS | restored=TabGraphics
+M4-toggle PASS | True->False->True
+M5-slider PASS | 1->0.9
+M6-resume PASS | open=False ts=1 attacks=0 sel=null
+M7-reopen PASS | reopen=True afterClose=null
+M8-errors PASS | 0 
+M1-open PASS | selected=TabGame frame=True ts=0
+M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+M3-lost-selection PASS | restored=TabGraphics
+M4-toggle PASS | True->False->True
+M5-slider PASS | 1->0.9
+M6-resume PASS | open=False ts=1 attacks=0 sel=null
+M7-reopen PASS | reopen=True afterClose=null
+M8-errors PASS | 0 

@@ -1,0 +1,13 @@
+# MENU_focus_TutorialMap 2026-12-24 오후 5:02:00 scene=Assets/Scenes/Tutorial Map.unity
+4.626 RESULT M1-open PASS | selected=TabGame frame=True ts=0
+4.626 RESULT M2-TabGame PASS | on=TabGame panel=True reachable=10/10 missing= outside= visible=True rows=5 downPath=LangNext>ScreenShakeToggle>TutorialHintToggle>ResumeBtn
+4.626 RESULT M2-TabSound PASS | on=TabSound panel=True reachable=8/8 missing= outside= visible=True rows=4 downPath=BGMSlider>SFXSlider>QuitBtn
+4.626 RESULT M2-TabControls PASS | on=TabControls panel=True reachable=20/20 missing= outside= visible=True rows=16 downPath=위Row/KeyBtn>아래Row/KeyBtn>왼쪽Row/KeyBtn>오른쪽Row/KeyBtn>점프Row/KeyBtn>대시Row/KeyBtn>달리기Row/KeyBtn>공격 (키보드)Row/KeyBtn>스킬 1Row/KeyBtn>스킬 2Row/KeyBtn>회복Row/KeyBtn>상호작용Row/KeyBtn>InventoryRow/KeyBtn>ResetButton>ResumeBtn
+4.626 RESULT M2-TabGraphics PASS | on=TabGraphics panel=True reachable=8/8 missing= outside= visible=True rows=3 downPath=ScreenModePrev>QuitBtn
+4.626 RESULT M3-lost-selection PASS | restored=TabGraphics
+4.626 RESULT M4-toggle PASS | True->False->True
+4.626 RESULT M5-slider PASS | 1->0.9
+4.649 RESULT M6-resume PASS | open=False ts=1 attacks=0 sel=null
+4.679 RESULT M7-reopen PASS | reopen=True afterClose=null
+4.679 RESULT M8-errors PASS | 0 
+4.679 DONE
