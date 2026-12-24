@@ -729,14 +729,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8805644a0817f9f4ea011ef560e24f75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerWaterUI
-  waterController: {fileID: 0}
-  bottlesParent: {fileID: 217498712}
-  bottleSlotPrefab: {fileID: 2753250913313347932, guid: e15ecaa441a34dc49b1c34259f63fdf2, type: 3}
+  waterController: {fileID: 1769671198}
+  bottlesParent: {fileID: 0}
+  bottleSlotPrefab: {fileID: 0}
   waterCountText: {fileID: 0}
   waterBottleSprite: {fileID: -8637019419371064383, guid: e0ecab6c09cdfbc49b5ff003148564e6, type: 3}
   corruptedWaterBottleSprite: {fileID: 2830215083501419391, guid: b1d743fad9a4a314d89e358b9d285c6b, type: 3}
   emptyBottleSprite: {fileID: -9108609692861251365, guid: c7a1c6f866885424f906b7d57db097d9, type: 3}
   corruptedEmptyBottleSprite: {fileID: -4054262012985350929, guid: 1fba4c9e18131f84a86e632e0e7759d5, type: 3}
+  waterBarPrefab: {fileID: 5533356396666398511, guid: c1f84ff39561a9945853c7b001635abe, type: 3}
+  canvasParent: {fileID: 482171007}
+  minSliderValue: 0.07
+  maxSliderValue: 1
 --- !u!1 &217498711
 GameObject:
   m_ObjectHideFlags: 0
@@ -756,7 +760,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &217498712
 RectTransform:
   m_ObjectHideFlags: 0
@@ -893,6 +897,7 @@ RectTransform:
   - {fileID: 1952636520}
   - {fileID: 1244793433}
   - {fileID: 1263857376}
+  - {fileID: 480056107}
   m_Father: {fileID: 996317158}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
@@ -912,6 +917,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b5e17df526692ac4291a71a3c48e2f1e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIPanelProperties
+  targetState: 1
 --- !u!114 &219304656
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -919,11 +925,12 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 219304653}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 016da9b5f70e6014b82d50916ff9b5d8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PauseMenuController
+  pausePanel: {fileID: 0}
 --- !u!114 &219304657
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1801,6 +1808,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName: 
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &358451887
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3373,6 +3383,108 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2, y: 5}
   m_EdgeRadius: 0
+--- !u!1001 &480056106
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 219304654}
+    m_Modifications:
+    - target: {fileID: 1301026449, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_Name
+      value: StagePauseMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_Pivot.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_Pivot.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_SizeDelta.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_SizeDelta.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+--- !u!224 &480056107 stripped
+RectTransform:
+  m_CorrespondingSourceObject: {fileID: 1301026450, guid: 4274a630ea195def9a6792810d3aadc2, type: 3}
+  m_PrefabInstance: {fileID: 480056106}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &482171003
 GameObject:
   m_ObjectHideFlags: 0
@@ -3856,6 +3968,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::InteractableWall
   wallTilemap: {fileID: 518375663}
+  allowPlayerInteraction: 0
   unlockDataKey: 
 --- !u!1 &519420028
 GameObject:
@@ -4031,6 +4144,7 @@ MonoBehaviour:
   peekCancelSpeed: 12
   shakeMagnitude: 0.3
   shakeDuration: 0.25
+  zoneBlendDuration: 0.4
 --- !u!1 &531131253
 GameObject:
   m_ObjectHideFlags: 0
@@ -96671,6 +96785,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1170a36d804a80249a3c6a9efd7914ea, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ControlMenuController
+  keybindingPanel: {fileID: 0}
 --- !u!114 &650715981
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -96923,6 +97038,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName: 
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &670334871
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -97123,6 +97241,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 896e11b1992513d4eb5b0907dbbb5886, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Checkpoint
+  isActiveCheckpoint: 0
 --- !u!61 &688334909
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -97201,6 +97320,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnvironmentManager
   waterController: {fileID: 0}
+  bgmSource: {fileID: 0}
   backgroundRenderers:
   - {fileID: 1501150188}
   - {fileID: 0}
@@ -99048,6 +99168,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName: 
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &976251846
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -99491,8 +99614,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4a79e954e341ed344a633b9a35825b9b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SignpostPortal
-  nextSceneName: 1 stage
-  spawnPointName: 1 stage start
+  nextSceneName: 3 stage main
+  spawnPointName: 3 stage start
 --- !u!61 &1126061181
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -103661,6 +103784,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 896e11b1992513d4eb5b0907dbbb5886, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Checkpoint
+  isActiveCheckpoint: 0
 --- !u!61 &1250312563
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -103860,6 +103984,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b5e17df526692ac4291a71a3c48e2f1e, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIPanelProperties
+  targetState: 1
 --- !u!114 &1263857378
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -104190,6 +104315,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bc9abbd20a6dcce489230a98b853223c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SettingMenuController
+  controlPanel: {fileID: 0}
 --- !u!114 &1310427902
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -104445,6 +104571,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName: 
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &1312445490
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -105918,6 +106047,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName: 
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &1510294253
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -106373,6 +106505,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName: 
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &1613843122
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -107083,6 +107218,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName: 
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &1693235417
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -107624,8 +107762,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 51bcec5ca7012d345bc8320c48c627b8, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealthUI
-  heartsParent: {fileID: 2055648155}
-  heartContainerPrefab: {fileID: 1000013667988280, guid: 677e3f20f0ab76a45bd59d5b73b0b446, type: 3}
+  healthBarPrefab: {fileID: 1536444944172653493, guid: 3e770b89e82ef3844a984267d8fbecd6, type: 3}
+  canvasParent: {fileID: 482171007}
+  heartsParent: {fileID: 0}
+  heartContainerPrefab: {fileID: 0}
   healthPerHeart: 5
   healthSlider: {fileID: 0}
   healthText: {fileID: 0}
@@ -107831,6 +107971,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: ae14109d864ad904cb8f45a57e5fa1bd, type: 3}
+--- !u!114 &1769671198 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2110438378948093241, guid: ae14109d864ad904cb8f45a57e5fa1bd, type: 3}
+  m_PrefabInstance: {fileID: 1769671197}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2697451e693ef614a83280f084eb6de3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1777196778
 GameObject:
   m_ObjectHideFlags: 0
@@ -108716,6 +108867,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName: 
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &1943161930
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -109237,6 +109391,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName: 
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &1963912678
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -109764,7 +109921,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &2055648155
 RectTransform:
   m_ObjectHideFlags: 0
@@ -110068,6 +110225,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5a2e0880af2691646bd0fd8bcca81990, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::UIManager
+  BackgroundPanel: {fileID: 0}
+  ClearPanel: {fileID: 0}
 --- !u!1 &2117190743
 GameObject:
   m_ObjectHideFlags: 0
@@ -110258,6 +110417,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 974295c53430b8147a27ad5a6b0c6eac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RebindButton
+  actionName: 
+  bindingIndex: 0
+  bindingText: {fileID: 0}
 --- !u!114 &2120968909
 MonoBehaviour:
   m_ObjectHideFlags: 0
