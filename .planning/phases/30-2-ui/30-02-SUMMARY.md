@@ -21,7 +21,7 @@ commits: [41f39905, 1bb99232, 8ef086de, 06739ea9]
 | Stage21Progress: removesFog 1 / Monster 0 | 1 / 0 PASS |
 | 2 stage: Stage2FadeTeleport 2, Phase30_UI 1 | PASS |
 | 2 stage: Teleport 호출 2 | PASS — 단 게이트가 프리팹 인스턴스라 `propertyPath: …m_MethodName` + `value: Teleport` 오버라이드로 저장됨. plan 의 `grep "m_MethodName: Teleport"` 패턴은 0 이 나오며, 오버라이드 기준 2 |
-| 2 stage: clearedKey s2.a.area5.cleared | PASS — 동일하게 오버라이드로 저장. 에디터 리플렉션으로 확인 |
+| 2 stage: clearedKey s2.a.area5.cleared | PASS — 씬이 아니라 `Stage21Progress.prefab` 에 저장됨(씬 grep 0 은 그 때문). 에디터 리플렉션으로 확인 |
 | eval "3\|True\|True" | 태블릿 오브젝트 이름은 `StoneTablet`(plan 의 "2-1" 이름 매칭은 실패) — 2-1 태블릿 areaEnemies=3, clearedKey s2.a.area5.cleared / TreeMonster enemy True / HiddenPath06 fog==self True → PASS |
 | 좌표 미작성 | 앵커 아래 localPosition 0 만 기록. 크기는 D-00d A21_HiddenPath06 (2,4) 와 TempMob 내부 지오메트리(plan 명시 예외)뿐 |
 
