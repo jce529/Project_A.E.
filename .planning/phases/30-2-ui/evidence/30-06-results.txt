@@ -1,0 +1,24 @@
+# 30-06 실측 (2026-12-25, 에디터 6000.6.11f1, 병합 커밋 408cb58e)
+# 병합 확인: 컴파일 오류 0, Missing Script 0, Missing Prefab 0 (오브젝트 892). 나무 TempMob (423.04,-14.57)=앵커-1.21 유지, portal (1000,20.77) 유지. 빈 스프라이트 1개(back3).
+D3-a FAIL FloodgateWaterfall(768.64,22.48) in Zone7 트리거[727.24..733.24]=False; Waterfall(927.36,22.48) in Zone8 트리거[880.84..886.84]=False → bugs/BUG-313-stage22-zone-triggers-narrow.md
+D3-a 참고: 배치 SPEC 의 구역 범위(07=x665.6..794.9, 08=x816.6..948.5)로는 수문은 07, 폭포는 08 안. Blocker: 7to8 x805.26..806.26(07/08 사이 틈, 맞음), 8to9 x948.62..949.62(08/09 경계, 맞음), 5to8 x896.14..897.14 y2.56..6.56(05 구역 안쪽, 경계 아님)
+D3-b PASS 초기 상태 Gate_7to8=True Gate_5to8=True Gate_8to9=True (활성 상태만)
+D3-block FAIL 추가 확인(실제 이동): 초기 상태에서 05(905)→서쪽 이동이 Gate_5to8 에 막힘 x=897.62, 점프 6회로도 못 넘음. 레버 변경 후 885 도달. 규칙상 5→6 은 항상 허용 → bugs/BUG-312-gate5to8-blocks-corridor.md
+D3-block 참고: Gate_8to9 는 정상. 초기 상태 940→ x=948.20 에서 막힘(점프 8회), 석판 읽은 뒤 통과
+D1 PASS WaterWheel.Set(true): player y -13.93→3.99 (+17.92 = High-Low 17.92 의 100%), feet 3.27 = platform top 3.27, x 1054.08 그대로. 단 원래 카메라에서는 플레이어가 화면 밖(viewport x=4.04) → bugs/BUG-310-stage2-camera-maxx-1000.md
+D1 캡처: 30-06-lift.png(원래 카메라, 플레이어 안 보임), 30-06-lift-widecam.png(Play 중에만 X 한계를 1100 으로 넓힘, 씬 저장 안 함)
+D-20 PASS (함수 호출 순서 기준) 처음 석판 can=False / 수문 Stop→폭포 꺼짐, stopped=True, 5to8 유지 / 레버→B 켜짐, 5to8 해제 / 석판 can=True, Open·Close→read=True, 8to9 해제 / 7to8 유지
+D-20 참고: 첫 측정은 에디터가 일시정지된 상태(프레임 고정)라 버리고 다시 쟀음. 실제 이동으로는 이 순서대로 갈 수 없음(BUG-311, BUG-312)
+D-18 PASS changed=True→Env_Changed on/Default off, False→반대, 다시 True 후 씬 다시 로드→Env_Changed on/Default off 유지
+D2 FAIL TryEnter 1-2-3-4-5-6-7-6-5-8-9 모두 True, 포탈 → A22_Arrival01 거리 0.494. 그러나 도착점(672.64)이 Zone1 트리거(714.44..720.44) 밖이라 도착 직후 Current=Z9, loop.completed=False → bugs/BUG-313-stage22-zone-triggers-narrow.md
+D2 참고: 도착점에서 오른쪽으로 걸어 x 714 를 지나면 Current=Z1, loop.completed=True. 09 로 되돌리는 텔레포트·SignpostPortal 없음(일방향 확인)
+D2-walk PASS 09 트리거 중심(1011.84)에서 걸어서 A22_Portal09 가 CurrentTarget, 6.81s, 점프 0, pos=(1041.92,20.99) → OnInteractEvent → A22_Arrival01 거리 0.494
+D-13 PASS Interact→A22_TreasureFloodgate 꺼짐, chestgate.removed=True, FloodgateWaterfall.Stopped False→False(영향 없음), 다시 로드 후 꺼진 채
+D-14 PASS Interact→Opened=True, chest.opened=True, "[TreasureChest] opened (reward not connected)", 다시 로드 후 Opened=True, CanInteract=False
+PORTAL3-walk PASS 추가 항목: 08(940)에서 걸어서 Gate_8to9 자리(석판 읽은 상태)를 지나 portal(1000,20.77) 이 CurrentTarget, 12.93s, 점프 0, pos=(998.05,20.99) → OnInteractEvent → scene=3 stage main, 플레이어 x=116.39 = 3 stage start x (y 는 스폰 -86.27 에서 -90.43 으로 낙하 착지)
+LADDER FAIL 추가 확인: 층간 사다리 3개가 위층 바닥 밑면에 막힘. 2-1 x515(1→2층) y=-4.86 정지, 2-2 x694(06→07) y=13.06 정지, 2-2 x899(05→08) y=13.06 정지. 관측 발판 사다리 x508 은 정상(y 13.75) → bugs/BUG-311-stage2-ladder-tilemap-offset.md
+HINT22 PASS 2-2 석판 패널 표시(30-06-hint22.png, 임시 이미지), 닫으면 ts=1
+ART PASS 플레이어 정렬 100, 아트 최대 10 → 플레이어를 가리는 아트 없음. 석판(2-2)은 폭포가 멈추기 전까지 물에 가려짐(의도된 연출로 보임). 캡처 30-06-art-check-1..3.jpg (X 한계를 넓힌 상태)
+ART 참고: 임시 흰 사각형 3곳(나무 몬스터, WaterwayA, 3스테이지 portal), 그림 없는 대상 2곳(A22_TreasureChest, A22_Portal09: [F] 표시만), 맵 끝 바깥(x<665, x>1060) 배경 틈
+CONSOLE Play 중 error 1건 = 캡처 도구에 경로를 잘못 넣은 것. 게임 오류 0
+SAVE 백업 phase30-savebackup-30-06-2026-12-25 (12 files) → save.json, save.json.bak 복원, diff 없음
