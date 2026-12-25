@@ -171066,7 +171066,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SignpostPortal
   nextSceneName: 2 stage
-  spawnPointName: 2 stage start
+  spawnPointName: A21_SpawnFromStage1
 --- !u!61 &1126061181
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -1,0 +1,9 @@
+# P21_bounds_nre_1stage 2026-12-24 오후 3:32:38 scene=Assets/Scenes/Tutorial Map.unity
+261.677 in zone CameraBounds_Corridor_BeforeBoss live x=125..278.0573
+261.979 A exit by moving: new errors=0
+263.891 B scene change while in zone -> 1 stage: new bounds errors=0 all=0
+265.830 B scene change while in zone -> Tutorial Map: new bounds errors=0 all=0
+266.332 C player disabled in zone: new errors=0
+266.938 D Instance==null then exit: NRE count=1 Exception: NullReferenceException: Object reference not set to an instance of an object @ CameraBoundsTrigger.OnTriggerExit2D (UnityEngine.Collider2D other) (at Assets/Camera/Script/CameraBoundsTrigger.cs:67) <- UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+266.938 RESULT P21-bounds-nre PASS | natural paths (exit, 2 scene changes in zone, disable) NRE=0; forced Instance=null reproduces=True other errors=
+266.938 DONE

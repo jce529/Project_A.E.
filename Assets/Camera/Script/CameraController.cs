@@ -75,6 +75,11 @@ public class CameraController : MonoBehaviour
     // fading refreshes this countdown to full instead of adding to it (D-06). Playtest-tunable.
     public float shakeDuration = 0.25f;
 
+    [Header("Zone Transition (zoom zones only)")]
+    // Seconds the camera takes to glide across when a zoom zone (boss arena) is entered or left.
+    // Plain CameraBoundsTrigger rooms keep their instant snap.
+    public float zoneBlendDuration = 0.4f;
+
     // Scene-local singleton. CameraZoomTrigger / CameraBoundsTrigger call in through this (D-01).
     // Not persisted across scene loads on purpose: every stage scene owns its own camera.
     public static CameraController Instance { get; private set; }
@@ -136,6 +141,12 @@ public class CameraController : MonoBehaviour
     // Counts down after a player hit. The public trigger reassigns this to the full duration
     // instead of adding to it, so repeated hits refresh the jolt rather than stacking it (D-06).
     private float _shakeTimer;
+    // Visual-only layer (zone glide + hit shake) added on top of the computed camera position.
+    // Removed again before the next frame is computed, so it can never accumulate.
+    private Vector3 _visualOffset;
+    private Vector3 _blendFrom;
+    private float _blendTimer;
+    private bool _blendRequested;
 
     void Awake()
     {
@@ -179,6 +190,7 @@ public class CameraController : MonoBehaviour
     // Idempotent, last call wins - repeated calls simply overwrite the target size.
     public void SetZoomZone(bool isZoomZone, float zoomValue)
     {
+        if (isZoomZone != _isBossZone) RequestZoneBlend();
         _targetZoom = isZoomZone ? zoomValue : normalZoom;
         // Store the zone state itself, not just the zoom value - LateUpdate branches on it (D-15).
         _isBossZone = isZoomZone;
@@ -197,8 +209,39 @@ public class CameraController : MonoBehaviour
     // designer's responsibility when authoring the zone, it is not guarded here.
     public void SetXBounds(float min, float max)
     {
+        // Leaving a boss arena: the next room's bounds can arrive before the zoom zone exit does.
+        if (_isBossZone) RequestZoneBlend();
         _currentMinX = min;
         _currentMaxX = max;
+    }
+
+    private void RequestZoneBlend()
+    {
+        // A player that spawns inside a zone gets the framing directly, without a glide.
+        if (Time.timeSinceLevelLoad > 0.5f) _blendRequested = true;
+    }
+
+    private void ApplyZoneBlend(Vector3 previousPos)
+    {
+        if (_blendRequested)
+        {
+            _blendRequested = false;
+            _blendFrom = previousPos - transform.position;
+            _blendFrom.z = 0f;
+            // The bounds and zoom triggers can fire a few frames apart. Keep the running glide's
+            // clock and only rescale its offset, so the second one does not restart the motion.
+            float weight = BlendWeight();
+            if (weight > 0.1f) _blendFrom /= weight;
+            else _blendTimer = zoneBlendDuration;
+        }
+        if (_blendTimer <= 0f) return;
+        _blendTimer -= Time.deltaTime;
+        _visualOffset += _blendFrom * BlendWeight();
+    }
+
+    private float BlendWeight()
+    {
+        return Mathf.SmoothStep(0f, 1f, _blendTimer / Mathf.Max(zoneBlendDuration, 0.0001f));
     }
 
     // Y mirror of SetXBounds above - same contract, same idempotent last-call-wins semantics.
@@ -232,10 +275,7 @@ public class CameraController : MonoBehaviour
         // further down this file: a designer typing 0 into the Inspector must not yield NaN.
         float t = Mathf.Clamp01(_shakeTimer / Mathf.Max(shakeDuration, 0.0001f));
         Vector2 shakeOffset = Random.insideUnitCircle * shakeMagnitude * t;
-        Vector3 pos = transform.position;
-        pos.x += shakeOffset.x;
-        pos.y += shakeOffset.y;
-        transform.position = pos;
+        _visualOffset += (Vector3)shakeOffset;
     }
 
     // Clamps X and Y so the visible edges never pass the current bounds (D-09 / D-11, Y bounds
@@ -447,6 +487,10 @@ public class CameraController : MonoBehaviour
     void LateUpdate()
     {
         if (target == null) return;
+        // Drop last frame's visual layer first so follow and anchors only see the computed position.
+        Vector3 previousPos = transform.position;
+        transform.position -= _visualOffset;
+        _visualOffset = Vector3.zero;
         Vector3 targetCamPos = target.position + offset;
         transform.position = Vector3.Lerp(transform.position, targetCamPos, smoothing * Time.deltaTime);
         // Normal stages overwrite the legacy follow result with the deadzone pipeline (D-14).
@@ -469,6 +513,8 @@ public class CameraController : MonoBehaviour
         }
         // Hit jolt is the final layer: unconditional, and placed after the re-anchor above so
         // the random offset can never bleed into the box anchors frame over frame.
+        ApplyZoneBlend(previousPos);
         ApplyHitShake();
+        transform.position += _visualOffset;
     }
 }

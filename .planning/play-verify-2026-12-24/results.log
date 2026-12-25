@@ -1,0 +1,69 @@
+P7-D07 pin=True FAIL | dur=120 heavy=0 groggy=0 groggyDur=0.000 maxClones=2 clonesAtGroggy=-1 clonesInHeavy=0 stage2Enters=1 counterResetsByChase=0 patterns=2 seq=SpiritCharge#1,SpiritFarProjectile#2
+[무효/대체: 조건 오류(플레이어가 가라앉음)] P7-D07 pin=False FAIL | dur=55 heavy=0 groggy=0 groggyDur=0.000 maxClones=2 clonesAtGroggy=-1 clonesInHeavy=0 stage2Enters=29 counterResetsByChase=2 patterns=2 seq=SpiritFarProjectile#1,SpiritCharge#1
+P7-D07 mode=hug PASS | dur=45 heavy=3 groggy=3 groggyDur=5.003 maxClones=2 clonesAtGroggy=0 clonesInHeavy=2 stage2Enters=3 counterResetsByChase=0 patterns=9 seq=SpiritWakeRepel#1,SpiritFarProjectile#2,SpiritWakeRepel#3,SpiritCharge#1,SpiritWakeRepel#2,SpiritFarProjectile#3,SpiritExhaustion#1,SpiritWakeRepel#2,SpiritFarProjectile#3
+P8-ColorPrison-normal PASS | during=4 after=0 list=0
+P8-ColorPrison-die PASS | during=4 after=0 list=0
+P8-ColorPrison-normal PASS | during=4 after=0 list=0
+P8-ColorPrison-normal PASS | during=4 after=0 list=0
+P8-ColorPrison-die PASS | during=4 after=0 list=0
+[무효/대체: 표본 0회, 아래 추종 조건 측정이 유효] P8-teleport-natural FAIL | count=0 bad=0 elapsed=90.001 hidden=0.000 
+P29-V4-metric PASS | warning->hit=0.709s dmg=20
+P29-V2-metric PASS | groggy=3.004 transition=1.503
+P29-reactivate PASS | phase=2 IsActive=True puddles=3
+P29-V6-metric PASS | imprisoned, needs 15 jumps, dot 3/s
+P29-rhythm-p1 PASS | dur=45.003 n=9 maxConcurrent=1 idle%=77.756 overlap%=0.000 gapAvg=3.776 gapMin=0.000 gapMax=4.999 dmgTaken=210.000 seq=Burst,JumpLand,JumpLand,PrisonAttack,JumpLand,Geyser,JumpLand,Burst,Geyser
+P29-rhythm-p2 PASS | dur=60.004 n=5 maxConcurrent=1 idle%=94.612 overlap%=0.000 gapAvg=3.334 gapMin=0.007 gapMax=4.999 dmgTaken=50.000 seq=Geyser,Burst,PrisonAttack,Burst,PuddleMove
+P8-teleport-natural FAIL | count=1 bad=1 elapsed=75.002 hidden=0.257 -5.775->8.553(1.381s,IdleState,atPuddle=True)
+P29-rhythm-p3 PASS | dur=60.005 n=13 maxConcurrent=1 idle%=57.209 overlap%=0.000 gapAvg=2.707 gapMin=0.995 gapMax=3.996 idleStateSec=0.000 dmgTaken=516.000 seq=PuddleMove,JumpLand,PuddleSpawn,ColorPrison,ColorPrison,PrisonMapAoe,PuddleExplode,JumpLand,Geyser,PrisonMapAoe,ColorPrison,Burst,Burst
+P29-rhythm-p2 PASS | dur=60.000 n=13 maxConcurrent=1 idle%=80.322 overlap%=0.000 gapAvg=4.204 gapMin=0.006 gapMax=5.997 idleStateSec=0.000 dmgTaken=150.000 seq=PrisonAttack,Geyser,JumpLand,PuddleMove,PuddleExplode,PuddleSpawn,PrisonAttack,PrisonAttack,JumpLand,Burst,PuddleSpawn,Geyser,Burst
+P7-D07 mode=run PASS | dur=50 heavy=2 groggy=2 groggyDur=5.000 maxClones=2 clonesAtGroggy=0 clonesInHeavy=2 stage2Enters=5 counterResetsByChase=2 patterns=10 seq=SpiritCharge#1,SpiritFarProjectile#2,SpiritExhaustion#3,SpiritWakeRepel#1,SpiritExhaustion#2,SpiritWakeRepel#3,SpiritFarProjectile#1,SpiritCharge#1,SpiritFarProjectile#2,SpiritCharge#1
+P10-DY04-peek PASS | peek=2.961/3 boxCenter -39.503->-39.503
+P10-peek-return PASS | camY -39.503 -> -39.503
+P10-peek-cancel-move PASS | peek 2.987 -> 0.002 after 0.6s walking, playerX=272.315
+P10-subscribers PASS | CameraController subscribers on OnMoveEvent=1 scene=Tutorial Map
+P10-width-4.5 PASS | camera started moving at dx=2.300 expected 2.250
+P10-width-6 PASS | camera started moving at dx=3.050 expected 3.000
+P10-height-2 PASS | camera Y started moving at dy=1.050 expected 1.000 grounded=False
+P10-height-6 PASS | camera Y started moving at dy=3.050 expected 3.000 grounded=False
+P10-DY02-independent PASS | while running offsetX=-2.254 Y edge at 1.003 expected 1.000
+P10-gizmo-center PASS | centerY=300.003 camY=300.003 player inside box
+P12-edge-left PASS | beyond edge max=0.244 maxOffset=0.288 residual=0.000
+P12-edge-right PASS | beyond edge max=0.268 maxOffset=0.288 residual=0.000
+[무효/대체: 안정 대기 부족, 아래 재측정이 유효] P12-edge-bottom FAIL | beyond edge max=0.281 maxOffset=0.311 residual=0.085
+P12-edge-top PASS | beyond edge max=0.222 maxOffset=0.286 residual=0.000
+P10-D17-clamp PASS | max view overrun past maxX=0.000
+[무효/대체: 이동 거리 12u 부족, 아래 재측정이 유효] P10-edge-return FAIL | moved after -1.000u, geometric limit 10.639
+P10-D15-enter PASS | zoom 5.000->7.000 target=7 maxCamStep=18.198
+[무효/대체: 1스텝 측정이 거침, 3u 재측정이 유효] P10-D15-lerp FAIL | 0.5 nudge inside deadzone size: first=0.500 final dx=0.498 dy=0.500 box center follows=0.000
+P10-peek-blocked PASS | peek=0.000 dy=0.000
+[무효/대체: 기준이 느슨함, 정밀 측정(shake zone=) 로그로 FAIL 판정] P12-zone-shake PASS | maxOffset=0.564 settled at 0.800s residual=0.001
+[무효/대체: 줌/경계 복귀만 판정, 튐은 border 항목 참조] P10-exit PASS | zoom=5.000 maxCamStep on exit=12.913 (player 7u/s) boundsX=125..278.0573
+P10-border-enter FAIL | largest one-frame camera move=18.201
+P10-border-exit FAIL | largest one-frame camera move=25.262
+P10-edge-return PASS | camera moved after 11.831u = 8.389 to screen centre + 3.442 past it (deadzone width 4.5), time at walk speed 5=2.366s
+P12-edge-bottom PASS | 2.5s settle: maxOffset=0.272 residual=0.000
+[무효/대체: 최종값만 본 판정, Tutorial Map 은 3u 측정 FAIL 이 유효] P10-D15-lerp PASS | 0.5 nudge frames: 0.499@dt0.012 0.499@dt0.010 0.499@dt0.008 0.499@dt0.015 0.499@dt0.006 0.499@dt0.005 0.499@dt0.005 0.499@dt0.004 final=0.499
+P10-D15-lerp FAIL | 3u step: 50% at 0.008s 95% at 0.008s (exp follow with smoothing 5 expects 0.139 / 0.599) final=3.000,3.000
+P20-7-colors PASS | Alive@5/5=1.000,1.000,1.000 ; Neutral@3/5=0.500,0.500,0.500 ; Withered@1/5=0.387,0.387,0.387
+P20-10-menu-open PASS | state=Paused ts=0
+P21-UAT1-components PASS | scene=Tutorial Map
+P21-UAT3-second-slot PASS | 0:health_potion_01x3,1:ancient_key_01x1 /20
+P21-UAT4-heal PASS | hp 60->80 0:health_potion_01x2,1:ancient_key_01x1 /20
+P21-UAT5-progression PASS | hp delta=0 0:health_potion_01x2 /20 (Inventory.UseItem direct; UI right-click blocks Progression per D-11)
+P21-save-roundtrip PASS | before=0:health_potion_01x99,1:health_potion_01x21,2:ancient_key_01x1 /20 after=0:health_potion_01x99,1:health_potion_01x21,2:ancient_key_01x1 /20 pickupEvents=0 toast=False hp=100/100 scene=Tutorial Map
+P21-console PASS | errors/exceptions=0 
+P21-bounds-nre PASS | natural paths (exit, 2 scene changes in zone, disable) NRE=0; forced Instance=null reproduces=True other errors=
+P10-DY04-peek PASS | peek=2.960/3 boxCenter -41.500->-41.500
+P10-peek-return PASS | camY -41.500 -> -41.500
+P10-peek-cancel-move PASS | peek 2.934 -> 0.002 after 0.6s walking, playerX=272.315
+P10-subscribers PASS | CameraController subscribers on OnMoveEvent=1 scene=Tutorial Map
+P12-boss-hit-noshake PASS | targets that shook camera=0
+P12-death-shake-save=True PASS | Shake() fired=True frames old camera lived after hit=1 framesWithOffset=1 maxOffset=0.284 oldCamGoneAfter=0.115s
+P12-death-shake-save=False PASS | Shake() fired=True frames old camera lived after hit=0 framesWithOffset=0 maxOffset=0.000 oldCamGoneAfter=0.189s
+P10-D15-lerp PASS | 3u step: 50% at 0.139s 95% at 0.593s (exp follow with smoothing 5 expects 0.139 / 0.599) final=3.000,3.000
+P10-border-enter FAIL | largest one-frame camera move=17.827
+P10-border-exit FAIL | largest one-frame camera move=24.889
+P10-edge-return PASS | camera moved after 11.503u = 8.389 to screen centre + 3.114 past it (deadzone width 3), time at walk speed 5=2.301s
+P12-edge-bottom PASS | 2.5s settle: maxOffset=0.254 residual=0.000
+P10-D15-lerp PASS | 0.5 nudge frames: 0.048@dt0.007 0.063@dt0.006 0.076@dt0.006 0.089@dt0.019 0.128@dt0.006 0.139@dt0.006 0.151@dt0.006 0.162@dt0.018 final=0.500
+P12-boss-hit-noshake PASS | targets that shook camera=0

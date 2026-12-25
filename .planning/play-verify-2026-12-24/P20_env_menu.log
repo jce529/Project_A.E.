@@ -1,0 +1,30 @@
+# P20_env_menu 2026-12-24 오후 3:30:54 scene=Assets/Scenes/Tutorial Map.unity
+229.706 bottles=5 total=5 bg=4 colors a=RGBA(1.000, 1.000, 1.000, 1.000) n=RGBA(0.500, 0.500, 0.500, 1.000) w=RGBA(0.387, 0.387, 0.387, 1.000)
+232.218 RESULT P20-7-colors PASS | Alive@5/5=1.000,1.000,1.000 ; Neutral@3/5=0.500,0.500,0.500 ; Withered@1/5=0.387,0.387,0.387
+232.520 RESULT P20-10-menu-open PASS | state=Paused ts=0
+232.520 button TabGame active=True calls=1
+232.520 button TabSound active=True calls=1
+232.520 button TabControls active=True calls=1
+232.520 button TabGraphics active=True calls=1
+232.520 button LangPrev active=True calls=1
+232.520 button LangNext active=True calls=1
+232.520 button KeyBtn active=False calls=0
+232.520 button KeyBtn active=False calls=0
+232.520 button KeyBtn active=False calls=0
+232.520 button KeyBtn active=False calls=0
+232.520 button KeyBtn active=False calls=0
+232.520 button KeyBtn active=False calls=0
+232.520 button KeyBtn active=False calls=0
+232.520 button KeyBtn active=False calls=0
+232.520 button KeyBtn active=False calls=0
+232.520 button KeyBtn active=False calls=0
+232.520 button KeyBtn active=False calls=0
+232.520 button KeyBtn active=False calls=0
+232.520 button KeyBtn active=False calls=0
+232.520 button ResetButton active=False calls=0
+232.520 button ScreenModePrev active=False calls=1
+232.520 button ScreenModeNext active=False calls=1
+232.520 button ResumeBtn active=True calls=1
+232.520 button QuitBtn active=True calls=1
+232.520 sliders=BGMSlider=1,SFXSlider=1
+232.520 DONE

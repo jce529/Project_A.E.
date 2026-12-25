@@ -12,6 +12,8 @@ public static class Gimmick2Store
     public const string WaterfallStopped = "s2.b.waterfall.stopped";
     public const string WaterwheelRunning = "s2.b.waterwheel.running";
     public const string LiftRaised = "s2.b.lift.raised";
+    public const string ChestGateRemoved = "s2.b.chestgate.removed"; // Phase 30 D-13
+    public const string ChestOpened = "s2.b.chest.opened";           // Phase 30 D-14
 
     public static bool Get(string key, bool defaultValue = false)
     {

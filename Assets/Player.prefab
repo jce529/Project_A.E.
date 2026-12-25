@@ -355,6 +355,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 0
   dashSpeed: 20
+  dashOnRunPress: 0
   dashDuration: 0.15
   dashCooldown: 1
   dashColor: {r: 0, g: 1, b: 1, a: 1}

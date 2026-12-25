@@ -1,0 +1,15 @@
+# P29_rhythm_p2 2026-12-24 오후 3:23:18
+401.476 select WaterPrisonAttack active=0 state=WaterMonsterCombatState
+401.482 select WaterGeyser active=1 state=WaterMonsterCombatState
+405.187 select WaterJumpLand active=1 state=WaterMonsterCombatState
+410.652 select WaterPuddleMove active=0 state=WaterTeleportState
+411.909 select WaterPuddleExplode active=1 state=WaterMonsterCombatState
+417.918 select WaterPuddleSpawn active=1 state=WaterMonsterCombatState
+424.424 select WaterPrisonAttack active=1 state=WaterMonsterCombatState
+430.629 select WaterPrisonAttack active=1 state=WaterMonsterCombatState
+436.834 select WaterJumpLand active=1 state=WaterMonsterCombatState
+442.298 select WaterBurst active=1 state=WaterMonsterCombatState
+448.310 select WaterPuddleSpawn active=1 state=WaterMonsterCombatState
+454.811 select WaterGeyser active=1 state=WaterMonsterCombatState
+458.518 select WaterBurst active=1 state=WaterMonsterCombatState
+461.477 RESULT P29-rhythm-p2 PASS | dur=60.000 n=13 maxConcurrent=1 idle%=80.322 overlap%=0.000 gapAvg=4.204 gapMin=0.006 gapMax=5.997 idleStateSec=0.000 dmgTaken=150.000 seq=PrisonAttack,Geyser,JumpLand,PuddleMove,PuddleExplode,PuddleSpawn,PrisonAttack,PrisonAttack,JumpLand,Burst,PuddleSpawn,Geyser,Burst

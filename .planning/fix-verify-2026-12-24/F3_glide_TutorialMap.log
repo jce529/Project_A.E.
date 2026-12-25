@@ -1,0 +1,5 @@
+# F3_glide_TutorialMap Tutorial Map 2026-12-24 오후 4:10:49
+10.520 RESULT F3-enter-fps60 PASS | glide 20.479u in 0.366s frames=22 peak speed=94.199u/s limit=103.673 biggest frame=1.403u dt=0.017
+14.135 RESULT F3-exit-fps60 PASS | glide 23.160u in 0.365s frames=22 peak speed=102.559u/s limit=117.249 biggest frame=1.635u dt=0.016
+18.056 RESULT F3-enter-fps-1 PASS | glide 20.480u in 0.375s frames=77 peak speed=83.668u/s limit=103.678 biggest frame=0.372u dt=0.005
+21.661 RESULT F3-exit-fps-1 PASS | glide 23.026u in 0.362s frames=73 peak speed=95.861u/s limit=116.571 biggest frame=0.436u dt=0.005

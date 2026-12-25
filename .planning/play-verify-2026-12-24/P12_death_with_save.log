@@ -1,0 +1,5 @@
+# P12_death 2026-12-24 오후 3:33:15 scene=Assets/Scenes/Tutorial Map.unity
+296.267 killing blow: hp=0 timer=0.250 hasSave=True
+296.290 RESULT P12-death-shake-save=True PASS | Shake() fired=True frames old camera lived after hit=1 framesWithOffset=1 maxOffset=0.284 oldCamGoneAfter=0.115s
+297.294 after: scene=Tutorial Map hp=100/100
+297.294 DONE

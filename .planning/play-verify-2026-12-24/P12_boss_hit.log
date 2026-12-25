@@ -1,0 +1,8 @@
+# P12_boss_hit 2026-12-24 오후 3:36:08 scene=Assets/Scenes/1 stage.unity
+90.249 hit Tutorial Boss(HP) timer=0.000
+90.249 hit Enemy (10)(enemy) timer=0.000
+90.249 hit Enemy (11)(enemy) timer=0.000
+90.249 hit Enemy (11)(HP) timer=0.000
+90.249 hit Enemy (10)(HP) timer=0.000
+90.249 RESULT P12-boss-hit-noshake PASS | targets that shook camera=0
+90.249 DONE

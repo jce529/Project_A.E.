@@ -1,5 +1,5 @@
-// Phase 25 - area 6 exit gate. Puzzle solved -> onAllowed (wire to the 2-2 scene transition);
-// otherwise onBlocked (show message / keep a barrier). Gate state is re-evaluated each time.
+// Phase 25 - area 6 exit gate. Puzzle solved + fog removed -> onAllowed (in-scene move to 2-2, Phase 30);
+// otherwise onBlocked (2-1 loopback, Phase 30 D-17). Gate state is re-evaluated each time.
 using UnityEngine;
 using UnityEngine.Events;
 
@@ -8,25 +8,13 @@ public class Stage21Stage22Gate : MonoBehaviour
 {
     public UnityEvent onAllowed;
     public UnityEvent onBlocked;
-    [SerializeField] private Transform stage22Entry;
 
     void Awake() { Stage21Progress.EnsureSubscribed(); }
 
     void OnTriggerEnter2D(Collider2D other)
     {
         if (!other.CompareTag("Player")) return;
-        if (!Stage21Progress.CanEnterStage22())
-        {
-            onBlocked?.Invoke();
-            return;
-        }
-
-        if (stage22Entry != null && other.attachedRigidbody != null)
-        {
-            other.attachedRigidbody.position = stage22Entry.position;
-            other.attachedRigidbody.linearVelocity = Vector2.zero;
-        }
-
-        onAllowed?.Invoke();
+        Stage21Progress.TryRemoveFog(); // Phase 30: gate sits in the fog area; avoids trigger-order race with Area6 (D-03/D-06)
+        if (Stage21Progress.CanEnterStage22()) onAllowed.Invoke(); else onBlocked.Invoke();
     }
 }

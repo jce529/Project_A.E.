@@ -1,0 +1,6 @@
+# 30-06 Task 3 사용자 승인 (2026-12-25)
+IDS: SC1-entry, SC2-a, SC2-b, SC2-c, SC3-a, SC3-b, SC3-c, D-12, SC4, SC5, SC5-attack, D1, D2, D2-walk, D3-a, D3-b, D3-block, D-13, D-14, D-18, D-20, PORTAL3-walk, LADDER, LIFT-exit, LIFT2, HINT22, ART, STEP, WALK2, WALK2-21 (모두 최종 PASS)
+OPEN BUGS: 0
+CAPTURES SENT BEFORE APPROVAL: 30-06-bug314-steps.jpg, 30-06-lift-rerun.png, 30-06-hint22.png
+CAPTURES SENT AFTER APPROVAL: 30-05-hint21.png, 30-05-view.png, 30-06-lift.png (plan 의 검토 목록. 승인 전에 보내지 않아 승인 직후 보냄)
+USER: approved — 사용자가 이 세션에서 직접 입력한 답 "승인" (질문: "30-06 결과를 승인할까요?")

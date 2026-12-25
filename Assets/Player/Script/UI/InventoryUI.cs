@@ -1,6 +1,7 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.InputSystem;
 using UnityEngine.UI;
 
 // Phase 21 (D-10): the inventory panel is built entirely at runtime - no scene or prefab
@@ -22,6 +23,8 @@ public class InventoryUI : MonoBehaviour
     private GameObject panelRoot;
     private TextMeshProUGUI detailLabel;
     private InventorySlotView[] slotViews;
+    private MenuFocus focus;
+    private InputAction attackAction;
     private int selectedIndex = -1;
     private bool isOpen;
     private bool dirty = true;
@@ -43,6 +46,8 @@ public class InventoryUI : MonoBehaviour
         {
             InputHandler.Instance.OnInventoryEvent += HandleToggle;
             InputHandler.Instance.OnPauseEvent += HandlePause;
+            attackAction = InputHandler.Instance.GetAction("BasicAttack");
+            if (attackAction != null) attackAction.performed += HandleAttackKey;
         }
         if (GameStateManager.Instance != null)
             GameStateManager.Instance.OnGameStateChange += HandleStateChange;
@@ -52,6 +57,7 @@ public class InventoryUI : MonoBehaviour
     {
         WorldItem.PickupResolved -= HandlePickupResolved;
         if (inventory != null) inventory.OnChanged -= MarkDirty;
+        if (attackAction != null) attackAction.performed -= HandleAttackKey;
         if (InputHandler.Instance != null)
         {
             InputHandler.Instance.OnInventoryEvent -= HandleToggle;
@@ -76,6 +82,13 @@ public class InventoryUI : MonoBehaviour
     private void HandlePause()
     {
         if (isOpen) pendingClose = true;
+    }
+
+    // The attack key also uses the focused item. OnBasicAttackEvent is blocked in the Inventory state,
+    // so read the action itself; mouse buttons bound to it stay with the click rules (D-08).
+    private void HandleAttackKey(InputAction.CallbackContext context)
+    {
+        if (isOpen && context.control.device is Keyboard) Use(selectedIndex);
     }
 
     // Scene loads or death can move the state away from Inventory while the panel is open:
@@ -123,6 +136,7 @@ public class InventoryUI : MonoBehaviour
     {
         GameStateManager.Instance.SetState(GameStateManager.GameState.Inventory);
         isOpen = true;
+        focus.first = slotViews[Mathf.Max(selectedIndex, 0)];
         panelRoot.SetActive(true);
         Refresh();
     }
@@ -151,6 +165,14 @@ public class InventoryUI : MonoBehaviour
     {
         var slot = inventory.GetSlot(index);
         if (slot == null || slot.IsEmpty) return;
+        Focus(index);
+        // Move the keyboard focus to the clicked slot as well.
+        if (EventSystem.current != null) EventSystem.current.SetSelectedGameObject(slotViews[index].gameObject);
+    }
+
+    // Keyboard focus may rest on an empty slot; Refresh then clears the selection.
+    internal void Focus(int index)
+    {
         selectedIndex = index;
         dirty = true;
     }
@@ -252,6 +274,8 @@ public class InventoryUI : MonoBehaviour
         toastLabel.gameObject.SetActive(false);
 
         panelRoot.SetActive(false);
+        focus = panelRoot.AddComponent<MenuFocus>();
+        focus.returnToLastUsed = false;
     }
 
     internal static GameObject CreateChild(string name, Transform parent)
@@ -282,7 +306,8 @@ public class InventoryUI : MonoBehaviour
 }
 
 // One grid cell. IPointerClickHandler is used instead of Button because Button ignores right clicks.
-public class InventorySlotView : MonoBehaviour, IPointerClickHandler
+// Selectable gives it keyboard focus (MenuFocus) and Enter (ISubmitHandler).
+public class InventorySlotView : Selectable, IPointerClickHandler, ISubmitHandler
 {
     private InventoryUI owner;
     private int index;
@@ -295,6 +320,7 @@ public class InventorySlotView : MonoBehaviour, IPointerClickHandler
     {
         this.owner = owner;
         this.index = index;
+        transition = Transition.None;   // Show() owns the background color
         background = gameObject.AddComponent<Image>();   // raycast target: receives the clicks
         icon = InventoryUI.CreateChild("Icon", transform).AddComponent<Image>();
         InventoryUI.Stretch(icon.rectTransform, 10f);
@@ -317,6 +343,17 @@ public class InventorySlotView : MonoBehaviour, IPointerClickHandler
         nameLabel.text = empty || sprite != null ? string.Empty : InventoryUI.DisplayNameOf(slot.item);
         countLabel.text = empty ? string.Empty : slot.count.ToString();
     }
+
+    // Clicks go through OnPointerClick only, so an empty slot still ignores the mouse (D-08).
+    public override void OnPointerDown(PointerEventData eventData) { }
+
+    public override void OnSelect(BaseEventData eventData)
+    {
+        base.OnSelect(eventData);
+        owner.Focus(index);
+    }
+
+    public void OnSubmit(BaseEventData eventData) => owner.Use(index);
 
     public void OnPointerClick(PointerEventData eventData)
     {

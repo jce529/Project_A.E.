@@ -1,0 +1,22 @@
+# P29_overlap_forced 2026-12-24 오후 3:25:23 scene=
+524.755 start wave_color
+527.410 zone Red Center: (-15.43, 11.45, 0.00), Extents: (0.13, 0.05, 0.10)
+527.410 zone Blue Center: (8.25, 6.45, 0.00), Extents: (0.13, 0.05, 0.10)
+527.410 zone Blue Center: (5.35, 4.30, 0.00), Extents: (0.13, 0.05, 0.10)
+527.410 zone Red Center: (-12.55, 7.03, 0.00), Extents: (0.13, 0.05, 0.10)
+528.510 zone Red Center: (-15.43, 11.45, 0.00), Extents: (0.13, 0.05, 0.10)
+528.510 zone Blue Center: (8.25, 6.45, 0.00), Extents: (0.13, 0.05, 0.10)
+528.510 zone Blue Center: (5.35, 4.30, 0.00), Extents: (0.13, 0.05, 0.10)
+528.510 zone Red Center: (-12.55, 7.03, 0.00), Extents: (0.13, 0.05, 0.10)
+530.514 wave_color maxActive=2 len=5.758
+532.014 start geyser_color
+533.216 zone Red Center: (-15.81, 7.55, 0.00), Extents: (0.13, 0.05, 0.10)
+533.216 zone Red Center: (-12.18, 3.12, 0.00), Extents: (0.13, 0.05, 0.10)
+533.216 zone Blue Center: (4.48, 0.75, 0.00), Extents: (0.13, 0.05, 0.10)
+533.216 zone Blue Center: (-8.20, 5.69, 0.00), Extents: (0.13, 0.05, 0.10)
+534.317 zone Red Center: (-15.81, 7.55, 0.00), Extents: (0.13, 0.05, 0.10)
+534.317 zone Red Center: (-12.18, 3.12, 0.00), Extents: (0.13, 0.05, 0.10)
+534.317 zone Blue Center: (4.48, 0.75, 0.00), Extents: (0.13, 0.05, 0.10)
+534.317 zone Blue Center: (-8.20, 5.69, 0.00), Extents: (0.13, 0.05, 0.10)
+535.523 geyser_color maxActive=2 len=3.509
+537.235 DONE

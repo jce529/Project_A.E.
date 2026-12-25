@@ -8,7 +8,7 @@
 
 | 영역 | 구현 | 주요 상태 |
 |---|---|---|
-| 입력 | `InputHandler` | Input System 액션(`Inventory`(Tab) 포함 12개)을 이벤트로 변환하고 바인딩 override를 설정 메모리에 반영. `GameState.Inventory` 동안 Jump/Dash/BasicAttack/Skill1/Skill2/Heal/Interact/SkillQ 이벤트는 발행하지 않고 Move/Run/Pause/Inventory 는 통과시킨다 |
+| 입력 | `InputHandler` | Input System 액션(기본 키: J 공격, L 대시, K·U·I 스킬, O 회복, F 상호작용, Shift 달리기. `Inventory`(Tab) 포함 12개)을 이벤트로 변환하고 바인딩 override를 설정 메모리에 반영. `GameState.Inventory` 동안 Jump/Dash/BasicAttack/Skill1/Skill2/Heal/Interact/SkillQ 이벤트는 발행하지 않고 Move/Run/Pause/Inventory 는 통과시킨다 |
 | 이동 | `PlayerController` | 걷기/달리기, 1회 점프, 대시, 사다리, 일방향 플랫폼 통과, 지면 속도 modifier |
 | 전투 | `PlayerAttack` | 3단 기본 콤보, 물 강화, 도약 및 Q 액션 |
 | 체력 | `PlayerStats : HP` | 현재/최대/성장 상한 체력, 피해 시 카메라 흔들림, 저장값 복원 |

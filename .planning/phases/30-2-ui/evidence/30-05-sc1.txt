@@ -1,0 +1,6 @@
+# 30-05 SC1 (2026-12-24, Unity 6000.6.11f1, Play, runInBackground=true)
+static: EditorBuildSettings 2 stage/2 stage.unity enabled=True (index 3), console error CS 0
+1 stage SignpostPortal: count=1 next=2 stage spawn=A21_SpawnFromStage1
+note: CanInteract(null)=False — 병합된 SignpostPortal 이 player != null 을 요구한다(plan 의 "null OK" 는 예전 코드 기준). 실제 PlayerInteraction 을 넘겨 확인. 게임 동작 결함 아님.
+CanInteract(player)=True → Interact(player) → 3s 후 scene=2 stage, player=(135.04,-14.85) anchor A21_SpawnFromStage1=(135.04,-14.36) dist=0.494
+SC1-entry PASS (dist 0.494 < 0.5; 차이는 앵커 아래 지면에 착지한 높이)

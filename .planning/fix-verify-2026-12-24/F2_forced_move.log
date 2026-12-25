@@ -1,0 +1,5 @@
+# F2_forced_move  2026-12-24 오후 4:07:46
+14.735 exit 10.579u idle=0.000s nextPattern=2.937s [ChaseState@0.000 WaterMonsterCombatState@2.933 ]
+24.190 exit 10.034u idle=0.000s nextPattern=2.745s [ChaseState@0.000 WaterMonsterCombatState@2.741 ]
+37.477 exit 15.305u idle=0.000s nextPattern=4.636s [ChaseState@0.000 WaterMonsterCombatState@4.631 ]
+37.477 RESULT F2-player-still PASS | moves beyond 10u=3 resumed=3 ; exit 10.579u idle=0.000s nextPattern=2.937s [ChaseState@0.000 WaterMonsterCombatState@2.933 ] ; exit 10.034u idle=0.000s nextPattern=2.745s [ChaseState@0.000 WaterMonsterCombatState@2.741 ] ; exit 15.305u idle=0.000s nextPattern=4.636s [ChaseState@0.000 WaterMonsterCombatState@4.631 ]

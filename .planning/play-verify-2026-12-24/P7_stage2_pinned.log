@@ -1,0 +1,11 @@
+# P7_stage2_pinned 2026-12-24 오후 3:04:10 scene=
+23.854 hit to 50%: stage2=True state=Stage2CombatState
+23.854 Stage2CombatState pe=0 heavy=False atk=- clones=2 dist=1.762
+25.022 Stage2CombatState pe=1 heavy=False atk=SpiritCharge clones=2 dist=5.192
+25.031 Stage2CombatState pe=1 heavy=False atk=- clones=2 dist=5.192
+28.023 Stage2CombatState pe=2 heavy=False atk=SpiritFarProjectile clones=2 dist=11.994
+28.031 Stage2CombatState pe=2 heavy=False atk=- clones=2 dist=11.994
+30.525 IdleState pe=-1 heavy=False atk=- clones=2 dist=11.994
+30.539 IdleState pe=-1 heavy=False atk=- clones=0 dist=11.994
+143.856 RESULT P7-D07 pin=True FAIL | dur=120 heavy=0 groggy=0 groggyDur=0.000 maxClones=2 clonesAtGroggy=-1 clonesInHeavy=0 stage2Enters=1 counterResetsByChase=0 patterns=2 seq=SpiritCharge#1,SpiritFarProjectile#2
+143.856 DONE

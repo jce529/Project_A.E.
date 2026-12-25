@@ -1,0 +1,6 @@
+D-00a anchors=1
+NOTICE shown: worktree≠main (6000.3.10f1 vs 6000.6.11f1, 1 stage.unity / Tutorial Map.unity) — plan 문구는 예전 상태. 현재: 이 worktree 는 통합 브랜치 병합 후 6000.6.11f1, 메인 체크아웃 에디터는 닫혀 있음(총괄이 에디터 0개 확인). 기믹 저장 데이터는 테스트를 위해 초기화하고 세이브 폴더는 백업 후 복원.
+USER: proceed — "포탈을 09 최종 구간으로 옮기고 30-05 진행해줘" (2026-12-24, 총괄 세션 /gsd:manager 경유. 에디터 버전·세이브 백업 조건은 총괄 메시지에 명시)
+EDITOR: 6000.6.11f1 (port 7800, PID 48468)
+dataPath: C:/Users/chang/Downloads/Projeect_A.E (2) (1)/Projeect_A.E/.claude/worktrees/phase-27-gimmicks-6e4fe7/Assets
+SAVE BACKUP: C:/Users/chang/AppData/Roaming/Claude/side-session-notes/local_79f0fa19-4660-43e6-9f85-d2636b5e2b99/phase30-savebackup-30-05-2026-12-24 (12 files, diff 동일)

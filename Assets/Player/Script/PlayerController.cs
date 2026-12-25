@@ -32,8 +32,8 @@ public class PlayerController : MonoBehaviour
 
     [Header("Dash Settings")]
     public float dashSpeed = 20f;
-    [Tooltip("Reference controller behavior: pressing Shift dashes, holding it runs. Disable to keep X dash.")]
-    public bool dashOnRunPress = true;
+    [Tooltip("Reference controller behavior: pressing Shift dashes, holding it runs. Disabled: Shift only runs and the Dash action (L) dashes.")]
+    public bool dashOnRunPress = false;
     // Compatibility with callers using the supplied controller's dashPower name.
     public float dashPower { get => dashSpeed; set => dashSpeed = value; }
     public float dashDuration = 0.15f;
@@ -258,7 +258,7 @@ public class PlayerController : MonoBehaviour
             needSpeedReset = false;
         }
 
-        if (sharedInput == null && Keyboard.current != null && (dashOnRunPress ? Keyboard.current.leftShiftKey.wasPressedThisFrame : Keyboard.current.xKey.wasPressedThisFrame) && canDash)
+        if (sharedInput == null && Keyboard.current != null && (dashOnRunPress ? Keyboard.current.leftShiftKey.wasPressedThisFrame : Keyboard.current.lKey.wasPressedThisFrame) && canDash)
         {
             StartCoroutine(DashTowardsMouse());
         }

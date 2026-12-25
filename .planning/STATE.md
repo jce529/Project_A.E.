@@ -48,11 +48,11 @@ Progress: [█████████░] 88% (83/94 plans, 23/29 phases; 2026-
 | 8 | WaterMonster 보스 CombatState 마이그레이션 (3/3 plans) | Plans complete (08-03 Play 검증: WaterMonster 8 PASS, D-05 텔레포트·WaterSpirit D-07 수동 확인 대기, ColorPrison 존 136개 잔존 조사 중) | - |
 | 9 | 일반/보스 스테이지 카메라 줌 변화 | Complete (Play 모드 실측 미검증, UAT 보류) | 2026-07-30 |
 | 10 | 카메라 데드존 3종 (Base/Dynamic Asymmetrical/Peeking) (4/4 plans) | Plans complete (수동 시각 확인·보스 항목 Play 검증 대기) | - |
-| 11 | Newtonsoft.Json 세이브/로드 매니저 (3/4 plans) | In Progress (비보스 I/O·로드·새게임 실측 통과, UI 일부·보스 항목 대기) | - |
+| 11 | Newtonsoft.Json 세이브/로드 매니저 (4/4 plans) | Complete (2026-12-17 보스 자동 저장·체력 UI·파일 없음 경고 실측 통과) | 2026-12-17 |
 | 12 | 피격 시 카메라 흔들림 (0/1 plans) | In Progress (Task 3 비보스 실측 통과, BUG-005 수정·재검증 완료, 사망 피격·보스 항목 대기) | - |
 | 13 | 코드베이스 정리 감사 (프로젝트 폴더 전수 스캔) | Complete (5/5 plans + 후속 정리 라운드 D-07/D-08 전량 실행 완료, D-09/D-10은 백로그) | 2026-08-20 |
-| 14 | 세이브 슬롯 확장 (슬롯 3개, 슬롯별 진행도) (2/3 plans) | In Progress (비보스 전부 통과 — 3슬롯 독립성 + Load 버튼 전 구간 실측, 체력 UI·보스 회귀만 대기) | - |
-| 15 | 로드 시점 및 로드 범위 정의 (3/4 plans) | In Progress (15-01/02/03 완료, 15-04 정적 회귀+Play 모드 검증 대기, BUG-007 미해결) | - |
+| 14 | 세이브 슬롯 확장 (슬롯 3개, 슬롯별 진행도) (3/3 plans) | Complete (2026-12-17 체력 UI·보스 회귀 실측 통과) | 2026-12-17 |
+| 15 | 로드 시점 및 로드 범위 정의 (4/4 plans) | Complete (UAT 6/6, BUG-007 실제 키 입력 재검증 통과, 2026-12-17) | 2026-12-17 |
 | 16 | 일정 간격 자동저장 (3/3 plans) | Complete (정적 회귀 22/22 대체 PASS, Play 모드 29/29 PASS, Assets·ProjectSettings 0줄 변경) | 2026-09-14 |
 | 17 | 아이템 코어: IItem + ItemData ScriptableObject (2/2 plans) | Complete (배치모드 임포트 0 error, Play 모드 실측 통과, 데이터 레이어 전용) | 2026-09-20 |
 | 18 | 인벤토리 시스템 (2/2 plans) | Complete (UAT 7/7 PASS — TryAddItem/WorldItem 픽업/UseEffect/풀 인벤토리 보호 전부 실측) | 2026-09-21 |
@@ -63,7 +63,7 @@ Progress: [█████████░] 88% (83/94 plans, 23/29 phases; 2026-
 | 24 | 1스테이지 진행 연결 (1/1 plans) | 구현 완료·미검증 (s1.* 8개 플래그, 브랜치 claude/phase-24-stage1-496c85, 1→2-1 전환 연결은 씬 작업 필요) | - |
 | 25 | 2-1 진행 상태 머신 (1/1 plans) | 구현 완료·미검증 (s2.a.*, 브랜치 claude/phase-25-stage21-08f89a) | - |
 | 26 | 2-2 진행 상태 머신 (1/1 plans) | 구현 완료·미검증 (s2.b.*, 브랜치 claude/phase-26-stage22-7c1a5b) | - |
-| 27 | 2스테이지 기믹 구현 (6 plans) | 구현 완료·미검증 (석등·석판·망원경·물레방아·나무·레버·수문, 브랜치 claude/phase-27-gimmicks-6e4fe7) | - |
+| 27 | 2스테이지 기믹 구현 (6/6 plans) | Complete (석등·석판·망원경·물레방아·나무·레버·수문 구현, Phase 28 에서 병합·컴파일 통과. Play 검증은 Phase 28 통합 검증으로 이연) | 2026-12-17 |
 | 28 | 리소스 통합 및 1~2스테이지 통합 (1/1 plans) | 통합 브랜치 claude/phase-28-integration-e29556 (23~27 병합, 키 대조·FlagStateVisual·MapProgress 프리팹 3종·additive 씬 3종, 컴파일 통과). Play 검증과 기존 씬 연결·노민기 아트 대기 | - |
 | 29 | WaterMonster 3스테이지 보스 재구현 (5/6 plans) | In Progress (29-01~05 구현 완료, 29-06 자동 실측 P1~P22 PASS — V1~V6 시각 확인·Open Decision 9건 승인 대기, 웅덩이 시스템 재활성화 gap 후보 1건) | - |
 
@@ -185,6 +185,7 @@ Progress: [█████████░] 88% (83/94 plans, 23/29 phases; 2026-
 | 260809-h9k | 경계 즉시 스냅 복귀 + 인접 구역 Exit/Enter 경쟁 상태 수정 + Y축 카메라 경계 추가 + Tutorial Map 구역 배치·실측 검증 | 2026-08-09 | 6afe518 | (문서 없음 - 채팅 세션에서 직접 진행) |
 | 260912-kih | 플레이어 최근접 상호작용 및 현재 키 UI (컴파일 통과, Play 미검증) | 2026-09-12 | 737216f | [260912-kih-centralize-interaction-detection-on-play](./quick/260912-kih-centralize-interaction-detection-on-play/) |
 | 260913-git | 세이브 포인트 및 ESC 저장 슬롯 선택 (컴파일 통과, Play 미검증) | 2026-09-13 | 53311c2 | [260913-git-save-point-esc-slot-selection](./quick/260913-git-save-point-esc-slot-selection/) |
+| 2026-12-17-stage2-layout | 2스테이지 배치를 도식화(`.planning/design/AquaEclipse_스테이지_도식화.md`) 기준으로 재칠, MapProgress 위치 이동, Phase 30 앵커 10개(`Anchors_Phase30`) 추가. 6000.6.11f1 로 저장. 사용자 확인 완료, Phase 30 브랜치 `claude/phase30-stage2-gimmick-fill-3f0f47`에 병합됨(9ebddf2d), `주창은`에는 미병합 | 2026-12-17 | 712cf8cb | [2026-12-17-stage2-layout](./quick/2026-12-17-stage2-layout/) (브랜치에만 있음) |
 
 ### Roadmap Evolution
 
@@ -207,6 +208,7 @@ Progress: [█████████░] 88% (83/94 plans, 23/29 phases; 2026-
 - **2026-09-21 병합**: `Item` 브랜치의 Phase 16(아이템 코어)/17(인벤토리)/18(아이템 세이브·로드)를 17/18/19로 재번호한 뒤 `주창은` 브랜치(Phase 14 슬롯 배선, Phase 15 완료 처리, Phase 16 구간 자동저장 COMPLETE, BUG-009 수정, Phase 999.1 오디오 중앙화 백로그)를 병합. 코드 파일은 겹치지 않아 충돌 없었고, `.planning/ROADMAP.md`/`STATE.md` 서술만 수동으로 합침. **주의**: 이 병합은 원격(`origin/주창은`) 쪽 히스토리에서 일어난 것이며, 로컬 `주창은`은 이 시점에 별도로 자체 Phase 17/18/19 구현을 진행 중이었다 — 두 히스토리는 2026-09-24 실제 git merge로 재통합됨(아래 참고).
 - Phase 20 added: Phase 999.1(중앙 집중형 오디오 시스템 및 AudioSource 풀링) 백로그를 정식 phase로 승격. `20-audio-centralization` 브랜치에서 진행. `## Backlog` 섹션은 이 승격으로 비어 다시 제거함. Requirements는 아직 TBD — discuss-phase/plan-phase 미착수 (0 plans).
 - Phase 21 added: 인벤토리 UI(슬롯 그리드 표시/토글), 키 바인딩(인벤토리 열기/닫기 등 입력 액션), 월드 드롭 아이템 상호작용 시 인벤토리로 자동 획득되는 UI 피드백. Depends on Phase 18(Inventory)/19(저장·로드). (gsd-tools가 999.1 백로그 정수부를 잘못 집어 1000으로 산출한 것을 21로 수동 정정 — 실제 마지막 완료 페이즈는 19.)
+- Phase 30 added (2026-12-17): 2스테이지 기믹 보완 — 기획서 2-1~2-8 대조 결과 `2 stage` 씬 미진입, 2-1→2-2 게이트 이벤트 미연결, 안개 제거 트리거 꺼짐, 2-1 석판 적 목록 비어 있음, 힌트·관측 패널 빈 오브젝트, 나무 몬스터 비전투, 보물상자 수문 없음. 목록은 phases/30-2-ui/30-GAPS.md
 
 ## Session Continuity
 

@@ -29,5 +29,12 @@ I/O, 체크포인트(S키) + 보스 4종(TutorialBoss/WoodBoss/WaterSpirit/Water
 2. 저장 파일이 없을 때 ContextMenu Load 경고 확인.
 3. 보스 격파 자동 저장은 사용자 요청으로 보류.
 
+## 2026-12-17 Unity CLI 실측
+
+- 체력 UI: 이어하기 후 하트 40개 중 20개 활성, 100/100 반영 — 통과.
+- 저장 파일 없음: `LoadGame aborted - no save file at ...` 경고만, MainMenu 유지 — 통과.
+- 보스 격파 자동 저장: TutorialBoss(Group A), WaterSpirit·WaterMonster(Group B) 모두 현재 슬롯에 기록, 분신은 저장 없음, 씬/스폰포인트 유지 — 통과. WoodBoss 는 Phase 13 에서 삭제돼 대상 아님.
+- 상세: `.planning/VERIFY-2026-12-17.md`
+
 ## 현재 상태
-부분 통과 — 비보스 핵심 I/O와 복원 코드는 구현 및 실측 완료.
+통과 — 남은 Play 모드 항목 전부 실측 완료(2026-12-17).

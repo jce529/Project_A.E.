@@ -1,0 +1,30 @@
+# P8_teleport_follow 2026-12-24 오후 3:20:55 scene=
+252.761 WaterMonsterCombatState ph=1 act=1 dist=2.000
+253.490 WaterMonsterGroggyState ph=1 act=0 dist=2.000
+257.993 WaterMonsterCombatState ph=2 act=0 dist=2.000
+257.999 WaterMonsterCombatState ph=2 act=1 dist=2.000
+261.707 WaterMonsterCombatState ph=2 act=0 dist=2.000
+269.704 WaterMonsterCombatState ph=2 act=1 dist=2.000
+270.409 WaterMonsterCombatState ph=2 act=0 dist=2.000
+273.405 WaterMonsterCombatState ph=2 act=1 dist=2.000
+274.617 WaterMonsterCombatState ph=2 act=0 dist=2.000
+279.612 WaterMonsterCombatState ph=2 act=1 dist=2.000
+281.074 WaterMonsterCombatState ph=2 act=0 dist=0.502
+285.073 WaterMonsterCombatState ph=2 act=1 dist=0.878
+288.785 WaterMonsterCombatState ph=2 act=0 dist=0.878
+296.783 WaterMonsterCombatState ph=2 act=1 dist=0.878
+297.292 WaterMonsterCombatState ph=2 act=0 dist=0.878
+303.289 WaterTeleportState ph=2 act=0 dist=0.878
+303.289 teleport enter x=-5.775 puddles=5
+304.670 IdleState ph=2 act=0 dist=12.754
+304.670 teleport exit -5.775->8.553(1.381s,IdleState,atPuddle=True)
+305.074 ChaseState ph=2 act=0 dist=9.926
+305.861 WaterMonsterCombatState ph=2 act=0 dist=2.384
+305.867 WaterMonsterCombatState ph=2 act=1 dist=2.384
+307.329 WaterMonsterCombatState ph=2 act=0 dist=0.499
+311.325 WaterMonsterCombatState ph=2 act=1 dist=0.878
+313.334 WaterMonsterCombatState ph=2 act=0 dist=0.878
+317.335 WaterMonsterCombatState ph=2 act=1 dist=0.878
+321.044 WaterMonsterCombatState ph=2 act=0 dist=0.878
+327.763 RESULT P8-teleport-natural FAIL | count=1 bad=1 elapsed=75.002 hidden=0.257 -5.775->8.553(1.381s,IdleState,atPuddle=True)
+327.972 DONE
