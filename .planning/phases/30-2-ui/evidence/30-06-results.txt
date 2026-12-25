@@ -30,3 +30,14 @@ LADDER 참고: 첫 내려서기 시도는 명령 사이 입력이 끊긴 동안 
 D3-block PASS 초기 상태 905→885 도보 통과(점프 0), 05→08 사다리는 y 13.26 에서 막힘, 레버 변경 후 y 23.82 까지 오름 (BUG-312 해결)
 LIFT-exit PASS 올라간 리프트에서 왼쪽으로 점프 1회 → 2층 (1039.96,3.07). 점프 없이 걸으면 폭 약 3 틈으로 떨어진다(배치 SPEC 의 구멍 820–827, 결함으로 보지 않음)
 CONSOLE Play 중 error 0
+
+# 연속 걷기 01→09 (2026-12-25, b609e593, 같은 이동 드라이버, 일부 3배속)
+WALK FAIL 01→02: 석조상 받침(x 819, 턱 3.84)에서 막힘. 제자리 점프 15회 최고 y -12.75, 달리기 점프 -12.45 (필요 약 -11.0) → bugs/BUG-314-stage2-steps-higher-than-jump.md
+WALK FAIL 2-1 첫 언덕(x 365.9)도 같은 높이. 제자리 12회 -12.75, 달리기 점프 -12.19 → BUG-314
+WALK FAIL 03→04: 물레방아를 켠 뒤 걷기·달리기·대시 모두 리프트를 놓침 → bugs/BUG-315-lift-leaves-before-boarding.md
+WALK PASS 04→09→01: 리프트 위에 놓고(텔레포트) 켠 뒤로는 텔레포트 없이 이어서 통과. 리프트에서 점프→2층 1040.2→사다리 691.8→수문 768→사다리로 내려옴→레버 909→사다리 896.6→석판 928→09 포탈 1043.8→01 도착→722. 끝 상태 waterfall.stopped=True, waterway.changed=True, tablet.read=True
+WALK 못 걸은 구간: 01→02 받침 위, 02→03 (x 819 부터 물레방아까지), 03→04 리프트 탑승. 2-1 은 첫 언덕 이후를 이어서 걷지 않음
+WALK 참고: 레버(909)보다 수문(768)을 먼저 처리한 순서. 석판을 닫을 때 일시정지 이벤트가 한 번 안 먹어 드라이버에서 다시 보냄
+D3-a·D2 재확인: 09→01 도착 뒤 x 722 까지 걸어도 Current=Z5, loop.completed=False (걷는 길이 Zone8 트리거 x 880.84..886.84 를 지나지 않아 5→9, 5→1 이 거부됨. 13·14행의 결과는 TryEnter 를 직접 불러 09 를 만든 경우) → bugs/BUG-313-stage22-zone-triggers-narrow.md
+CONSOLE 이 Play 세션에서 error 1건. 내용은 에디터 종료 전에 읽지 못해 원인 미확인
+SAVE phase30-savebackup-bug310-312-2026-12-25 로 save.json, save.json.bak 복원, diff 없음
