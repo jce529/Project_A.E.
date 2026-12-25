@@ -22,3 +22,11 @@ ART PASS 플레이어 정렬 100, 아트 최대 10 → 플레이어를 가리는
 ART 참고: 임시 흰 사각형 3곳(나무 몬스터, WaterwayA, 3스테이지 portal), 그림 없는 대상 2곳(A22_TreasureChest, A22_Portal09: [F] 표시만), 맵 끝 바깥(x<665, x>1060) 배경 틈
 CONSOLE Play 중 error 1건 = 캡처 도구에 경로를 잘못 넣은 것. 게임 오류 0
 SAVE 백업 phase30-savebackup-30-06-2026-12-25 (12 files) → save.json, save.json.bak 복원, diff 없음
+
+# BUG-310·311·312 수정 후 재실측 (2026-12-25, b609e593, 같은 이동 드라이버)
+D1 PASS 원래 카메라로 다시 확인: 카메라 1050.91, 플레이어 viewport (0.68,0.60) 화면 안, feet=platform top 3.27. 09 포탈(1042.6)도 viewport x 0.65 → 30-06-lift-rerun.png (BUG-310 해결)
+LADDER PASS 끊김 없는 입력으로 위층 착지: 2-1 1→2층 (499.95,3.07), 관측 발판에서 Telescope 가 CurrentTarget (497.91,10.96), 2-2 06→07 (706.20,20.99), 05→08 (레버·폭포 정지 뒤) StoneTablet 이 CurrentTarget (926.71,20.99) (BUG-311 해결)
+LADDER 참고: 첫 내려서기 시도는 명령 사이 입력이 끊긴 동안 사다리에서 떨어져 무효 처리하고 다시 쟀다. 사다리는 위 입력을 놓으면 떨어진다(기존 동작)
+D3-block PASS 초기 상태 905→885 도보 통과(점프 0), 05→08 사다리는 y 13.26 에서 막힘, 레버 변경 후 y 23.82 까지 오름 (BUG-312 해결)
+LIFT-exit PASS 올라간 리프트에서 왼쪽으로 점프 1회 → 2층 (1039.96,3.07). 점프 없이 걸으면 폭 약 3 틈으로 떨어진다(배치 SPEC 의 구멍 820–827, 결함으로 보지 않음)
+CONSOLE Play 중 error 0
